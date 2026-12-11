@@ -64,6 +64,7 @@
   .line 199
     iput p3, p0, Lapp/personal/habits/Glass$Panel;->strokeW:F
   .line 200
+    const/4 p5, 0
     iput-boolean p5, p0, Lapp/personal/habits/Glass$Panel;->frost:Z
   .line 201
     iget-object v0, p0, Lapp/personal/habits/Glass$Panel;->fill:Landroid/graphics/Paint;

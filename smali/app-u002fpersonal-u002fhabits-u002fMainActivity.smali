@@ -475,7 +475,7 @@
     iput-object v4, p0, Lapp/personal/habits/MainActivity;->titleView:Landroid/widget/TextView;
   .line 359
     iget-object v4, p0, Lapp/personal/habits/MainActivity;->titleView:Landroid/widget/TextView;
-    invoke-static { }, Lapp/personal/habits/U;->light()Landroid/graphics/Typeface;
+    invoke-static { }, Lapp/personal/habits/Disc;->display()Landroid/graphics/Typeface;
     move-result-object v5
     invoke-virtual { v4, v5 }, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
   .line 360
@@ -560,7 +560,7 @@
     invoke-direct { v3, p0 }, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
   .line 393
     const/high16 v0, 16880
-    invoke-static { p0, v0 }, Lapp/personal/habits/Glass;->bar(Landroid/content/Context;F)Landroid/graphics/drawable/Drawable;
+    invoke-static { p0, v0 }, Lapp/personal/habits/Horizon;->bar(Landroid/content/Context;F)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     invoke-virtual { v3, v0 }, Landroid/widget/FrameLayout;->setBackground(Landroid/graphics/drawable/Drawable;)V
   .line 394
@@ -588,7 +588,7 @@
     invoke-static { v5, v6 }, Lapp/personal/habits/Pal;->alpha(II)I
     move-result v5
     const/high16 v6, 16832
-    invoke-static { p0, v4, v5, v6 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
+    invoke-static { p0, v4, v5, v6 }, Lapp/personal/habits/Horizon;->star(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v4
     invoke-virtual { v0, v4 }, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
   .line 397

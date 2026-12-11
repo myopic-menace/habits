@@ -44,7 +44,7 @@
     iput-object v0, p0, Lapp/personal/habits/Glass$Orbs;->dst:Landroid/graphics/Rect;
   .line 258
     iget-object v0, p0, Lapp/personal/habits/Glass$Orbs;->base:Landroid/graphics/Paint;
-    const v1, -15986144
+    const v1, -15788506
     invoke-virtual { v0, v1 }, Landroid/graphics/Paint;->setColor(I)V
   .line 259
     return-void

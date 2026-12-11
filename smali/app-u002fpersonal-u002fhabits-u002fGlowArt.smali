@@ -370,15 +370,15 @@
   .registers 34
   .prologue
   .line 48
-    const v4, -15986144
+    const v4, -15788506
     const/16 v5, 16
     invoke-static { v4, v5 }, Lapp/personal/habits/GlowArt;->ch(II)F
     move-result v4
-    const v5, -15986144
+    const v5, -15788506
     const/16 v6, 8
     invoke-static { v5, v6 }, Lapp/personal/habits/GlowArt;->ch(II)F
     move-result v5
-    const v6, -15986144
+    const v6, -15788506
     const/4 v7, 0
     invoke-static { v6, v7 }, Lapp/personal/habits/GlowArt;->ch(II)F
     move-result v6

@@ -23,6 +23,7 @@ sh $D/d2j-dex2jar.sh -f -o build/old.jar build/classes.dex >/dev/null 2>&1
 javac -nowarn -source 8 -target 8 -cp $JAR:build/old.jar -d build/cls $(find java -name '*.java') 2>&1 | grep -v "JAVA_TOOL\|_JAVA\|warning\|^Note" || true
 javac -nowarn -d build/test -cp build/cls java/BreathPlan.java test/*.java 2>&1 | grep -v "JAVA_TOOL\|_JAVA" || true
 java -cp build/test app.personal.habits.T
+java -cp build/test:build/cls app.personal.habits.NightArtTest
 java -cp $TC/bt/common/framework/dx.jar com.android.dx.command.Main --dex --min-sdk-version=30 --output=build/classes2.dex build/cls
 cp build/base.apk build/unsigned.apk && (cd build && zip -q unsigned.apk classes.dex classes2.dex)
 $TC/bt/linux-x86/bin/zipalign -f -p 4 build/unsigned.apk build/aligned.apk

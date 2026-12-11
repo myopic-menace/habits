@@ -73,7 +73,7 @@
     iget v0, p0, Lapp/personal/habits/Glass$Orbs$1;->val$w:I
     iget v2, p0, Lapp/personal/habits/Glass$Orbs$1;->val$h:I
     const/high16 v3, 16128
-    invoke-static { v0, v2, v3 }, Lapp/personal/habits/GlowArt;->render(IIF)[I
+    invoke-static { v0, v2, v3 }, Lapp/personal/habits/NightArt;->render(IIF)[I
     move-result-object v0
     iget v2, p0, Lapp/personal/habits/Glass$Orbs$1;->val$w:I
     iget v3, p0, Lapp/personal/habits/Glass$Orbs$1;->val$h:I
@@ -111,7 +111,7 @@
     move-result-object v2
     new-instance v3, Ljava/lang/StringBuilder;
     invoke-direct { v3 }, Ljava/lang/StringBuilder;-><init>()V
-    const-string v4, "glow1-"
+    const-string v4, "sky1-"
     invoke-virtual { v3, v4 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v3
     iget-object v4, p0, Lapp/personal/habits/Glass$Orbs$1;->val$key:Ljava/lang/String;

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="glass_accent">#a8e4f2</color>
-    <color name="glass_bg">#0c1220</color>
-    <color name="glass_card">#1a2340</color>
+    <color name="glass_bg">#0f1626</color>
+    <color name="glass_card">#262e45</color>
     <color name="glass_sub">#97a5bc</color>
     <color name="glass_text">#f0f4fa</color>
     <color name="ic_launcher_background">#172136</color>

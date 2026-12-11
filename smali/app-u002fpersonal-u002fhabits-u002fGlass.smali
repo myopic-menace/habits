@@ -384,8 +384,8 @@
   .prologue
   .line 138
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -787540439
-    const v2, 701755383
+    const v1, -16051680
+    const v2, 536870911
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
@@ -401,12 +401,12 @@
   .prologue
   .line 124
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -1004920000
-    const v2, 701755383
+    const v1, -232378811
+    const v2, 536870911
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
-    const/high16 v4, 16816
+    const/high16 v4, 16768
     invoke-static { p0, v4 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v4
     const/4 v5, 1
@@ -419,8 +419,8 @@
   .prologue
   .line 128
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -1004920000
-    const v2, 701755383
+    const v1, -232378811
+    const v2, 536870911
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
@@ -677,8 +677,8 @@
   .prologue
   .line 133
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -182836416
-    const v2, 869527543
+    const v1, -149479114
+    const v2, 536870911
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3

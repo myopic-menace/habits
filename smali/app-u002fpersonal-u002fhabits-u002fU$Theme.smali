@@ -39,9 +39,9 @@
     const/4 v0, 1
     iput-boolean v0, p0, Lapp/personal/habits/U$Theme;->night:Z
   .line 30
-    const v0, -15986144
+    const v0, -15788506
     iput v0, p0, Lapp/personal/habits/U$Theme;->bg:I
-    const v0, -1004920000
+    const v0, -232378811
     iput v0, p0, Lapp/personal/habits/U$Theme;->card:I
     const v0, -985862
     iput v0, p0, Lapp/personal/habits/U$Theme;->text:I

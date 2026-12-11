@@ -83,7 +83,7 @@
     const/high16 v2, 16256
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const v5, 785641463
+    const v5, 318767103
     invoke-virtual { v4, v2, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
   :L1
   .line 283
@@ -165,12 +165,12 @@
     const/high16 v2, 16256
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const v5, 785641463
+    const v5, 318767103
     invoke-virtual { v4, v2, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
     goto/16 :L1
   :L7
   .line 282
-    const v2, 785641463
+    const v2, 318767103
     invoke-virtual { v4, v2 }, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
     goto/16 :L1
   :L8

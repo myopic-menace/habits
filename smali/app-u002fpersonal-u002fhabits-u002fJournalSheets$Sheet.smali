@@ -678,7 +678,7 @@
     iput-object v1, p0, Lapp/personal/habits/JournalSheets$Sheet;->bar:Landroid/widget/LinearLayout;
   .line 139
     iget-object v1, p0, Lapp/personal/habits/JournalSheets$Sheet;->bar:Landroid/widget/LinearLayout;
-    const v3, 785641463
+    const v3, 318767103
     iget-object v4, p0, Lapp/personal/habits/JournalSheets$Sheet;->a:Lapp/personal/habits/MainActivity;
     invoke-static { v4, v8 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v4
@@ -1021,8 +1021,8 @@
     invoke-virtual { v5, v0, v1, v2, v7 }, Landroid/widget/TextView;->setPadding(IIII)V
   .line 338
     iget-object v0, p0, Lapp/personal/habits/JournalSheets$Sheet;->a:Lapp/personal/habits/MainActivity;
-    const v1, -787540439
-    const v2, 701755383
+    const v1, -16051680
+    const v2, 536870911
     const/high16 v7, 16768
     invoke-static { v0, v1, v2, v7 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
