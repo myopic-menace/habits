@@ -49,6 +49,7 @@ jobs:
           if [ "${{ inputs.prune }}" = "true" ]; then
             for T in $(gh release list --limit 100 --json tagName --jq '.[].tagName'); do
               V="${T#v}"
-              ls releases/*-"$V".apk >/dev/null 2>&1 || { gh release delete "$T" --cleanup-tag -y; echo "pruned $T"; }
+              M=(releases/*-"$V".apk)
+              [ ${#M[@]} -gt 0 ] || { gh release delete "$T" --cleanup-tag -y; echo "pruned $T"; }
             done
           fi
