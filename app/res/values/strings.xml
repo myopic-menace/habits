@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Habits</string>
+    <string name="grid_widget_desc">Today\'s habits as rings. Tap one to check in.</string>
+    <string name="grid_widget_name">Habits rings</string>
+    <string name="habits_widget_desc">Today\'s habits. Tap one to check in.</string>
+    <string name="habits_widget_name">Habits list</string>
+    <string name="journal_widget_desc">Check in with a mood and open the morning or evening journal</string>
+    <string name="journal_widget_name">Mind</string>
+    <string name="today_widget_desc">Today\'s habits and due tasks together.</string>
+    <string name="today_widget_name">Today</string>
+    <string name="todo_widget_desc">Tasks due now from one list, or a checklist.</string>
+    <string name="todo_widget_name">To-do</string>
+</resources>

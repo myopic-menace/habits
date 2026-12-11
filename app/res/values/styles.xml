@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55a8e4f2</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#a8e4f2</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#a8e4f2</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.Coral" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55efa8c8</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.Coral</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#efa8c8</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#efa8c8</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.Coral</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.Coral</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.Mint" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#5586dccb</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.Mint</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#86dccb</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#86dccb</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.Mint</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.Mint</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.Mono" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55d3eff7</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.Mono</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#d3eff7</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#d3eff7</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.Mono</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.Mono</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.Peri" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55bfd2ff</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.Peri</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#bfd2ff</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#bfd2ff</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.Peri</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.Peri</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.Violet" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55b3a4e8</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.Violet</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#b3a4e8</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">#b3a4e8</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.Violet</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.Violet</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="AppTheme.You" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@color/glass_bg</item>
+        <item name="android:textColorHighlight">#55a8e4f2</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:alertDialogTheme">@style/GlassDialog.You</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">@color/you_accent</item>
+        <item name="android:colorPrimary">@color/glass_bg</item>
+        <item name="android:colorPrimaryDark">@color/glass_bg</item>
+        <item name="android:colorAccent">@color/you_accent</item>
+        <item name="android:timePickerDialogTheme">@style/GlassDialog.You</item>
+        <item name="android:datePickerDialogTheme">@style/GlassDialog.You</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="GlassDialog" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#a8e4f2</item>
+        <item name="android:colorAccent">#a8e4f2</item>
+    </style>
+    <style name="GlassDialog.Coral" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#efa8c8</item>
+        <item name="android:colorAccent">#efa8c8</item>
+    </style>
+    <style name="GlassDialog.Mint" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#86dccb</item>
+        <item name="android:colorAccent">#86dccb</item>
+    </style>
+    <style name="GlassDialog.Mono" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#d3eff7</item>
+        <item name="android:colorAccent">#d3eff7</item>
+    </style>
+    <style name="GlassDialog.Peri" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#bfd2ff</item>
+        <item name="android:colorAccent">#bfd2ff</item>
+    </style>
+    <style name="GlassDialog.Violet" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">#b3a4e8</item>
+        <item name="android:colorAccent">#b3a4e8</item>
+    </style>
+    <style name="GlassDialog.You" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorBackground">@color/glass_card</item>
+        <item name="android:textColorPrimary">@color/glass_text</item>
+        <item name="android:textColorSecondary">@color/glass_sub</item>
+        <item name="android:windowBackground">@drawable/dialog_glass</item>
+        <item name="android:textColorHint">@color/glass_sub</item>
+        <item name="android:popupMenuStyle">@style/GlassPopup</item>
+        <item name="android:colorControlNormal">@color/glass_sub</item>
+        <item name="android:colorControlActivated">@color/you_accent</item>
+        <item name="android:colorAccent">@color/you_accent</item>
+    </style>
+    <style name="GlassPopup" parent="@android:style/Widget.DeviceDefault.PopupMenu">
+        <item name="android:popupBackground">@drawable/popup_glass</item>
+    </style>
+</resources>
