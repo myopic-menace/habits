@@ -29,4 +29,8 @@ cp build/base.apk build/unsigned.apk && (cd build && zip -q unsigned.apk classes
 $TC/bt/linux-x86/bin/zipalign -f -p 4 build/unsigned.apk build/aligned.apk
 java -cp $TC/apksig-out:$TC/tools Sign ${KEY:-$TC/habits.p12} ${PASS:-$(cat $TC/habits-pass.txt)} habits build/aligned.apk build/out/habits-$VN.apk
 java -cp $TC/apksig-out:$TC/tools Sign verify build/out/habits-$VN.apk
+# Signing key guard: the APK must be signed by the key pinned in signing-cert.sha256, or it
+# will not install as an update. Never make a new key to get past this; restore the existing one.
+python3 -I tools/apk-cert.py "build/out/habits-$VN.apk" --expect "$(tr -d ' \n' < signing-cert.sha256)" >/dev/null || { rm -f "build/out/habits-$VN.apk"; echo "✗ Wrong signing key: restore the original key, do not create a new one." >&2; exit 1; }
+echo "▸ Signer matches signing-cert.sha256"
 ls -l build/out/
