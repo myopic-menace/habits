@@ -18,7 +18,7 @@ Notes: [`docs/habits-notes.md`](docs/habits-notes.md).
 
 ## Build
 
-`VC=23 VN=5.3.1 ./build.sh`, with `TC` pointing to the toolchain (aapt2, android-34 android.jar, dx/zipalign, dex2jar 2.4.27 from ThexXTURBOXx, compiled apksig + `tools/Sign.java` compiled into `$TC/tools`) and `KEY`/`PASS` for the keystore (alias `habits`). If the key ever changes: Settings, Save a backup, uninstall, install, Restore, then re-add widgets and re-link the backup and Obsidian folders.
+`./build.sh` (version from `VC`/`VN` at its top, or override them: `VC=26 VN=6.2 ./build.sh`), with `TC` pointing to the toolchain (aapt2, android-34 android.jar, dx/zipalign, dex2jar 2.4.27 from ThexXTURBOXx, compiled apksig + `tools/Sign.java` compiled into `$TC/tools`) and `KEY`/`PASS` for the keystore (alias `habits`). If the key ever changes: Settings, Save a backup, uninstall, install, Restore, then re-add widgets and re-link the backup and Obsidian folders.
 
 ## Signing key
 
@@ -38,3 +38,13 @@ Installs and updates come from this repo's GitHub Releases, which Obtainium watc
 2. Build and sign with the same key as every earlier release (see Signing key). A different key can't install over the old app.
 3. Commit the APK as `releases/Habits-<version>.apk`, with optional notes in `releases/notes-<version>.md`, along with the source changes. Move the previous APK to `archive/` or delete it.
 4. Push to `main`. `.github/workflows/release.yml` creates release `v<version>` with the APK attached, and Obtainium offers the update.
+
+### Releasing from GitHub (no key on your computer)
+
+GitHub can build and sign a release itself, so any assistant (Claude, ChatGPT/Codex) or a person can ship from the repository alone:
+
+1. Bump `VC` and `VN` near the top of `build.sh`, add `releases/notes-<version>.md`, and push to `main`.
+2. Run **Actions > Build and sign release > Run workflow** on `main`. It sets up the toolchain (`tools/toolchain.sh`, pinned downloads), restores the key from the repository secrets `HABITS_KEYSTORE_B64` and `HABITS_KEYSTORE_PASSWORD`, runs `build.sh` (which refuses any key but the pinned one), commits `releases/Habits-<version>.apk` in place of the previous APK, and starts the publish workflow.
+3. Tick **dry run** to only build and sign, with nothing committed or published.
+
+The secrets hold the same saved key as above. If they are missing the workflow stops; never replace them with a new key.
