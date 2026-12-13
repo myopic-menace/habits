@@ -6,10 +6,10 @@
 #    To change another class: write it in java/, delete its smali files (name-u002f... incl. $inner ones).
 #  - decompiled/: jadx output for reading only (not compiled).
 # Needs TC with: aapt2, aj/android-34/android.jar, bt (dx.jar, zipalign, libc++), d2j, apksig-out, tools/Sign.class (compile tools/Sign.java against apksig-out).
-# Key: KEY=habits.p12 PASS=... (alias habits). Usage: VC=22 VN=5.3 ./build.sh
+# Key: KEY=habits.p12 PASS=... (alias habits). Toolchain: TC=... tools/toolchain.sh. Usage: ./build.sh (or VC=.. VN=.. ./build.sh)
 set -e
 TC=${TC:-$HOME/tc}
-VC=${VC:?}; VN=${VN:?}
+VC=${VC:-25}; VN=${VN:-6.1}   # current release; bump both for the next one
 cd "$(dirname "$0")"
 export LD_LIBRARY_PATH=$TC/bt/linux-x86/lib64
 D=$(dirname $(find $TC/d2j -name d2j-smali.sh))
