@@ -82,7 +82,7 @@
   .line 82
     iget-object v0, p0, Lapp/personal/habits/IconPicker$2;->val$c:Landroid/content/Context;
     const v1, -16051680
-    const v2, 536870911
+    const v2, 701755383
     const/high16 v3, 16736
     invoke-static { v0, v1, v2, v3 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0

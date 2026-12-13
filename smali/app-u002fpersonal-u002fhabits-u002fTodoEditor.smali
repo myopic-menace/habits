@@ -1743,7 +1743,7 @@
   :L3
   .line 60
     const v0, -16051680
-    const v1, 536870911
+    const v1, 701755383
     invoke-static { p0, v0, v1, p3 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     goto :L1

@@ -658,7 +658,7 @@
   .line 38
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const v4, -16051680
-    const v5, 536870911
+    const v5, 701755383
     const/high16 v11, 16800
     invoke-static { v0, v4, v5, v11 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0

@@ -385,7 +385,7 @@
   .line 138
     new-instance v0, Lapp/personal/habits/Glass$Panel;
     const v1, -16051680
-    const v2, 536870911
+    const v2, 701755383
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
@@ -401,15 +401,15 @@
   .prologue
   .line 124
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -232378811
-    const v2, 536870911
+    const v1, -14734526
+    const v2, 701755383
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
-    const/high16 v4, 16768
+    const/high16 v4, 16800
     invoke-static { p0, v4 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v4
-    const/4 v5, 1
+    const/4 v5, 0
     invoke-direct/range { v0 .. v5 }, Lapp/personal/habits/Glass$Panel;-><init>(IIFFZ)V
     return-object v0
 .end method
@@ -419,14 +419,14 @@
   .prologue
   .line 128
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -232378811
-    const v2, 536870911
+    const v1, -14734526
+    const v2, 701755383
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
     invoke-static { p0, p1 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v4
-    const/4 v5, 1
+    const/4 v5, 0
     invoke-direct/range { v0 .. v5 }, Lapp/personal/habits/Glass$Panel;-><init>(IIFFZ)V
     return-object v0
 .end method
@@ -677,14 +677,14 @@
   .prologue
   .line 133
     new-instance v0, Lapp/personal/habits/Glass$Panel;
-    const v1, -149479114
-    const v2, 536870911
+    const v1, -14602940
+    const v2, 701755383
     const/high16 v3, 16256
     invoke-static { p0, v3 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v3
     invoke-static { p0, p1 }, Lapp/personal/habits/Glass;->dpf(Landroid/content/Context;F)F
     move-result v4
-    const/4 v5, 1
+    const/4 v5, 0
     invoke-direct/range { v0 .. v5 }, Lapp/personal/habits/Glass$Panel;-><init>(IIFFZ)V
     return-object v0
 .end method

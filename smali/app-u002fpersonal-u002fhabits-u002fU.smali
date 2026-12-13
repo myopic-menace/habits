@@ -525,7 +525,7 @@
   :L3
   .line 165
     const v0, -16051680
-    const v2, 536870911
+    const v2, 701755383
     int-to-float v3, p3
     invoke-static { p0, v0, v2, v3 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
@@ -780,7 +780,7 @@
   :L3
   .line 147
     const v0, -16051680
-    const v1, 536870911
+    const v1, 701755383
     invoke-static { p0, v0, v1, v2 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     goto :L1

@@ -2,7 +2,7 @@
 
 Ev's personal habit tracker and wellness app (package `app.personal.habits`), Streaks-style: habit types (check-ins, amounts, timers, avoid-habits), recurring to-dos with side quests and no-due-date repeatables, a dice roll that picks a random task, home-screen widgets, gratitude and wind-down journals, mood tracking, breathing exercises (breaths-per-minute styles plus Custom, vibration styles), a Focus/Pomodoro timer, backup/restore and an Obsidian journal export.
 
-**Latest release: 5.3.1 (versionCode 23)**, in `releases/Habits-5.3.1.apk`. This is the complete source of 5.3.1.
+**Latest release: 6.1 (versionCode 25)**, the Frostline look, in `releases/Habits-6.1.apk`. This is its complete source.
 
 ## Layout (source recovered from the 5.2.2 APK, Nov 2026)
 
@@ -22,7 +22,7 @@ Notes: [`docs/habits-notes.md`](docs/habits-notes.md).
 
 ## Signing key
 
-Not in this repository, on purpose. Every release must be signed with the same key to install over the previous one and keep data. The key and its password are kept in the Apps project files on claude.ai (knowledge/claude/: `habits-signing-key.md`). Build scripts read the password from a file or `KEY_PASS`; none is stored here.
+Not in this repository, on purpose. Every release must be signed with the same key to install over the previous one and keep data. Builds, by a person or an assistant, must use only the saved key below; never create a new one. If it can't be found, stop and ask. `signing-cert.sha256` pins its certificate and the build and release workflow refuse anything else. The key and its password are kept in the Apps project files on claude.ai (knowledge/claude/: `habits-signing-key.md`). Build scripts read the password from a file or `KEY_PASS`; none is stored here.
 
 ## Building
 

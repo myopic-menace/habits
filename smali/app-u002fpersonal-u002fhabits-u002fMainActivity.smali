@@ -1393,7 +1393,7 @@
     move-result-object v10
   .line 525
     if-eqz v2, :L7
-    sget v1, Lapp/personal/habits/Glass;->ACCENT:I
+    const v1, -985862
   :L4
     invoke-static { p0, v10, v1 }, Lapp/personal/habits/Ico;->get(Landroid/content/Context;Ljava/lang/String;I)Landroid/graphics/drawable/Drawable;
     move-result-object v1

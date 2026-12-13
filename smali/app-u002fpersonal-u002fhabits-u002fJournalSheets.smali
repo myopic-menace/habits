@@ -1297,7 +1297,7 @@
     invoke-virtual { v7, v3, v4, v8, v0 }, Landroid/widget/TextView;->setPadding(IIII)V
   .line 624
     const v3, -16051680
-    const v4, 536870911
+    const v4, 701755383
     const/high16 v8, 16768
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v8 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;

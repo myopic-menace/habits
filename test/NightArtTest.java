@@ -1,6 +1,6 @@
 package app.personal.habits;
 
-/** Night sky: right size, opaque, darker at the top than the bottom, and secondary text keeps 7:1 against the glow at its brightest. */
+/** Frostline backdrop: right size, opaque, glows in the corners, and secondary text keeps 7:1 against the glow at its brightest. */
 final class NightArtTest {
     static double lum(int c) {
         double[] v = new double[3];
@@ -13,10 +13,10 @@ final class NightArtTest {
         if (px.length != w * h) throw new AssertionError("size");
         for (int p : px) if ((p >>> 24) != 255) throw new AssertionError("alpha");
         int[] plain = NightArt.render(w, h, 0.5f);
-        double max = lum(plain[(int) (w * 0.9f)]);   // the navy glow's centre, top right (stars are single soft pixels)
+        double max = Math.max(lum(plain[0]), lum(plain[w * h - 1]));   // the glows' centres, top left and bottom right (stars are single soft pixels)
         double ratio = (lum(0xFFCAD4E5) + 0.05) / (max + 0.05);   // secondary text on the brightest point
         if (ratio < 7) throw new AssertionError("contrast " + ratio);
-        if (lum(px[w / 4]) > lum(px[(h - 1) * w + w / 4])) throw new AssertionError("top should be darker");
+        if (lum(px[0]) <= lum(px[(h / 2) * w + w / 2])) throw new AssertionError("top left should glow");
         System.out.println("NIGHTART OK contrast " + String.format("%.1f", ratio));
     }
 }
