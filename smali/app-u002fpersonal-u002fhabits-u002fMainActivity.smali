@@ -860,70 +860,11 @@
 .end method
 
 .method private habitsEyebrow(Lapp/personal/habits/Store$Data;Ljava/time/LocalDate;)Ljava/lang/String;
-  .registers 8
+  .registers 4
   .prologue
-    const/4 v0, 0
-  .line 629
-    invoke-virtual { p1 }, Lapp/personal/habits/Store$Data;->onVacation()Z
-    move-result v1
-    if-eqz v1, :L1
-    const-string v0, "VACATION MODE"
-  :L0
-  .line 636
+    invoke-static { p1, p2 }, Lapp/personal/habits/Hero;->eyebrow(Lapp/personal/habits/Store$Data;Ljava/time/LocalDate;)Ljava/lang/String;
+    move-result-object v0
     return-object v0
-  :L1
-  .line 631
-    iget-object v1, p1, Lapp/personal/habits/Store$Data;->habits:Ljava/util/ArrayList;
-    invoke-virtual { v1 }, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-    move-result-object v3
-    move v1, v0
-    move v2, v0
-  :L2
-    invoke-interface { v3 }, Ljava/util/Iterator;->hasNext()Z
-    move-result v0
-    if-eqz v0, :L4
-    invoke-interface { v3 }, Ljava/util/Iterator;->next()Ljava/lang/Object;
-    move-result-object v0
-    check-cast v0, Lapp/personal/habits/Habit;
-  .line 632
-    invoke-virtual { v0, p2 }, Lapp/personal/habits/Habit;->scheduled(Ljava/time/LocalDate;)Z
-    move-result v4
-    if-eqz v4, :L2
-  .line 633
-    add-int/lit8 v2, v2, 1
-  .line 634
-    invoke-virtual { v0, p2 }, Lapp/personal/habits/Habit;->complete(Ljava/time/LocalDate;)Z
-    move-result v0
-    if-eqz v0, :L6
-    add-int/lit8 v0, v1, 1
-  :L3
-    move v1, v0
-  .line 635
-    goto :L2
-  :L4
-  .line 636
-    if-nez v2, :L5
-    const-string v0, "NOTHING TODAY"
-    goto :L0
-  :L5
-    new-instance v0, Ljava/lang/StringBuilder;
-    invoke-direct { v0 }, Ljava/lang/StringBuilder;-><init>()V
-    invoke-virtual { v0, v1 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v0
-    const-string v1, " OF "
-    invoke-virtual { v0, v1 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-virtual { v0, v2 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v0
-    const-string v1, " DONE TODAY"
-    invoke-virtual { v0, v1 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-    move-result-object v0
-    goto :L0
-  :L6
-    move v0, v1
-    goto :L3
 .end method
 
 .method private handleIntent(Landroid/content/Intent;)V

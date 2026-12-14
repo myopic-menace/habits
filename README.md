@@ -2,7 +2,7 @@
 
 Ev's personal habit tracker and wellness app (package `app.personal.habits`), Streaks-style: habit types (check-ins, amounts, timers, avoid-habits), recurring to-dos with side quests and no-due-date repeatables, a dice roll that picks a random task, home-screen widgets, gratitude and wind-down journals, mood tracking, breathing exercises (breaths-per-minute styles plus Custom, vibration styles), a Focus/Pomodoro timer, backup/restore and an Obsidian journal export.
 
-**Latest release: 6.1 (versionCode 25)**, the Frostline look, in `releases/Habits-6.1.apk`. This is its complete source.
+**Latest release: 6.2 (versionCode 26)**, Frostline polish, built by the "Build and sign release" workflow into `releases/`. This is its complete source.
 
 ## Layout (source recovered from the 5.2.2 APK, Nov 2026)
 

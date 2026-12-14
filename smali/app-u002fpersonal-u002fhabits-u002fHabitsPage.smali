@@ -916,7 +916,7 @@
     move-result-object v1
     invoke-virtual { p0, v1 }, Lapp/personal/habits/Habit;->weekSum(Ljava/time/LocalDate;)D
     move-result-wide v2
-    invoke-virtual { p0, v2, v3 }, Lapp/personal/habits/Habit;->fmt(D)Ljava/lang/String;
+    invoke-static { p0, v2, v3 }, Lapp/personal/habits/Hero;->lead(Lapp/personal/habits/Habit;D)Ljava/lang/String;
     move-result-object v1
     invoke-virtual { v0, v1 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v0
@@ -990,7 +990,7 @@
     invoke-direct { v0 }, Ljava/lang/StringBuilder;-><init>()V
     invoke-virtual { p0, p1 }, Lapp/personal/habits/Habit;->value(Ljava/time/LocalDate;)D
     move-result-wide v2
-    invoke-virtual { p0, v2, v3 }, Lapp/personal/habits/Habit;->fmt(D)Ljava/lang/String;
+    invoke-static { p0, v2, v3 }, Lapp/personal/habits/Hero;->lead(Lapp/personal/habits/Habit;D)Ljava/lang/String;
     move-result-object v1
     invoke-virtual { v0, v1 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v0
@@ -1436,6 +1436,10 @@
     goto :L1
   :L5
   .line 95
+    iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
+    move-object/from16 v2, p1
+    move-object/from16 v3, p2
+    invoke-static { v1, v2, v3 }, Lapp/personal/habits/Hero;->progress(Lapp/personal/habits/MainActivity;Landroid/widget/LinearLayout;Lapp/personal/habits/Store$Data;)V
     new-instance v6, Ljava/util/ArrayList;
     invoke-direct { v6 }, Ljava/util/ArrayList;-><init>()V
   .line 96

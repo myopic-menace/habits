@@ -9,7 +9,7 @@
 # Key: KEY=habits.p12 PASS=... (alias habits). Toolchain: TC=... tools/toolchain.sh. Usage: ./build.sh (or VC=.. VN=.. ./build.sh)
 set -e
 TC=${TC:-$HOME/tc}
-VC=${VC:-25}; VN=${VN:-6.1}   # current release; bump both for the next one
+VC=${VC:-26}; VN=${VN:-6.2}   # current release; bump both for the next one
 cd "$(dirname "$0")"
 export LD_LIBRARY_PATH=$TC/bt/linux-x86/lib64
 D=$(dirname $(find $TC/d2j -name d2j-smali.sh))
