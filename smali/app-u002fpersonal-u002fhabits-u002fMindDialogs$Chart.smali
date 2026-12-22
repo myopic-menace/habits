@@ -84,7 +84,7 @@
     div-float v10, v9, v11
   .line 410
     iget-object v0, p0, Lapp/personal/habits/MindDialogs$Chart;->p:Landroid/graphics/Paint;
-    const v1, 450097143
+    const v1, 0x1affffff
     invoke-virtual { v0, v1 }, Landroid/graphics/Paint;->setColor(I)V
   .line 411
     const/4 v0, 1
@@ -136,7 +136,7 @@
     if-nez v0, :L4
   .line 420
     iget-object v0, p0, Lapp/personal/habits/MindDialogs$Chart;->p:Landroid/graphics/Paint;
-    const v3, 1727067386
+    const v3, 0x66f4f6fa
     invoke-virtual { v0, v3 }, Landroid/graphics/Paint;->setColor(I)V
   .line 421
     sub-float v0, v7, v10

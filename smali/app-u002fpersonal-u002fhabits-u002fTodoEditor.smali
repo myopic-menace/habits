@@ -486,7 +486,7 @@
   .line 106
     const-string v4, ""
     const/4 v5, 0
-    const v6, -4205825
+    const v6, -0x3c2b01
     move-object/from16 v0, p0
     invoke-static { v0, v10, v4, v5, v6 }, Lapp/personal/habits/U;->chip(Landroid/content/Context;Lapp/personal/habits/U$Theme;Ljava/lang/String;ZI)Landroid/widget/TextView;
     move-result-object v12
@@ -528,7 +528,7 @@
   .line 112
     const-string v4, "Side quest: no due date and never overdue. It sits in Anytime as something to do whenever you're up for it, and stays after you check it off, so you can do it again."
     const/high16 v5, 16704
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -681,7 +681,7 @@
   .line 148
     const-string v4, ""
     const/high16 v5, 16704
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -715,7 +715,7 @@
   .line 153
     const-string v4, "Every"
     const/high16 v5, 16752
-    const v6, -985862
+    const v6, -0xb0906
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -728,7 +728,7 @@
   .line 154
     const-string v4, ""
     const/high16 v5, 16752
-    const v6, -985862
+    const v6, -0xb0906
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -825,7 +825,7 @@
   .line 169
     const-string v4, ""
     const/high16 v5, 16704
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -875,7 +875,7 @@
     invoke-static { v5 }, Lapp/personal/habits/U;->short2(Ljava/lang/String;)Ljava/lang/String;
     move-result-object v5
     const/high16 v6, 16720
-    const v7, -985862
+    const v7, -0xb0906
     const/4 v8, 1
     move-object/from16 v0, p0
     invoke-static { v0, v5, v6, v7, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -984,7 +984,7 @@
     const-string v4, "Last"
   :L45
     const/high16 v7, 16720
-    const v8, -985862
+    const v8, -0xb0906
     const/4 v9, 1
     move-object/from16 v0, p0
     invoke-static { v0, v4, v7, v8, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1095,7 +1095,7 @@
   .line 217
     const-string v5, "Clear"
     const/high16 v6, 16736
-    const v7, -4273445
+    const v7, -0x342c18
     const/4 v8, 1
     move-object/from16 v0, p0
     invoke-static { v0, v5, v6, v7, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1146,7 +1146,7 @@
   .line 226
     const-string v5, "Clear"
     const/high16 v6, 16736
-    const v7, -4273445
+    const v7, -0x342c18
     const/4 v8, 1
     move-object/from16 v0, p0
     invoke-static { v0, v5, v6, v7, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1181,7 +1181,7 @@
   .line 231
     const-string v4, "Keep reminding until it's done"
     const/high16 v5, 16720
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1311,7 +1311,7 @@
   .line 250
     const-string v4, ""
     const/high16 v5, 16704
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1435,7 +1435,7 @@
     invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v4
     const/high16 v6, 16720
-    const v7, -4273445
+    const v7, -0x342c18
     const/4 v8, 0
   .line 270
     move-object/from16 v0, p0
@@ -1738,12 +1738,12 @@
     return-void
   :L2
   .line 59
-    const v0, -985862
+    const v0, -0xb0906
     goto :L0
   :L3
   .line 60
-    const v0, -16051680
-    const v1, 701755383
+    const v0, 0x14ffffff
+    const v1, 0x21ffffff
     invoke-static { p0, v0, v1, p3 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     goto :L1

@@ -98,7 +98,7 @@
     invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v4
     const/high16 v5, 16720
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
   .line 25
     move-object/from16 v0, p0
@@ -120,7 +120,7 @@
     const/16 v4, 17
     invoke-virtual { v15, v4 }, Landroid/widget/EditText;->setGravity(I)V
   .line 32
-    const v4, -985862
+    const v4, -0xb0906
     invoke-virtual { v15, v4 }, Landroid/widget/EditText;->setTextColor(I)V
   .line 33
     move-object/from16 v0, p2
@@ -284,7 +284,7 @@
     invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v4
     const/high16 v5, 16704
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;

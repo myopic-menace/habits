@@ -111,6 +111,8 @@
 
 .method static buildHabits(Landroid/content/Context;IZ)Landroid/widget/RemoteViews;
   .registers 16
+
+    invoke-static/range { p0 .. p1 }, Lapp/personal/habits/Dusk;->widgetId(Landroid/content/Context;I)V
   .prologue
     const v12, 2130903060
     const/4 v11, 0
@@ -168,6 +170,7 @@
     const v4, 2130968580
   :L4
     invoke-direct { v8, v9, v4 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v8 .. v8 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 153
     const-string v9, "Habits"
     if-nez v3, :L11
@@ -204,6 +207,7 @@
     move-result-object v9
     const v10, 2130968588
     invoke-direct { v6, v9, v10 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v6 .. v6 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 161
     const-class v9, Lapp/personal/habits/HabitsWidgetService;
     const-string v10, "mini"
@@ -282,6 +286,8 @@
 
 .method static buildToday(Landroid/content/Context;I)Landroid/widget/RemoteViews;
   .registers 15
+
+    invoke-static/range { p0 .. p1 }, Lapp/personal/habits/Dusk;->widgetId(Landroid/content/Context;I)V
   .prologue
     const/4 v12, 0
     const/4 v9, 1
@@ -369,6 +375,7 @@
     move-result-object v0
     const v5, 2130968591
     invoke-direct { v11, v0, v5 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v11 .. v11 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 249
     const-string v5, "Today"
     if-nez v10, :L17
@@ -537,6 +544,8 @@
 
 .method static buildTodo(Landroid/content/Context;I)Landroid/widget/RemoteViews;
   .registers 15
+
+    invoke-static/range { p0 .. p1 }, Lapp/personal/habits/Dusk;->widgetId(Landroid/content/Context;I)V
   .prologue
   .line 199
     invoke-static { p0 }, Lapp/personal/habits/Glass;->init(Landroid/content/Context;)V
@@ -576,7 +585,7 @@
   :L2
   .line 208
     if-eqz v5, :L13
-    const v2, -4205825
+    const v2, -0x3c2b01
   :L3
   .line 209
     if-nez v3, :L16
@@ -596,6 +605,7 @@
     move-result-object v0
     const v10, 2130968592
     invoke-direct { v9, v0, v10 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v9 .. v9 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 213
     if-nez v8, :L18
     const-string v0, ""
@@ -1140,6 +1150,7 @@
     move-result-object v0
     const v2, 2130968589
     invoke-direct { v1, v0, v2 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v1 .. v1 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 124
     invoke-static { p2 }, Lapp/personal/habits/Ring$Look;->plain(I)Lapp/personal/habits/Ring$Look;
     move-result-object v0
@@ -1293,6 +1304,7 @@
     move-result-object v1
     const v2, 2130968590
     invoke-direct { v0, v1, v2 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v0 .. v0 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 111
     sget v1, Lapp/personal/habits/Glass;->ACCENT:I
     invoke-static { v1 }, Lapp/personal/habits/Ring$Look;->plain(I)Lapp/personal/habits/Ring$Look;

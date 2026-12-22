@@ -26,7 +26,7 @@
 .method private backupWarning(Lapp/personal/habits/Store$Data;Ljava/time/LocalDate;)Landroid/view/View;
   .registers 15
   .prologue
-    const v11, -1070904
+    const v11, -0x4f38
     const/high16 v10, 16672
     const/high16 v9, 16576
     const/4 v0, 0
@@ -107,7 +107,7 @@
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
     const/high16 v4, 16720
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { v3, v0, v4, v5, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 125
@@ -129,7 +129,7 @@
   .line 128
     iget-object v0, p0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     const-string v3, "x"
-    const v4, -4273445
+    const v4, -0x342c18
     const/16 v5, 32
     invoke-static { v0, v3, v4, v5, v8 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
     move-result-object v0
@@ -441,7 +441,7 @@
     iget-object v3, p0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     const-string v4, "Your week in review"
     const/high16 v5, 16752
-    const v6, -985862
+    const v6, -0xb0906
     invoke-static { v3, v4, v5, v6, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v3
     invoke-virtual { v2, v3 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -453,7 +453,7 @@
     invoke-virtual { v0 }, Lapp/personal/habits/Review$Line;->toString()Ljava/lang/String;
     move-result-object v0
     const/high16 v4, 16712
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-static { v3, v0, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 160
@@ -471,7 +471,7 @@
   .line 164
     iget-object v0, p0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "chevron-right"
-    const v3, 1727067386
+    const v3, 0x66f4f6fa
     const/16 v4, 18
     invoke-static { v0, v2, v3, v4 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v0
@@ -540,7 +540,7 @@
     iget-object v2, p0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     iget-object v3, p1, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
     const/high16 v4, 16704
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { v2, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
   .line 201
@@ -570,7 +570,7 @@
     invoke-static { p1, p2, p3 }, Lapp/personal/habits/TodayPage;->small(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v3
     const/high16 v4, 16688
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-static { v2, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
   .line 207
@@ -1195,7 +1195,7 @@
   :L26
   .line 80
     const/high16 v4, 16752
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
   .line 78
     invoke-static { v3, v2, v4, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1284,7 +1284,7 @@
     const-string v3, "calendar"
     const-string v4, "Coming up"
     const/4 v5, 0
-    const v6, -4273445
+    const v6, -0x342c18
     invoke-static { v2, v3, v4, v5, v6 }, Lapp/personal/habits/U;->header(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Landroid/view/View;
     move-result-object v2
     move-object/from16 v0, p1
@@ -1341,7 +1341,7 @@
     invoke-virtual { v2 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v2
     const/high16 v4, 16720
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v6, 0
     invoke-static { v3, v2, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
@@ -1381,7 +1381,7 @@
     iget-object v2, v0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     const-string v3, "Add habits from the Habits tab. They'll show up here as rings you can tap."
     const/high16 v4, 16720
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v6, 0
     invoke-static { v2, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2

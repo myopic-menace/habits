@@ -170,7 +170,7 @@
   .line 196
     invoke-virtual { v2 }, Lapp/personal/habits/FocusPlan;->title()Ljava/lang/String;
     move-result-object v0
-    const v3, -985862
+    const v3, -0xb0906
     const/4 v4, 1
     invoke-static { p0, v0, v8, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -190,7 +190,7 @@
     invoke-virtual { v1, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
   .line 200
     const-string v0, "player-stop"
-    const v3, -4273445
+    const v3, -0x342c18
     const/16 v4, 36
     invoke-static { p0, v0, v3, v4, v6 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
     move-result-object v0
@@ -441,7 +441,7 @@
   .line 221
     invoke-virtual { v0, p2 }, Landroid/widget/Chronometer;->setTextSize(F)V
   .line 222
-    const v1, -985862
+    const v1, -0xb0906
     invoke-virtual { v0, v1 }, Landroid/widget/Chronometer;->setTextColor(I)V
   .line 223
     invoke-static { }, Lapp/personal/habits/U;->medium()Landroid/graphics/Typeface;
@@ -925,7 +925,7 @@
     move-result-object v0
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
-    const v3, -4273445
+    const v3, -0x342c18
   .line 252
     invoke-static { p0, v0, v6, v3, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1032,7 +1032,7 @@
     invoke-virtual { v7, v0, v1, v2, v4 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 283
     const-string v0, "Keeps running with the app closed. You'll get a buzz when it's time for a break, with a quick task from your list to do."
-    const v1, -4273445
+    const v1, -0x342c18
     invoke-static { p0, v0, v6, v1, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 285
@@ -1058,7 +1058,7 @@
     invoke-virtual { v7, v5 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
   .line 292
     const-string v0, ""
-    const v2, -3484443
+    const v2, -0x342c18
     invoke-static { p0, v0, v6, v2, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v6
   .line 293
@@ -1178,7 +1178,7 @@
     invoke-virtual { v6, v2, v0, v2, v2 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 356
     const/high16 v0, 16736
-    const v1, -985862
+    const v1, -0xb0906
     invoke-static { p0, p1, v0, v1, v2 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
     const/high16 v1, 16256

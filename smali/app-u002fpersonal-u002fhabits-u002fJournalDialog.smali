@@ -144,7 +144,7 @@
     const/4 v1, 0
     aget-object v1, v6, v1
     const/high16 v5, 16800
-    const v7, -985862
+    const v7, -0xb0906
     const/4 v9, 0
     move-object/from16 v0, p0
     invoke-static { v0, v1, v5, v7, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -184,7 +184,7 @@
     if-le v1, v5, :L4
   .line 52
     const-string v1, "arrows-shuffle"
-    const v5, -4273445
+    const v5, -0x342c18
     const/16 v9, 36
     const/4 v10, 0
     move-object/from16 v0, p0
@@ -293,7 +293,7 @@
   .line 78
     const-string v1, "It counts once every line has something in it. A few words is plenty."
     const/high16 v2, 16704
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v1, v2, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;

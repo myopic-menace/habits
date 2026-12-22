@@ -436,10 +436,10 @@
     const/high16 v1, 16752
     invoke-virtual { v8, v1 }, Landroid/widget/EditText;->setTextSize(F)V
   .line 39
-    const v1, -985862
+    const v1, -0xb0906
     invoke-virtual { v8, v1 }, Landroid/widget/EditText;->setTextColor(I)V
   .line 40
-    const v1, -4273445
+    const v1, -0x342c18
     invoke-virtual { v8, v1 }, Landroid/widget/EditText;->setHintTextColor(I)V
   .line 41
     if-eqz v2, :L8

@@ -237,7 +237,7 @@
   .line 262
     iget-object v3, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v4, "x"
-    const v8, -4273445
+    const v8, -0x342c18
     const/16 v9, 34
     const/4 v10, 0
     invoke-static { v3, v4, v8, v9, v10 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
@@ -293,7 +293,7 @@
     const-string v4, ""
     goto :L5
   :L10
-    const v4, -985862
+    const v4, -0xb0906
     goto :L6
   :L11
   .line 274
@@ -302,7 +302,7 @@
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v1, "None coming up."
     const/high16 v2, 16736
-    const v3, -4273445
+    const v3, -0x342c18
     const/4 v4, 0
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -366,7 +366,7 @@
   .line 335
     iget-object v2, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v3, 16752
-    const v4, -985862
+    const v4, -0xb0906
     const/4 v5, 1
     invoke-static { v2, p2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
@@ -374,7 +374,7 @@
   .line 336
     iget-object v2, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v3, 16712
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-static { v2, p3, v3, v4, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
   .line 337
@@ -404,7 +404,7 @@
   .line 322
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v1, 16704
-    const v2, -4273445
+    const v2, -0x342c18
     invoke-static { v0, p1, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 323
@@ -657,15 +657,15 @@
   :L3
   .line 38
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
-    const v4, -16051680
-    const v5, 701755383
+    const v4, 0x14ffffff
+    const v5, 0x21ffffff
     const/high16 v11, 16800
     invoke-static { v0, v4, v5, v11 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     goto :L1
   :L4
   .line 42
-    const v0, -985862
+    const v0, -0xb0906
     goto :L2
   :L5
   .line 59
@@ -1177,7 +1177,7 @@
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v1, "Weeks start on"
     const/high16 v2, 16752
-    const v3, -985862
+    const v3, -0xb0906
     const/4 v4, 0
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1255,7 +1255,7 @@
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v3, "Vacation mode"
     const/high16 v4, 16752
-    const v5, -985862
+    const v5, -0xb0906
     const/4 v7, 0
     invoke-static { v0, v3, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1268,7 +1268,7 @@
     const-string v0, "On: streaks are paused"
   :L30
     const/high16 v4, 16704
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v7, 0
     invoke-static { v3, v0, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1387,7 +1387,7 @@
     invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v1
     const/high16 v2, 16704
-    const v3, -4273445
+    const v3, -0x342c18
     const/4 v4, 0
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0

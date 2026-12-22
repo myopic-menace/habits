@@ -129,10 +129,10 @@
     const/4 v0, 1
     invoke-virtual { v2, v0 }, Landroid/widget/EditText;->setSingleLine(Z)V
   .line 42
-    const v0, -985862
+    const v0, -0xb0906
     invoke-virtual { v2, v0 }, Landroid/widget/EditText;->setTextColor(I)V
   .line 43
-    const v0, -4273445
+    const v0, -0x342c18
     invoke-virtual { v2, v0 }, Landroid/widget/EditText;->setHintTextColor(I)V
   .line 44
     invoke-virtual { v1, v2 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -157,7 +157,7 @@
     aget-object v8, v6, v0
   .line 51
     const/high16 v9, 16816
-    const v10, -985862
+    const v10, -0xb0906
     const/4 v11, 0
     invoke-static { p0, v8, v9, v10, v11 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v9

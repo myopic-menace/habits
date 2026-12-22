@@ -33,7 +33,7 @@
 .method constructor <init>(Landroid/content/Context;Landroid/view/View;Lapp/personal/habits/U$Theme;F)V
   .registers 12
   .prologue
-    const v6, -15260098
+    const v6, -0xf9f5ec
     const/high16 v3, 16752
     const/4 v5, -1
     const/4 v2, 0
@@ -50,11 +50,11 @@
     iput v0, p0, Lapp/personal/habits/SwipeRow;->slop:I
   .line 29
     invoke-static { p3 }, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-    const v0, -7938869
+    const v0, -0x60001a
     iput v0, p0, Lapp/personal/habits/SwipeRow;->goodColor:I
   .line 30
     invoke-static { p3 }, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-    const v0, -1070904
+    const v0, -0x4f38
     iput v0, p0, Lapp/personal/habits/SwipeRow;->badColor:I
   .line 31
     new-instance v0, Landroid/widget/FrameLayout;

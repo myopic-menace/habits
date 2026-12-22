@@ -602,7 +602,7 @@
     invoke-virtual { v3 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v3
     const-string v4, "How did today go?"
-    const v5, -5004056
+    const v5, -0x1b3f0c
     move-object/from16 v0, p0
     invoke-direct { v2, v0, v3, v4, v5 }, Lapp/personal/habits/JournalSheets$Sheet;-><init>(Lapp/personal/habits/MainActivity;Ljava/lang/String;Ljava/lang/String;I)V
   .line 476
@@ -611,7 +611,7 @@
   .line 477
     const-string v3, "Fill in what you feel like. Everything's optional, and it saves when you close it. Tap a section to open it."
     const/high16 v4, 16720
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v6, 0
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -648,7 +648,7 @@
   .line 496
     const-string v3, "moon"
     const-string v4, "Last night's sleep"
-    const v5, -5004056
+    const v5, -0x1b3f0c
     new-instance v6, Lapp/personal/habits/JournalSheets$6;
     invoke-direct { v6, v13 }, Lapp/personal/habits/JournalSheets$6;-><init>(Lapp/personal/habits/Mind$Day;)V
     iget v7, v13, Lapp/personal/habits/Mind$Day;->sleep:I
@@ -708,7 +708,7 @@
   .line 507
     const-string v3, "tools-kitchen-2"
     const-string v4, "Food & drink"
-    const v5, -7938869
+    const v5, -0x60001a
     new-instance v6, Lapp/personal/habits/JournalSheets$8;
     invoke-direct { v6, v10, v13 }, Lapp/personal/habits/JournalSheets$8;-><init>([Landroid/widget/EditText;Lapp/personal/habits/Mind$Day;)V
   .line 512
@@ -888,7 +888,7 @@
   .line 530
     const-string v4, "Last caffeine at"
     const/high16 v5, 16752
-    const v7, -985862
+    const v7, -0xb0906
     const/4 v11, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v7, v11 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -986,7 +986,7 @@
   .line 572
     const-string v3, "heartbeat"
     const-string v4, "Body"
-    const v5, -1070904
+    const v5, -0x4f38
     new-instance v6, Lapp/personal/habits/JournalSheets$15;
     invoke-direct { v6, v13, v8 }, Lapp/personal/habits/JournalSheets$15;-><init>(Lapp/personal/habits/Mind$Day;[Landroid/widget/EditText;)V
     iget-object v7, v13, Lapp/personal/habits/Mind$Day;->meds:Ljava/util/LinkedHashSet;
@@ -1125,7 +1125,7 @@
   .line 597
     const-string v3, "sparkles"
     const-string v4, "Good things"
-    const v5, -4205825
+    const v5, -0x3c2b01
     new-instance v6, Lapp/personal/habits/JournalSheets$18;
     invoke-direct { v6, v11 }, Lapp/personal/habits/JournalSheets$18;-><init>(Ljava/util/List;)V
   .line 602
@@ -1151,7 +1151,7 @@
     invoke-static { v3, v5 }, Landroid/text/TextUtils;->join(Ljava/lang/CharSequence;Ljava/lang/Iterable;)Ljava/lang/String;
     move-result-object v3
     const/high16 v4, 16736
-    const v6, -3484443
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1270,7 +1270,7 @@
     invoke-virtual { v3 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v3
     const/high16 v4, 16720
-    const v7, -3484443
+    const v7, -0x342c18
     const/4 v8, 0
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v7, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1296,8 +1296,8 @@
     move/from16 v0, v18
     invoke-virtual { v7, v3, v4, v8, v0 }, Landroid/widget/TextView;->setPadding(IIII)V
   .line 624
-    const v3, -16051680
-    const v4, 701755383
+    const v3, 0x14ffffff
+    const v4, 0x21ffffff
     const/high16 v8, 16768
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v8 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
@@ -1456,7 +1456,7 @@
   .line 679
     const-string v3, "school"
     const-string v4, "Learning & hobbies"
-    const v5, -7938869
+    const v5, -0x60001a
     new-instance v6, Lapp/personal/habits/JournalSheets$23;
     invoke-direct { v6, v13, v8 }, Lapp/personal/habits/JournalSheets$23;-><init>(Lapp/personal/habits/Mind$Day;[Landroid/widget/EditText;)V
     iget-object v7, v13, Lapp/personal/habits/Mind$Day;->learning:Ljava/util/LinkedHashSet;
@@ -1565,7 +1565,7 @@
   .line 701
     const-string v3, "note"
     const-string v4, "Notes"
-    const v5, -4273445
+    const v5, -0x342c18
     new-instance v6, Lapp/personal/habits/JournalSheets$26;
     invoke-direct { v6, v8 }, Lapp/personal/habits/JournalSheets$26;-><init>([Landroid/widget/EditText;)V
     const/4 v7, 0
@@ -1644,7 +1644,7 @@
   .line 732
     const-string v3, "Huel, staying vegan, meds and movement you log here also tick the habit with the same name."
     const/high16 v4, 16704
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v6, 0
     move-object/from16 v0, p0
     invoke-static { v0, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1820,7 +1820,7 @@
   .line 825
     const-string v0, "Nothing yet. Your morning gratitude and evening wind-downs will collect here."
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 0
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1992,7 +1992,7 @@
     const/4 v3, 0
   .line 916
     const/high16 v0, 16744
-    const v1, -985862
+    const v1, -0xb0906
     invoke-static { p0, p2, v0, v1, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 917
@@ -2014,7 +2014,7 @@
   .registers 16
   .prologue
     const/4 v13, 0
-    const v12, -4273445
+    const v12, -0x342c18
     const/4 v11, 1
     const/4 v7, 0
   .line 391
@@ -2095,7 +2095,7 @@
   .line 402
     aget-object v1, v2, v7
     const/high16 v6, 16792
-    const v10, -985862
+    const v10, -0xb0906
     invoke-static { p0, v1, v6, v10, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
   .line 403
@@ -2275,7 +2275,7 @@
     const-string p1, "check"
   :L0
     if-eqz p5, :L4
-    const v0, -15260098
+    const v0, -0xf9f5ec
   :L1
     const/16 v2, 20
     invoke-static { p0, p1, v0, v2 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
@@ -2310,7 +2310,7 @@
     invoke-virtual { v2, v0, v5, v5, v5 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 1004
     const/high16 v0, 16760
-    const v3, -985862
+    const v3, -0xb0906
     invoke-static { p0, p3, v0, v3, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
     invoke-virtual { v2, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -2336,7 +2336,7 @@
     invoke-virtual { v1, v2, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
   .line 1010
     const-string v0, "chevron-right"
-    const v2, 1727067386
+    const v2, 0x66f4f6fa
     const/16 v3, 18
     invoke-static { p0, v0, v2, v3 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v0
@@ -2379,7 +2379,7 @@
     goto/16 :L2
   :L6
   .line 1005
-    const v0, -4273445
+    const v0, -0x342c18
     goto :L3
 .end method
 
@@ -2389,7 +2389,7 @@
     const/4 v3, 0
   .line 910
     const/high16 v0, 16712
-    const v1, -4273445
+    const v1, -0x342c18
     const/4 v2, 1
     invoke-static { p0, p2, v0, v1, v2 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -2523,7 +2523,7 @@
     invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
     const/high16 v1, 16720
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 1
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -2641,7 +2641,7 @@
     move-result v4
   .line 976
     const-string v1, "moon"
-    const v2, -5004056
+    const v2, -0x1b3f0c
     const-string v3, "Evening wind-down"
   .line 977
     if-eqz v8, :L35
@@ -2682,7 +2682,7 @@
   .line 984
     const-string v0, "History & reminders  \u203a"
     const/high16 v1, 16712
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 1
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0

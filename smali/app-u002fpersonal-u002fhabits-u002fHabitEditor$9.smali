@@ -941,13 +941,13 @@
     goto :L66
   :L94
   .line 422
-    const v4, -985862
+    const v4, -0xb0906
     goto :L67
   :L95
   .line 423
     iget-object v0, p0, Lapp/personal/habits/HabitEditor$9;->val$a:Lapp/personal/habits/MainActivity;
-    const v6, -16051680
-    const v8, 701755383
+    const v6, 0x14ffffff
+    const v8, 0x21ffffff
     invoke-static { v0, v6, v8, v13 }, Lapp/personal/habits/Glass;->pill(Landroid/content/Context;IIF)Landroid/graphics/drawable/Drawable;
     move-result-object v0
     goto :L68

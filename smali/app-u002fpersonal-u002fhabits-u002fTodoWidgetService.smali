@@ -49,7 +49,7 @@
     invoke-direct { v0, v4 }, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
   .line 27
     new-instance v4, Landroid/text/style/ForegroundColorSpan;
-    const v5, -4205825
+    const v5, -0x3c2b01
     invoke-direct { v4, v5 }, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
     const/4 v5, 1
     invoke-virtual { v0, v4, v1, v5, v1 }, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V

@@ -83,7 +83,7 @@
     const/high16 v2, 16256
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const v5, 450097143
+    const v5, 0x1affffff
     invoke-virtual { v4, v2, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
   :L1
   .line 283
@@ -114,7 +114,7 @@
     invoke-virtual { p2, v2 }, Lapp/personal/habits/Habit;->slipped(Ljava/time/LocalDate;)Z
     move-result v5
     if-eqz v5, :L3
-    const v2, -1070904
+    const v2, -0x4f38
     invoke-virtual { v4, v2 }, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
     goto :L1
   :L3
@@ -129,7 +129,7 @@
     const/high16 v2, 16256
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-virtual { v4, v2, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
     goto :L1
   :L4
@@ -165,12 +165,12 @@
     const/high16 v2, 16256
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const v5, 450097143
+    const v5, 0x1affffff
     invoke-virtual { v4, v2, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
     goto/16 :L1
   :L7
   .line 282
-    const v2, 450097143
+    const v2, 0x1affffff
     invoke-virtual { v4, v2 }, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
     goto/16 :L1
   :L8
@@ -255,7 +255,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     iget-object v2, p1, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
     const/high16 v4, 16776
-    const v5, -985862
+    const v5, -0xb0906
     const/4 v7, 1
     invoke-static { v1, v2, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -272,7 +272,7 @@
     invoke-static { p1, p2, p3 }, Lapp/personal/habits/HabitsPage;->status(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v2
     const/high16 v4, 16720
-    const v5, -4273445
+    const v5, -0x342c18
     const/4 v7, 0
     invoke-static { v1, v2, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v4
@@ -691,7 +691,7 @@
     iget-object v2, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     iget-object v3, p1, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
     const/high16 v4, 16768
-    const v5, -985862
+    const v5, -0xb0906
     const/4 v6, 1
     invoke-static { v2, v3, v4, v5, v6 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
@@ -715,7 +715,7 @@
     move-result-object v3
     invoke-virtual { v3 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v3
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-static { v2, v3, v9, v4, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
     invoke-virtual { v1, v2 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -727,7 +727,7 @@
   .line 374
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "grip-vertical"
-    const v3, -4273445
+    const v3, -0x342c18
     const/16 v4, 24
     invoke-static { v1, v2, v3, v4 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v1
@@ -1267,7 +1267,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "Vacation mode is on. Streaks are paused."
     const/high16 v3, 16736
-    const v4, -985862
+    const v4, -0xb0906
     const/4 v5, 0
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -1341,7 +1341,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "No habits yet.\n\nTap + to add one: something to do every day or a few times a week, an amount (water, push-ups), time spent (reading), or something to avoid, which counts up on its own."
     const/high16 v3, 16752
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -1376,7 +1376,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "Drag the handles to reorder. Widgets and Today follow this order."
     const/high16 v3, 16720
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -1601,7 +1601,7 @@
     const-string v2, "calendar"
     const-string v3, "Not today"
     const/4 v4, 0
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->header(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Landroid/view/View;
     move-result-object v1
     move-object/from16 v0, p1
@@ -1629,7 +1629,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitsPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "Tap a ring to check in \u00b7 tap a habit for stats \u00b7 long-press for more"
     const/high16 v3, 16704
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1

@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Duskfall 2.1 fallback card: used when the launcher does not draw the glass itself. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#f2262e45"/>
-            <corners android:radius="16dp"/>
+            <solid android:color="#ff0e1424"/>
+            <corners android:radius="22dp"/>
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <gradient
-                android:startColor="#00d3eff7"
-                android:endColor="#00d3eff7"
-                android:angle="270"
-                android:centerColor="#00d3eff7"/>
-            <corners android:radius="16dp"/>
+                android:startColor="#18d6e2ff"
+                android:endColor="#06a0aae6"
+                android:angle="315"/>
+            <corners android:radius="22dp"/>
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
             <stroke
                 android:width="1dp"
-                android:color="#1fffffff"/>
-            <corners android:radius="16dp"/>
+                android:color="#21ffffff"/>
+            <corners android:radius="22dp"/>
         </shape>
     </item>
 </layer-list>
