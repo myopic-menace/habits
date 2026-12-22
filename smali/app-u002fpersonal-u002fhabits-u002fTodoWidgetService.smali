@@ -54,7 +54,7 @@
     const/4 v5, 1
     invoke-virtual { v0, v4, v1, v5, v1 }, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
   .line 28
-    invoke-virtual { v3, v6, v0 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v3, v6, v0 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   :L0
   .line 32
     const v4, 2130903042
@@ -145,7 +145,7 @@
   .line 47
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v2
-    invoke-virtual { v3, v7, v2 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v3, v7, v2 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 48
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->length()I
     move-result v0
@@ -158,7 +158,7 @@
   :L10
   .line 30
     iget-object v0, p2, Lapp/personal/habits/Todo;->title:Ljava/lang/String;
-    invoke-virtual { v3, v6, v0 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v3, v6, v0 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
     goto/16 :L0
   :L11
   .line 32

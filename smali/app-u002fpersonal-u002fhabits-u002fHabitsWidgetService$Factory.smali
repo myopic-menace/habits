@@ -183,7 +183,7 @@
   .line 86
     const v1, 2130903062
     iget-object v3, v0, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
-    invoke-virtual { v2, v1, v3 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v2, v1, v3 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 87
     iget-boolean v1, p0, Lapp/personal/habits/HabitsWidgetService$Factory;->grid:Z
     if-nez v1, :L6
@@ -192,7 +192,7 @@
     iget-object v4, p0, Lapp/personal/habits/HabitsWidgetService$Factory;->env:Lapp/personal/habits/Habit$Env;
     invoke-static { v0, v3, v4 }, Lapp/personal/habits/HabitsWidgetService;->extra(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v3
-    invoke-virtual { v2, v1, v3 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v2, v1, v3 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   :L6
   .line 88
     new-instance v1, Landroid/content/Intent;

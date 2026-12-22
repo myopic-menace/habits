@@ -20,26 +20,19 @@
             android:layout_width="16dp"
             android:layout_height="16dp"
             android:src="@drawable/ti_leaf"/>
-        <TextView
-            android:textSize="11sp"
-            android:textColor="@color/glass_accent"
-            android:ellipsize="end"
+        <ImageView
             android:id="@+id/title"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="How are you feeling?"
-            android:maxLines="1"
             android:layout_weight="1"
-            android:fontFamily="sans-serif-medium"
             android:layout_marginStart="6dp"
-            android:letterSpacing="0.16"/>
-        <TextView
-            android:textSize="12sp"
-            android:textColor="@color/glass_sub"
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
+        <ImageView
             android:id="@+id/count"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:maxLines="1"/>
+            android:scaleType="fitStart"/>
     </LinearLayout>
     <LinearLayout
         android:orientation="horizontal"
@@ -119,32 +112,20 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp">
-        <TextView
-            android:textSize="13sp"
-            android:textColor="@color/glass_text"
-            android:ellipsize="end"
-            android:gravity="center"
+        <ImageView
             android:id="@+id/morning"
             android:background="@drawable/widget_btn_pill"
             android:layout_width="0dp"
             android:layout_height="36dp"
-            android:text="Morning"
-            android:maxLines="1"
             android:layout_weight="1"
-            android:fontFamily="sans-serif-medium"/>
-        <TextView
-            android:textSize="13sp"
-            android:textColor="@color/glass_text"
-            android:ellipsize="end"
-            android:gravity="center"
+            android:scaleType="centerInside"/>
+        <ImageView
             android:id="@+id/evening"
             android:background="@drawable/widget_btn_pill"
             android:layout_width="0dp"
             android:layout_height="36dp"
-            android:text="Evening"
-            android:maxLines="1"
             android:layout_weight="1"
-            android:fontFamily="sans-serif-medium"
-            android:layout_marginStart="8dp"/>
+            android:layout_marginStart="8dp"
+            android:scaleType="centerInside"/>
     </LinearLayout>
 </LinearLayout>

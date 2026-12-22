@@ -177,7 +177,7 @@
     invoke-direct { v1, v2, v3 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
   .line 68
     check-cast v0, Ljava/lang/String;
-    invoke-virtual { v1, v7, v0 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v7, v0 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
     move-object v0, v1
   .line 69
     goto :L1
@@ -207,14 +207,14 @@
     invoke-static { v1, v2, v3 }, Lapp/personal/habits/Widgets;->image(Landroid/widget/RemoteViews;ILandroid/graphics/Bitmap;)V
   .line 75
     iget-object v2, v0, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
-    invoke-virtual { v1, v7, v2 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v7, v2 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 76
     const v2, 2130903048
     iget-object v3, p0, Lapp/personal/habits/TodayWidgetService$Factory;->today:Ljava/time/LocalDate;
     iget-object v4, p0, Lapp/personal/habits/TodayWidgetService$Factory;->env:Lapp/personal/habits/Habit$Env;
     invoke-static { v0, v3, v4 }, Lapp/personal/habits/HabitsWidgetService;->extra(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v3
-    invoke-virtual { v1, v2, v3 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v2, v3 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 77
     const v2, 2130903056
     new-instance v3, Landroid/content/Intent;
