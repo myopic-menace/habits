@@ -133,7 +133,14 @@ public class Shots {
         android.widget.FrameLayout f = new android.widget.FrameLayout(app);
         f.setBackgroundColor(0xFF1B2440);
         f.setPadding(36, 36, 36, 36);
-        View v = rv.apply(app, f);
+        View v = null;
+        try {   // a size-mapped widget: pick the layout for this size, as a launcher that supports sizes does
+            for (java.lang.reflect.Method m : android.widget.RemoteViews.class.getDeclaredMethods())
+                if (m.getName().equals("apply") && m.getParameterCount() == 4 && m.getParameterTypes()[3] == android.util.SizeF.class) {
+                    m.setAccessible(true); v = (View) m.invoke(rv, app, f, null, new android.util.SizeF(wdp, hdp)); break;
+                }
+        } catch (Exception e) { System.out.println("SHOT sized apply failed " + e); }
+        if (v == null) v = rv.apply(app, f);
         f.addView(v, new android.widget.FrameLayout.LayoutParams(wdp * 3, hdp * 3));
         f.measure(View.MeasureSpec.makeMeasureSpec(wdp * 3 + 72, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(hdp * 3 + 72, View.MeasureSpec.EXACTLY));
         f.layout(0, 0, f.getMeasuredWidth(), f.getMeasuredHeight());
@@ -171,7 +178,12 @@ public class Shots {
             widget("widget-habits" + tag, Widgets.buildHabits(app, 2, false), 340, 220);
             widget("widget-grid" + tag, Widgets.buildHabits(app, 3, true), 340, 220);
             widget("widget-todo" + tag, Widgets.buildTodo(app, 4), 340, 220);
-            widget("widget-journal" + tag, JournalWidgetProvider.build(app), 340, 110);
+            widget("widget-journal" + tag, JournalWidgetProvider.build(app), 340, 150);
+            if (pass == 0) {
+                Store.Data d = Store.view(app);
+                int n = 0;
+                for (Todo t : d.todos) { if (n++ < 3) widget("widget-row-todo-" + n, TodoWidgetService.row(app, d, t, Clock.today(), true), 300, 44); }
+            }
         }
     }
 }

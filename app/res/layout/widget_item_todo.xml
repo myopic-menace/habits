@@ -23,21 +23,17 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="1">
-        <TextView
-            android:textSize="15sp"
-            android:textColor="@color/glass_text"
-            android:ellipsize="end"
+        <ImageView
             android:id="@+id/name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:maxLines="1"/>
-        <TextView
-            android:textSize="12sp"
-            android:textColor="@color/glass_sub"
-            android:ellipsize="end"
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
+        <ImageView
             android:id="@+id/sub"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:maxLines="1"/>
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
     </LinearLayout>
 </LinearLayout>

@@ -542,6 +542,7 @@ final class Dusk {
 
     /** Called right after a widget's RemoteViews is made. Ids a layout doesn't have are skipped by Android. */
     static void widget(android.widget.RemoteViews rv) {
+        WidgetWords.fixed(rv);
         if (!launcherGlass) return;
         for (int id : WidgetRoots.IDS) rv.setInt(id, "setBackgroundResource", 0);
     }

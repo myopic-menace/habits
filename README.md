@@ -2,7 +2,7 @@
 
 Ev's personal habit tracker and wellness app (package `app.personal.habits`), Streaks-style: habit types (check-ins, amounts, timers, avoid-habits), recurring to-dos with side quests and no-due-date repeatables, a dice roll that picks a random task, home-screen widgets, gratitude and wind-down journals, mood tracking, breathing exercises (breaths-per-minute styles plus Custom, vibration styles), a Focus/Pomodoro timer, backup/restore and an Obsidian journal export.
 
-**Latest release: 7.0 (versionCode 27)**, the Duskfall 2.1 look, built by the "Build and sign release" workflow into `releases/`. This is its complete source.
+**Latest release: 7.0.1 (versionCode 28)**, the Duskfall 2.1 look with Jost on widgets, built by the "Build and sign release" workflow into `releases/`. This is its complete source.
 
 ## Layout (source recovered from the 5.2.2 APK, Nov 2026)
 
@@ -13,7 +13,7 @@ The original Java was lost in a sandbox reset, so 5.3 was rebuilt from the insta
 - `java/`: classes rewritten in Java (Breathe, BreathPlan, and the look: Dusk, Glass, U, Ring, Pal, Horizon, Hero), dexed into `classes2.dex`. To change another class, rewrite it in `java/` and delete its smali files (`app-u002fpersonal-u002fhabits-u002fFoo$1.smali` and so on).
 - `decompiled/`: jadx Java of 5.2.2, for reading only (some methods fail to decompile, and it is older than `smali/`; run jadx on `build/classes.dex` for the current code).
 - The look (Duskfall 2.1, since 7.0) lives in `java/Dusk.java` (colours, Jost, the card, the sky and picture, the page pass that joins list rows and sets gaps, the widget glass flag), with `Glass`, `U`, `Ring`, `Pal`, `Horizon` and `Hero` rewritten in Java on top of it. Colours written into the remaining smali were swapped in place. New resources are found by name (`getIdentifier`), because `R` comes from the old bytecode.
-- Widgets: a launcher that draws the glass itself (Prism) sets the widget option `duskfall_glass`; then `Dusk.widget` removes the widget's own background. Widget text still uses the phone's letters, because Android does not load an app's font inside a widget.
+- Widgets: a launcher that draws the glass itself (Prism) sets the widget option `duskfall_glass`; then `Dusk.widget` removes the widget's own background. Widget words are drawn as pictures in Jost by `java/WidgetWords.java` (Android does not load an app font inside a widget): the widget layouts hold an ImageView under each old text id, and the smali `setTextViewText` and `setTextColor` calls point at `WidgetWords.text` and `WidgetWords.color`. How each id looks is in `WidgetWords.style`.
 - `tools/duskfall-art/render.cjs` paints the northern lights picture (`app/res/drawable-nodpi/dusk_lights*.webp`). `tools/screen-shots/shots.sh [out] [filter]` draws every screen, dialog and widget to PNGs without a phone (Robolectric).
 - Jost (`app/res/font/`) is under the SIL Open Font License: [`docs/Jost-OFL.txt`](docs/Jost-OFL.txt).
 - `test/`: JVM tests run by the build.
@@ -22,7 +22,7 @@ Notes: [`docs/habits-notes.md`](docs/habits-notes.md).
 
 ## Build
 
-`./build.sh` (version from `VC`/`VN` at its top, or override them: `VC=27 VN=7.0 ./build.sh`), with `TC` pointing to the toolchain (aapt2, android-34 android.jar, dx/zipalign, dex2jar 2.4.27 from ThexXTURBOXx, compiled apksig + `tools/Sign.java` compiled into `$TC/tools`) and `KEY`/`PASS` for the keystore (alias `habits`). If the key ever changes: Settings, Save a backup, uninstall, install, Restore, then re-add widgets and re-link the backup and Obsidian folders.
+`./build.sh` (version from `VC`/`VN` at its top, or override them: `VC=28 VN=7.0.1 ./build.sh`), with `TC` pointing to the toolchain (aapt2, android-34 android.jar, dx/zipalign, dex2jar 2.4.27 from ThexXTURBOXx, compiled apksig + `tools/Sign.java` compiled into `$TC/tools`) and `KEY`/`PASS` for the keystore (alias `habits`). If the key ever changes: Settings, Save a backup, uninstall, install, Restore, then re-add widgets and re-link the backup and Obsidian folders.
 
 ## Signing key
 

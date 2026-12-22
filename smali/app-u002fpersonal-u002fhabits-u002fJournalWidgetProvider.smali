@@ -86,11 +86,11 @@
     if-nez v0, :L6
     const-string v1, "HOW ARE YOU FEELING?"
   :L0
-    invoke-virtual { v9, v4, v1 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v9, v4, v1 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 46
     const v1, 2130903067
     sget v4, Lapp/personal/habits/Glass;->ACCENT:I
-    invoke-virtual { v9, v1, v4 }, Landroid/widget/RemoteViews;->setTextColor(II)V
+    invoke-static { v9, v1, v4 }, Lapp/personal/habits/WidgetWords;->color(Landroid/widget/RemoteViews;II)V
   .line 47
     const v1, 2130903055
     const-string v4, "setColorFilter"
@@ -113,7 +113,7 @@
     invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v1
   :L1
-    invoke-virtual { v9, v4, v1 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v9, v4, v1 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
     move v6, v3
   :L2
   .line 50
@@ -247,22 +247,22 @@
     if-eqz v1, :L20
     const-string v0, "Gratitude \u2713"
   :L14
-    invoke-virtual { v9, v13, v0 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v9, v13, v0 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 63
     if-eqz v2, :L21
     const-string v0, "Wind-down \u2713"
   :L15
-    invoke-virtual { v9, v12, v0 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v9, v12, v0 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 64
     if-eqz v1, :L22
     sget v0, Lapp/personal/habits/Glass;->ACCENT:I
   :L16
-    invoke-virtual { v9, v13, v0 }, Landroid/widget/RemoteViews;->setTextColor(II)V
+    invoke-static { v9, v13, v0 }, Lapp/personal/habits/WidgetWords;->color(Landroid/widget/RemoteViews;II)V
   .line 65
     if-eqz v2, :L17
     sget v5, Lapp/personal/habits/Glass;->ACCENT:I
   :L17
-    invoke-virtual { v9, v12, v5 }, Landroid/widget/RemoteViews;->setTextColor(II)V
+    invoke-static { v9, v12, v5 }, Lapp/personal/habits/WidgetWords;->color(Landroid/widget/RemoteViews;II)V
   .line 66
     const-string v0, "@morning"
     const/16 v1, 7210

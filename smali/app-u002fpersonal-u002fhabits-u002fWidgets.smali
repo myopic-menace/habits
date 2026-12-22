@@ -1165,14 +1165,14 @@
     move-result-object v0
     invoke-static { v1, v2, v0 }, Lapp/personal/habits/Widgets;->image(Landroid/widget/RemoteViews;ILandroid/graphics/Bitmap;)V
   .line 128
-    invoke-virtual { v1, v5, p1 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v5, p1 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 129
-    invoke-virtual { v1, v5, p2 }, Landroid/widget/RemoteViews;->setTextColor(II)V
+    invoke-static { v1, v5, p2 }, Lapp/personal/habits/WidgetWords;->color(Landroid/widget/RemoteViews;II)V
   .line 130
     const v0, 2130903041
-    invoke-virtual { v1, v0, p5 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v0, p5 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 131
-    invoke-virtual { v1, v4, p6 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v1, v4, p6 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 132
     if-eqz p6, :L0
     invoke-virtual { p6 }, Ljava/lang/String;->isEmpty()Z
@@ -1276,12 +1276,12 @@
   .prologue
     const v0, 2130903067
   .line 101
-    invoke-virtual { p0, v0, p1 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { p0, v0, p1 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 102
-    invoke-virtual { p0, v0, p3 }, Landroid/widget/RemoteViews;->setTextColor(II)V
+    invoke-static { p0, v0, p3 }, Lapp/personal/habits/WidgetWords;->color(Landroid/widget/RemoteViews;II)V
   .line 103
     const v0, 2130903045
-    invoke-virtual { p0, v0, p2 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { p0, v0, p2 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 104
     const v0, 2130903055
     const-string v1, "setColorFilter"
@@ -1324,7 +1324,7 @@
     if-eqz p2, :L0
     const-string p3, ""
   :L0
-    invoke-virtual { v0, v1, p3 }, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-static { v0, v1, p3 }, Lapp/personal/habits/WidgetWords;->text(Landroid/widget/RemoteViews;ILjava/lang/CharSequence;)V
   .line 116
     const v1, 2130903066
     invoke-virtual { v0, v1, p4 }, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V

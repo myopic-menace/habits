@@ -20,33 +20,23 @@
         android:layout_height="wrap_content"
         android:layout_weight="1"
         android:layout_marginStart="12dp">
-        <TextView
-            android:textSize="11sp"
-            android:textColor="@color/glass_accent"
-            android:ellipsize="end"
+        <ImageView
             android:id="@+id/title"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:maxLines="1"
-            android:textAllCaps="true"
-            android:fontFamily="sans-serif-medium"
-            android:letterSpacing="0.16"/>
-        <TextView
-            android:textSize="20sp"
-            android:textColor="@color/glass_text"
-            android:ellipsize="end"
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
+        <ImageView
             android:id="@+id/big"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:maxLines="1"
-            android:fontFamily="sans-serif-light"/>
-        <TextView
-            android:textSize="12sp"
-            android:textColor="@color/glass_sub"
-            android:ellipsize="end"
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
+        <ImageView
             android:id="@+id/caption"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:maxLines="1"/>
+            android:scaleType="fitStart"
+            android:adjustViewBounds="false"/>
     </LinearLayout>
 </LinearLayout>
