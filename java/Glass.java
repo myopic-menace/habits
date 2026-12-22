@@ -55,8 +55,6 @@ final class Glass {
     /** Dialogs, menus and the undo bar: solid, never frosted. */
     static Drawable panel(Context context, float radius) { return new Dusk.Card(context, Dusk.Card.SHEET, radius); }
 
-    static Drawable bar(Context context, float radius) { return new Dusk.Card(context, Dusk.Card.BAR, radius); }
-
     /** The aurora blend as a pill: the main button and the round add button. */
     static Drawable aurora(Context context, float radius) { return Dusk.aurora(context, radius, true); }
 

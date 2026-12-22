@@ -483,16 +483,6 @@
   .end array-data
 .end method
 
-.method static of(IIZ)Lapp/personal/habits/BuzzPattern;
-  .registers 5
-  .prologue
-  .line 31
-    const/4 v0, 2
-    const/high16 v1, 16512
-    invoke-static { v0, p0, p1, p2, v1 }, Lapp/personal/habits/BuzzPattern;->of(IIIZF)Lapp/personal/habits/BuzzPattern;
-    move-result-object v0
-    return-object v0
-.end method
 
 .method private static varargs p(ZF[I)Lapp/personal/habits/BuzzPattern;
   .registers 15
@@ -632,79 +622,4 @@
     goto :L4
 .end method
 
-.method pulses()I
-  .registers 11
-  .prologue
-    const-wide/16 v8, 0
-    const/4 v5, 1
-    const/4 v1, 0
-  .line 115
-    move v0, v1
-    move v2, v1
-    move v4, v1
-  :L0
-  .line 117
-    iget-object v3, p0, Lapp/personal/habits/BuzzPattern;->times:[J
-    array-length v3, v3
-    if-ge v0, v3, :L6
-  .line 118
-    iget-object v3, p0, Lapp/personal/habits/BuzzPattern;->amps:[I
-    if-eqz v3, :L4
-    iget-object v3, p0, Lapp/personal/habits/BuzzPattern;->amps:[I
-    aget v3, v3, v0
-    if-lez v3, :L3
-    iget-object v3, p0, Lapp/personal/habits/BuzzPattern;->times:[J
-    aget-wide v6, v3, v0
-    cmp-long v3, v6, v8
-    if-lez v3, :L3
-    move v3, v5
-  :L1
-  .line 119
-    if-eqz v3, :L2
-    if-nez v2, :L2
-    add-int/lit8 v4, v4, 1
-  :L2
-  .line 117
-    add-int/lit8 v0, v0, 1
-    move v2, v3
-    goto :L0
-  :L3
-    move v3, v1
-  .line 118
-    goto :L1
-  :L4
-    rem-int/lit8 v3, v0, 2
-    if-ne v3, v5, :L5
-    iget-object v3, p0, Lapp/personal/habits/BuzzPattern;->times:[J
-    aget-wide v6, v3, v0
-    cmp-long v3, v6, v8
-    if-lez v3, :L5
-    move v3, v5
-    goto :L1
-  :L5
-    move v3, v1
-    goto :L1
-  :L6
-  .line 122
-    return v4
-.end method
 
-.method total()J
-  .registers 9
-  .prologue
-  .line 108
-    const-wide/16 v2, 0
-  .line 109
-    iget-object v1, p0, Lapp/personal/habits/BuzzPattern;->times:[J
-    array-length v4, v1
-    const/4 v0, 0
-  :L0
-    if-ge v0, v4, :L1
-    aget-wide v6, v1, v0
-    add-long/2addr v2, v6
-    add-int/lit8 v0, v0, 1
-    goto :L0
-  :L1
-  .line 110
-    return-wide v2
-.end method

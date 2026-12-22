@@ -12,6 +12,6 @@ The sandbox reset lost the original Java source and the old key. Rebuilt from th
 - `app/res` + manifest from jadx, linked with `aapt2 link --stable-ids` (IDs dumped from the old APK) so resource IDs match the old bytecode.
 - `smali/`: baksmali (dex2jar's d2j-baksmali) of the old classes.dex; assembled back with d2j-smali into classes.dex. Re-dexing dex2jar output with dx fails ("stack: overflow"), so don't do that.
 - `java/`: classes rewritten in Java (Breathe, BreathPlan). To change another class, rewrite it in java/ and delete its smali files (names like `app-u002fpersonal-u002fhabits-u002fFoo$1.smali`). Compiled against android.jar + dex2jar of the smali dex, dexed with dx into classes2.dex.
-- `decompiled/`: jadx Java, reference only (some methods fail to decompile).
+- To read a class that is still smali, run jadx on `build/classes.dex` (the old `decompiled/` copy of 5.2.2 was removed in 7.0.2).
 - Ev has `Habits-5.3-source.zip` with all of this and `build.sh`. Toolchain per `android-build-toolchain` plus jadx 1.5.1 and dex2jar 2.4.27 (ThexXTURBOXx) from GitHub releases.
 - Install note for any future key change: Settings → Save a backup…, uninstall, install, Restore…; re-add widgets, re-link the auto-backup and Obsidian folders.

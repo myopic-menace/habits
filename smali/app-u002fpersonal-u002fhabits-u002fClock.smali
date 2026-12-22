@@ -72,27 +72,6 @@
     return v0
 .end method
 
-.method public static minutesIntoDay()I
-  .registers 2
-  .prologue
-  .line 29
-    invoke-static { }, Ljava/time/ZonedDateTime;->now()Ljava/time/ZonedDateTime;
-    move-result-object v0
-  .line 30
-    invoke-virtual { v0 }, Ljava/time/ZonedDateTime;->getHour()I
-    move-result v1
-    mul-int/lit8 v1, v1, 60
-    invoke-virtual { v0 }, Ljava/time/ZonedDateTime;->getMinute()I
-    move-result v0
-    add-int/2addr v0, v1
-    sget v1, Lapp/personal/habits/Clock;->dayStart:I
-    sub-int/2addr v0, v1
-  .line 31
-    if-gez v0, :L0
-    add-int/lit16 v0, v0, 1440
-  :L0
-    return v0
-.end method
 
 .method public static today()Ljava/time/LocalDate;
   .registers 2
