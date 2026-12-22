@@ -2,14 +2,13 @@
 # Habits 5.3+ build (source recovered from the 5.2.2 APK after the original source was lost).
 #  - app/res + app/AndroidManifest.xml: resources, linked with --stable-ids so resource IDs match the old code.
 #  - smali/: every class except the ones rewritten in java/ (assembled with d2j-smali into classes.dex).
-#  - java/: classes rewritten as Java (Breathe, BreathPlan), compiled and dexed into classes2.dex.
+#  - java/: classes rewritten as Java, compiled and dexed into classes2.dex.
 #    To change another class: write it in java/, delete its smali files (name-u002f... incl. $inner ones).
-#  - decompiled/: jadx output for reading only (not compiled).
 # Needs TC with: aapt2, aj/android-34/android.jar, bt (dx.jar, zipalign, libc++), d2j, apksig-out, tools/Sign.class (compile tools/Sign.java against apksig-out).
 # Key: KEY=habits.p12 PASS=... (alias habits). Toolchain: TC=... tools/toolchain.sh. Usage: ./build.sh (or VC=.. VN=.. ./build.sh)
 set -e
 TC=${TC:-$HOME/tc}
-VC=${VC:-28}; VN=${VN:-7.0.1}   # current release; bump both for the next one
+VC=${VC:-29}; VN=${VN:-7.0.2}   # current release; bump both for the next one
 cd "$(dirname "$0")"
 export LD_LIBRARY_PATH=$TC/bt/linux-x86/lib64
 D=$(dirname $(find $TC/d2j -name d2j-smali.sh))

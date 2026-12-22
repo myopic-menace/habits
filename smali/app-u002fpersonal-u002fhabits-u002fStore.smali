@@ -119,27 +119,6 @@
     return-void
 .end method
 
-.method static declared-synchronized accent(Landroid/content/Context;)Ljava/lang/String;
-  .catchall { :L0 .. :L1 } :L2
-  .registers 3
-  .prologue
-  .line 245
-    const-class v1, Lapp/personal/habits/Store;
-    monitor-enter v1
-  :L0
-    invoke-static { p0 }, Lapp/personal/habits/Store;->ensure(Landroid/content/Context;)V
-  .line 246
-    sget-object v0, Lapp/personal/habits/Store;->cache:Lapp/personal/habits/Store$Data;
-    iget-object v0, v0, Lapp/personal/habits/Store$Data;->accent:Ljava/lang/String;
-  :L1
-    monitor-exit v1
-    return-object v0
-  :L2
-  .line 245
-    move-exception v0
-    monitor-exit v1
-    throw v0
-.end method
 
 .method static synthetic access$000(Landroid/content/SharedPreferences;I)V
   .registers 2

@@ -121,7 +121,6 @@ public class Shots {
             TodoEditor.show(a, "t5", null); dialog("dialog-todo-editor");
             Focus.show(a); dialog("dialog-focus");
             JournalSheets.history(a); dialog("sheet-history");
-            MindDialogs.insights(a); dialog("dialog-insights");
             a.confirm("Delete this habit?", "Its history goes with it.", "Delete", new Runnable() { public void run() {} }); dialog("dialog-confirm");
         }
     }

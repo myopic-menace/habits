@@ -247,50 +247,6 @@
     return-object v6
 .end method
 
-.method static insights(Lapp/personal/habits/MainActivity;)V
-  .registers 7
-  .prologue
-    const/high16 v4, 16784
-  .line 314
-    new-instance v0, Landroid/widget/ScrollView;
-    invoke-direct { v0, p0 }, Landroid/widget/ScrollView;-><init>(Landroid/content/Context;)V
-  .line 315
-    invoke-static { p0 }, Lapp/personal/habits/U;->vbox(Landroid/content/Context;)Landroid/widget/LinearLayout;
-    move-result-object v1
-  .line 316
-    invoke-static { p0, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
-    move-result v2
-    const/high16 v3, 16512
-    invoke-static { p0, v3 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
-    move-result v3
-    invoke-static { p0, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
-    move-result v4
-    const/high16 v5, 16640
-    invoke-static { p0, v5 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
-    move-result v5
-    invoke-virtual { v1, v2, v3, v4, v5 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
-  .line 317
-    invoke-virtual { v0, v1 }, Landroid/widget/ScrollView;->addView(Landroid/view/View;)V
-  .line 318
-    invoke-static { p0 }, Lapp/personal/habits/Store;->view(Landroid/content/Context;)Lapp/personal/habits/Store$Data;
-    move-result-object v2
-    invoke-static { p0, v1, v2 }, Lapp/personal/habits/MindDialogs;->insightsInto(Lapp/personal/habits/MainActivity;Landroid/widget/LinearLayout;Lapp/personal/habits/Store$Data;)V
-  .line 319
-    invoke-static { p0 }, Lapp/personal/habits/U;->dialog(Landroid/content/Context;)Landroid/app/AlertDialog$Builder;
-    move-result-object v1
-    const-string v2, "Mood insights"
-    invoke-virtual { v1, v2 }, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
-    move-result-object v1
-    invoke-virtual { v1, v0 }, Landroid/app/AlertDialog$Builder;->setView(Landroid/view/View;)Landroid/app/AlertDialog$Builder;
-    move-result-object v0
-    const-string v1, "Close"
-    const/4 v2, 0
-    invoke-virtual { v0, v1, v2 }, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
-    move-result-object v0
-    invoke-virtual { v0 }, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
-  .line 320
-    return-void
-.end method
 
 .method static insightsInto(Lapp/personal/habits/MainActivity;Landroid/widget/LinearLayout;Lapp/personal/habits/Store$Data;)V
   .registers 13
