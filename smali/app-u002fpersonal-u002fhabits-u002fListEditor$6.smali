@@ -65,7 +65,7 @@
     iget-object v7, p0, Lapp/personal/habits/ListEditor$6;->val$a:Lapp/personal/habits/MainActivity;
     invoke-static { v7, v9 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v7
-    const v8, -985862
+    const v8, -0xb0906
     invoke-virtual { v6, v7, v8 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
   :L1
   .line 82

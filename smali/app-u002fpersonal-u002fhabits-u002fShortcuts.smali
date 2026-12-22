@@ -32,7 +32,7 @@
     new-instance v5, Landroid/graphics/Paint;
     invoke-direct { v5, v10 }, Landroid/graphics/Paint;-><init>(I)V
   .line 25
-    const v2, -15261386
+    const v2, -0xf2ead7
     invoke-virtual { v5, v2 }, Landroid/graphics/Paint;->setColor(I)V
   .line 26
     int-to-float v3, v6
@@ -202,7 +202,7 @@
     invoke-virtual { v1, v2 }, Landroid/content/pm/ShortcutInfo$Builder;->setLongLabel(Ljava/lang/CharSequence;)Landroid/content/pm/ShortcutInfo$Builder;
     move-result-object v1
     const-string v2, "flame"
-    const v4, -5004056
+    const v4, -0x1b3f0c
     const/4 v5, 0
   .line 63
     invoke-static { p0, v2, v4, v5 }, Lapp/personal/habits/Shortcuts;->icon(Landroid/content/Context;Ljava/lang/String;ILjava/lang/String;)Landroid/graphics/drawable/Icon;

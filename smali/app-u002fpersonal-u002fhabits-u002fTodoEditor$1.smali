@@ -54,7 +54,7 @@
     iget-object v2, p0, Lapp/personal/habits/TodoEditor$1;->val$flagChip:Landroid/widget/TextView;
     iget-object v3, p0, Lapp/personal/habits/TodoEditor$1;->val$flag:[Z
     aget-boolean v3, v3, v4
-    const v4, -4205825
+    const v4, -0x3c2b01
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->styleChip(Landroid/content/Context;Lapp/personal/habits/U$Theme;Landroid/widget/TextView;ZI)V
   .line 121
     return-void

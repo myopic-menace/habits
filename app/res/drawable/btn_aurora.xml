@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The main button: mint, periwinkle, lilac, as a pill. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="5dp"
+    android:insetBottom="5dp">
+    <shape android:shape="rectangle">
+        <gradient
+            android:startColor="#baf8f0"
+            android:centerColor="#b4c0ff"
+            android:endColor="#e4c0f4"
+            android:centerX="0.55"
+            android:angle="0"/>
+        <corners android:radius="999dp"/>
+    </shape>
+</inset>

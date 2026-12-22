@@ -90,7 +90,7 @@
     invoke-static { v2 }, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
     move-result-object v2
     const/high16 v3, 16720
-    const v4, -985862
+    const v4, -0xb0906
     const/4 v5, 0
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -117,7 +117,7 @@
     if-eqz v4, :L5
   :L2
   .line 276
-    const v4, 1441854714
+    const v4, 0x55f4f6fa
     invoke-virtual { v1, v4 }, Landroid/widget/TextView;->setTextColor(I)V
   :L3
   .line 291
@@ -165,7 +165,7 @@
     move-result v4
     if-eqz v4, :L6
   .line 278
-    const v4, -1070904
+    const v4, -0x4f38
     const/16 v5, 85
     invoke-static { v4, v5 }, Lapp/personal/habits/Ring;->alpha(II)I
     move-result v4
@@ -174,7 +174,7 @@
     const/high16 v4, 16320
     invoke-direct { p0, v4 }, Lapp/personal/habits/HabitDetailPage;->dp(F)I
     move-result v4
-    const v5, -1070904
+    const v5, -0x4f38
     invoke-virtual { v2, v4, v5 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
     goto :L3
   :L6
@@ -186,7 +186,7 @@
     const/high16 v4, 16320
     invoke-direct { p0, v4 }, Lapp/personal/habits/HabitDetailPage;->dp(F)I
     move-result v4
-    const v5, -4273445
+    const v5, -0x342c18
     const/high16 v6, 16448
     invoke-direct { p0, v6 }, Lapp/personal/habits/HabitDetailPage;->dp(F)I
     move-result v6
@@ -197,7 +197,7 @@
     int-to-float v7, v7
     invoke-virtual { v2, v4, v5, v6, v7 }, Landroid/graphics/drawable/GradientDrawable;->setStroke(IIFF)V
   .line 282
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-virtual { v1, v4 }, Landroid/widget/TextView;->setTextColor(I)V
     goto/16 :L3
   :L7
@@ -209,7 +209,7 @@
     iget v4, p1, Lapp/personal/habits/Habit;->color:I
     invoke-virtual { v2, v4 }, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
   .line 285
-    const v4, -15260098
+    const v4, -0xf9f5ec
     invoke-virtual { v1, v4 }, Landroid/widget/TextView;->setTextColor(I)V
     goto/16 :L3
   :L8
@@ -232,7 +232,7 @@
     move-result v4
     if-nez v4, :L3
   .line 289
-    const v4, 1441854714
+    const v4, 0x55f4f6fa
     invoke-virtual { v1, v4 }, Landroid/widget/TextView;->setTextColor(I)V
     goto/16 :L3
 .end method
@@ -276,7 +276,7 @@
     iget-object v0, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     const-string v1, "Nothing written yet. Entries you write show up here to look back on."
     const/high16 v2, 16736
-    const v3, -4273445
+    const v3, -0x342c18
     invoke-static { v0, v1, v2, v3, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 191
@@ -413,7 +413,7 @@
     iget-object v1, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     iget-object v2, v0, Lapp/personal/habits/Mind$Entry;->prompt:Ljava/lang/String;
     const/high16 v4, 16712
-    const v6, -4273445
+    const v6, -0x342c18
     invoke-static { v1, v2, v4, v6, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
   .line 226
@@ -469,7 +469,7 @@
     invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v1
     const/high16 v4, 16752
-    const v7, -985862
+    const v7, -0xb0906
     invoke-static { v6, v1, v4, v7, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
   .line 235
@@ -541,7 +541,7 @@
     invoke-virtual { p1 }, Ljava/lang/String;->toUpperCase()Ljava/lang/String;
     move-result-object v2
     const/high16 v3, 16680
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 1
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -659,7 +659,7 @@
     invoke-static { p3, v7, v8 }, Lapp/personal/habits/HabitsPage;->status(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v1
     const/high16 v2, 16736
-    const v4, -985862
+    const v4, -0xb0906
     const/4 v5, 0
     invoke-static { v0, v1, v2, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v10
@@ -740,7 +740,7 @@
   .line 56
     iget-object v1, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v2, 16704
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     invoke-static { v1, v0, v2, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -935,7 +935,7 @@
   .line 93
     iget-object v0, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     const-string v1, "chevron-left"
-    const v2, -985862
+    const v2, -0xb0906
     const/16 v3, 36
     const/4 v4, 0
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
@@ -950,7 +950,7 @@
     iget-object v3, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     const-string v4, "chevron-right"
     if-eqz v2, :L18
-    const v0, -985862
+    const v0, -0xb0906
   :L10
     const/16 v5, 36
     const/4 v10, 0
@@ -1026,7 +1026,7 @@
     invoke-static { v2 }, Lapp/personal/habits/U;->short1(Ljava/lang/String;)Ljava/lang/String;
     move-result-object v2
     const/high16 v3, 16704
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 1
     invoke-static { v1, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -1084,7 +1084,7 @@
     goto :L16
   :L18
   .line 95
-    const v0, 1727067386
+    const v0, 0x66f4f6fa
     goto/16 :L10
   :L19
   .line 118
@@ -1163,7 +1163,7 @@
   .line 134
     iget-object v1, p0, Lapp/personal/habits/HabitDetailPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v2, 16704
-    const v3, -4273445
+    const v3, -0x342c18
     const/4 v4, 0
     invoke-static { v1, v0, v2, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -1377,7 +1377,7 @@
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->chip(Landroid/content/Context;Lapp/personal/habits/U$Theme;Ljava/lang/String;ZI)Landroid/widget/TextView;
     move-result-object v9
   .line 176
-    const v0, -1070904
+    const v0, -0x4f38
     invoke-virtual { v9, v0 }, Landroid/widget/TextView;->setTextColor(I)V
   .line 177
     new-instance v0, Lapp/personal/habits/HabitDetailPage$10;

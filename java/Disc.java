@@ -2,11 +2,9 @@ package app.personal.habits;
 
 import android.graphics.Typeface;
 
-/** Discovery look helpers. Headings use the phone's own font at medium weight; change display() to try another face. */
+/** The face page titles are set in: Jost regular (Duskfall 2.1). Dusk.page sets the size and the wide capitals. */
 final class Disc {
     private Disc() {}
 
-    static Typeface display() {
-        return Typeface.create("sans-serif-medium", Typeface.NORMAL);
-    }
+    static Typeface display() { return Dusk.jost(400); }
 }

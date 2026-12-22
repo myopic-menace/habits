@@ -104,7 +104,7 @@
   .line 134
     const-string v0, "HOW ABOUT\u2026"
     const/high16 v1, 16696
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 1
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -162,7 +162,7 @@
     iget-object v0, v0, Lapp/personal/habits/Habit;->name:Ljava/lang/String;
   :L2
     const/high16 v1, 16832
-    const v2, -985862
+    const v2, -0xb0906
     const/4 v3, 0
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -191,7 +191,7 @@
     invoke-virtual { p1, v0, v1 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
   .line 148
     const/high16 v0, 16720
-    const v1, -4273445
+    const v1, -0x342c18
     const/4 v2, 0
     invoke-static { p0, v6, v0, v1, v2 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0

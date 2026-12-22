@@ -110,7 +110,7 @@
   :L3
   .line 163
     const/high16 v1, 16720
-    const v3, -985862
+    const v3, -0xb0906
   .line 161
     invoke-static { p0, v0, v1, v3, v2 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -170,7 +170,7 @@
     if-nez v0, :L1
   .line 110
     const-string v0, "How are you feeling?"
-    const v2, -985862
+    const v2, -0xb0906
     invoke-static { p0, v0, v9, v2, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 111
@@ -206,7 +206,7 @@
     iget v5, v0, Lapp/personal/habits/Mind$Mood;->score:I
     add-int/lit8 v5, v5, -1
     aget-object v4, v4, v5
-    const v5, -15260098
+    const v5, -0xf9f5ec
     const/16 v6, 22
     invoke-static { p0, v4, v5, v6 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v4
@@ -267,7 +267,7 @@
     move-result-object v4
     invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v4
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { p0, v4, v9, v5, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v4
     invoke-virtual { v3, v4 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -284,7 +284,7 @@
   :L2
   .line 138
     const/high16 v4, 16712
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-static { p0, v0, v4, v5, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 139
@@ -318,7 +318,7 @@
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
     const/high16 v3, 16720
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-static { p0, v0, v3, v4, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
     invoke-virtual { v2, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -455,7 +455,7 @@
   .line 208
     iget-object v4, p0, Lapp/personal/habits/MindPage;->a:Lapp/personal/habits/MainActivity;
     const-string v5, "x"
-    const v6, -4273445
+    const v6, -0x342c18
     const/16 v7, 32
     invoke-static { v4, v5, v6, v7, v9 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
     move-result-object v4
@@ -498,7 +498,7 @@
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v0
     const/high16 v1, 16752
-    const v6, -985862
+    const v6, -0xb0906
     invoke-static { v5, v0, v1, v6, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 222
@@ -605,7 +605,7 @@
     invoke-virtual { v4, v5, v8, v8, v8 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 183
     iget-object v5, v0, Lapp/personal/habits/Review$Line;->label:Ljava/lang/String;
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 1
     invoke-static { p0, v5, v9, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v5
@@ -613,7 +613,7 @@
   .line 184
     iget-object v0, v0, Lapp/personal/habits/Review$Line;->value:Ljava/lang/String;
     const/high16 v5, 16752
-    const v6, -985862
+    const v6, -0xb0906
     invoke-static { p0, v0, v5, v6, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 185
@@ -726,7 +726,7 @@
     goto :L1
   :L5
   .line 91
-    const v0, -985862
+    const v0, -0xb0906
     goto :L2
 .end method
 

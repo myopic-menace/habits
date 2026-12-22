@@ -40,7 +40,7 @@
   .registers 13
   .prologue
     const/4 v11, 1
-    const v3, -4273445
+    const v3, -0x342c18
     const/high16 v10, 16752
     const/high16 v9, 16640
     const/high16 v8, 16256

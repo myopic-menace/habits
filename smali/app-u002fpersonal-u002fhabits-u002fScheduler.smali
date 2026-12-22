@@ -1048,7 +1048,7 @@
     goto :L1
   :L8
   .line 235
-    const v0, -5004056
+    const v0, -0x1b3f0c
     goto :L2
   :L9
   .line 236

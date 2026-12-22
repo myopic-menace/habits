@@ -88,7 +88,7 @@
     invoke-static { v3, v4 }, Lapp/personal/habits/U;->time(Landroid/content/Context;I)Ljava/lang/String;
     move-result-object v3
     const/high16 v4, 16768
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { v1, v3, v4, v5, v2 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
   .line 524
@@ -105,7 +105,7 @@
   .line 526
     iget-object v1, p0, Lapp/personal/habits/HabitEditor$31;->val$a:Lapp/personal/habits/MainActivity;
     const-string v3, "x"
-    const v4, -4273445
+    const v4, -0x342c18
     const/16 v5, 34
     invoke-static { v1, v3, v4, v5, v2 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
     move-result-object v1

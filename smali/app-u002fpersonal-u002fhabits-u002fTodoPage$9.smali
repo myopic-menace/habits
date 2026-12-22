@@ -42,7 +42,7 @@
 .method public run()V
   .registers 7
   .prologue
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v5, 0
   .line 413
     iget-object v3, p0, Lapp/personal/habits/TodoPage$9;->val$box:Landroid/widget/ImageView;
@@ -90,7 +90,7 @@
     goto :L1
   :L6
   .line 414
-    const v2, -985862
+    const v2, -0xb0906
     goto :L2
   :L7
   .line 416

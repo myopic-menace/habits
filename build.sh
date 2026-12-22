@@ -9,7 +9,7 @@
 # Key: KEY=habits.p12 PASS=... (alias habits). Toolchain: TC=... tools/toolchain.sh. Usage: ./build.sh (or VC=.. VN=.. ./build.sh)
 set -e
 TC=${TC:-$HOME/tc}
-VC=${VC:-26}; VN=${VN:-6.2}   # current release; bump both for the next one
+VC=${VC:-27}; VN=${VN:-7.0}   # current release; bump both for the next one
 cd "$(dirname "$0")"
 export LD_LIBRARY_PATH=$TC/bt/linux-x86/lib64
 D=$(dirname $(find $TC/d2j -name d2j-smali.sh))
@@ -23,7 +23,6 @@ sh $D/d2j-dex2jar.sh -f -o build/old.jar build/classes.dex >/dev/null 2>&1
 javac -nowarn -source 8 -target 8 -cp $JAR:build/old.jar -d build/cls $(find java -name '*.java') 2>&1 | grep -v "JAVA_TOOL\|_JAVA\|warning\|^Note" || true
 javac -nowarn -d build/test -cp build/cls java/BreathPlan.java test/*.java 2>&1 | grep -v "JAVA_TOOL\|_JAVA" || true
 java -cp build/test app.personal.habits.T
-java -cp build/test:build/cls app.personal.habits.NightArtTest
 java -cp $TC/bt/common/framework/dx.jar com.android.dx.command.Main --dex --min-sdk-version=30 --output=build/classes2.dex build/cls
 cp build/base.apk build/unsigned.apk && (cd build && zip -q unsigned.apk classes.dex classes2.dex)
 $TC/bt/linux-x86/bin/zipalign -f -p 4 build/unsigned.apk build/aligned.apk

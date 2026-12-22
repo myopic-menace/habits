@@ -53,8 +53,10 @@
 
 .method static build(Landroid/content/Context;)Landroid/widget/RemoteViews;
   .registers 15
+
+    invoke-static/range { p0 .. p0 }, Lapp/personal/habits/Dusk;->widgetJournal(Landroid/content/Context;)V
   .prologue
-    const v5, -985862
+    const v5, -0xb0906
     const v13, 2130903061
     const v12, 2130903047
     const/4 v2, 1
@@ -73,6 +75,7 @@
     move-result-object v0
     const v1, 2130968587
     invoke-direct { v9, v0, v1 }, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-static/range { v9 .. v9 }, Lapp/personal/habits/Dusk;->widget(Landroid/widget/RemoteViews;)V
   .line 44
     iget-object v0, v7, Lapp/personal/habits/Store$Data;->moods:Ljava/util/TreeMap;
     invoke-virtual { v0, v8 }, Ljava/util/TreeMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -136,7 +139,7 @@
     aget v10, v4, v6
     const-string v11, "setColorFilter"
     if-eqz v1, :L9
-    const v4, -15260098
+    const v4, -0xf9f5ec
   :L4
     invoke-virtual { v9, v10, v11, v4 }, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
   .line 54
@@ -408,5 +411,13 @@
     goto :L0
   :L1
   .line 22
+    return-void
+.end method
+
+.method public onAppWidgetOptionsChanged(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;ILandroid/os/Bundle;)V
+    .registers 5
+
+    invoke-static { p1 }, Lapp/personal/habits/Widgets;->refreshAll(Landroid/content/Context;)V
+
     return-void
 .end method

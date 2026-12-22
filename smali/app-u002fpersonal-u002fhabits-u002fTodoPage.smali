@@ -220,7 +220,7 @@
   .line 221
     iget-object v0, p0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     invoke-static { v0, p2, v1, v2, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 222
@@ -249,7 +249,7 @@
   .line 228
     iget-object v0, p0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     const/high16 v1, 16704
-    const v2, -4273445
+    const v2, -0x342c18
     invoke-static { v0, p2, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 229
@@ -560,7 +560,7 @@
     iget-object v0, p0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     const-string v1, "Everything's checked off"
     const/high16 v2, 16768
-    const v3, -4273445
+    const v3, -0x342c18
     const/4 v4, 1
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -591,7 +591,7 @@
     move-result v3
     invoke-static { v3 }, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
     move-result-object v3
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-static { v0, v1, v2, v3, v4 }, Lapp/personal/habits/U;->header(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Landroid/view/View;
     move-result-object v0
     invoke-virtual { p1, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
@@ -658,7 +658,7 @@
     iget-object v4, p0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     iget-object v5, v0, Lapp/personal/habits/Todo;->title:Ljava/lang/String;
     const/high16 v6, 16752
-    const v7, -4273445
+    const v7, -0x342c18
     const/4 v8, 0
     invoke-static { v4, v5, v6, v7, v8 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v4
@@ -858,7 +858,7 @@
     move-object/from16 v0, p1
     iget-object v4, v0, Lapp/personal/habits/Todo;->title:Ljava/lang/String;
     const/high16 v6, 16768
-    const v7, -985862
+    const v7, -0xb0906
     const/4 v9, 1
     move-object/from16 v0, p0
     invoke-static { v0, v4, v6, v7, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -874,7 +874,7 @@
     if-eqz v4, :L2
   .line 342
     const-string v4, "flag"
-    const v6, -4205825
+    const v6, -0x3c2b01
     const/16 v7, 16
     move-object/from16 v0, p0
     invoke-static { v0, v4, v6, v7 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
@@ -1026,7 +1026,7 @@
     if-lez v4, :L10
   .line 388
     const/high16 v4, 16712
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v5, v4, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1054,7 +1054,7 @@
     move-object/from16 v0, p1
     iget-object v4, v0, Lapp/personal/habits/Todo;->notes:Ljava/lang/String;
     const/high16 v5, 16720
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1146,7 +1146,7 @@
     check-cast v4, Lapp/personal/habits/Todo$Sub;
     iget-object v4, v4, Lapp/personal/habits/Todo$Sub;->text:Ljava/lang/String;
     const/high16 v6, 16736
-    const v9, -985862
+    const v9, -0xb0906
     const/4 v10, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v6, v9, v10 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1266,7 +1266,7 @@
     if-eqz v6, :L20
   .line 371
     new-instance v6, Landroid/text/style/ForegroundColorSpan;
-    const v7, -1070904
+    const v7, -0x4f38
     invoke-direct { v6, v7 }, Landroid/text/style/ForegroundColorSpan;-><init>(I)V
     invoke-virtual { v5 }, Landroid/text/SpannableStringBuilder;->length()I
     move-result v7
@@ -1323,7 +1323,7 @@
     const-string v4, "square"
     goto/16 :L13
   :L25
-    const v5, -4273445
+    const v5, -0x342c18
     goto/16 :L14
   :L26
   .line 439
@@ -1353,7 +1353,7 @@
     invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v4
     const/high16 v5, 16696
-    const v6, -1997474566
+    const v6, -0x770b0906
     const/4 v7, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1575,7 +1575,7 @@
   :L3
     const-string v3, "\ue004 Flagged"
     const-string v5, "*flagged"
-    const v6, -4205825
+    const v6, -0x3c2b01
     move-object/from16 v0, p0
     invoke-direct { v0, v3, v5, v6 }, Lapp/personal/habits/TodoPage;->listChip(Ljava/lang/String;Ljava/lang/String;I)Landroid/widget/TextView;
     move-result-object v3
@@ -1834,7 +1834,7 @@
   .line 136
     const-string v5, "calendar"
     const-string v6, "Upcoming"
-    const v7, -4273445
+    const v7, -0x342c18
     const/4 v11, 0
     move-object/from16 v3, p0
     move-object/from16 v4, p1
@@ -1910,7 +1910,7 @@
     iget-object v3, v0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     const-string v4, "All caught up"
     const/high16 v5, 16768
-    const v6, -4273445
+    const v6, -0x342c18
     const/4 v7, 1
     invoke-static { v3, v4, v5, v6, v7 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v3
@@ -1953,7 +1953,7 @@
   .line 143
     const-string v5, "alert-circle"
     const-string v6, "Overdue"
-    const v7, -1070904
+    const v7, -0x4f38
     move-object/from16 v3, p0
     move-object/from16 v4, p1
     move-object v8, v9
@@ -1980,7 +1980,7 @@
   .line 146
     const-string v5, "calendar"
     const-string v6, "Upcoming"
-    const v7, -4273445
+    const v7, -0x342c18
     move-object/from16 v3, p0
     move-object/from16 v4, p1
     move-object/from16 v8, v17
@@ -2110,7 +2110,7 @@
   :L4
   .line 172
     const/high16 v3, 16720
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
   .line 171
     invoke-static { v2, v0, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -2236,7 +2236,7 @@
     invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v1
     const/high16 v4, 16752
-    const v5, -985862
+    const v5, -0xb0906
     const/4 v10, 1
     invoke-static { v3, v1, v4, v5, v10 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v1
@@ -2281,7 +2281,7 @@
     invoke-virtual { v0, v7 }, Lapp/personal/habits/Todo;->overdue(Ljava/time/LocalDate;)Z
     move-result v1
     if-eqz v1, :L16
-    const v1, -1070904
+    const v1, -0x4f38
   :L12
     const/4 v10, 0
   .line 192
@@ -2297,7 +2297,7 @@
   .line 195
     iget-object v1, p0, Lapp/personal/habits/TodoPage;->a:Lapp/personal/habits/MainActivity;
     const-string v2, "grip-vertical"
-    const v3, -4273445
+    const v3, -0x342c18
     const/16 v4, 24
     invoke-static { v1, v2, v3, v4 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v10
@@ -2351,7 +2351,7 @@
     goto :L11
   :L16
   .line 193
-    const v1, -4273445
+    const v1, -0x342c18
     goto :L12
   :L17
   .line 201

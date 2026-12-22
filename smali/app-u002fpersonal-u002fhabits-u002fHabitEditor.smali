@@ -487,7 +487,7 @@
   .line 100
     const-string v4, "Tap the circle to pick an icon"
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v4, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -583,7 +583,7 @@
   .line 162
     const-string v9, ""
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -621,7 +621,7 @@
   .line 170
     const-string v10, "Allowed per day"
     const/high16 v11, 16752
-    const v12, -985862
+    const v12, -0xb0906
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -630,7 +630,7 @@
   .line 171
     const-string v10, "0 = none. e.g. 2 for \u201cmax 2 coffees\u201d"
     const/high16 v11, 16704
-    const v12, -4273445
+    const v12, -0x342c18
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -877,7 +877,7 @@
   .line 197
     const-string v9, ""
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -911,7 +911,7 @@
   .line 202
     const-string v10, "Lines to fill"
     const/high16 v11, 16752
-    const v12, -985862
+    const v12, -0xb0906
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1018,7 +1018,7 @@
   .line 229
     const-string v9, ""
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1060,7 +1060,7 @@
   .line 238
     const-string v10, "Times a day"
     const/high16 v11, 16752
-    const v12, -985862
+    const v12, -0xb0906
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1069,7 +1069,7 @@
   .line 239
     const-string v10, "e.g. 2 for morning and night"
     const/high16 v11, 16704
-    const v12, -4273445
+    const v12, -0x342c18
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1118,7 +1118,7 @@
   .line 250
     const-string v9, "Goal"
     const/high16 v11, 16752
-    const v12, -985862
+    const v12, -0xb0906
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1184,7 +1184,7 @@
   .line 261
     const-string v9, "minutes"
     const/high16 v11, 16752
-    const v12, -4273445
+    const v12, -0x342c18
     const/4 v13, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1211,7 +1211,7 @@
   .line 266
     const-string v9, "Each tap adds"
     const/high16 v10, 16752
-    const v11, -985862
+    const v11, -0xb0906
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1377,7 +1377,7 @@
     invoke-static { v10 }, Lapp/personal/habits/U;->short2(Ljava/lang/String;)Ljava/lang/String;
     move-result-object v10
     const/high16 v11, 16720
-    const v12, -985862
+    const v12, -0xb0906
     const/4 v13, 1
     move-object/from16 v0, p0
     invoke-static { v0, v10, v11, v12, v13 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1454,7 +1454,7 @@
   .line 306
     const-string v9, "Days a week"
     const/high16 v10, 16752
-    const v11, -985862
+    const v11, -0xb0906
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1574,7 +1574,7 @@
   .line 331
     const-string v9, ""
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1613,7 +1613,7 @@
   .line 340
     const-string v9, "Keep reminding until it's done"
     const/high16 v10, 16720
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -1731,7 +1731,7 @@
   .line 356
     const-string v9, ""
     const/high16 v10, 16704
-    const v11, -4273445
+    const v11, -0x342c18
     const/4 v12, 0
     move-object/from16 v0, p0
     invoke-static { v0, v9, v10, v11, v12 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;

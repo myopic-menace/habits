@@ -111,7 +111,7 @@
     invoke-virtual { v6, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
   .line 71
     const/high16 v0, 16776
-    const v1, -985862
+    const v1, -0xb0906
     const/4 v3, 1
     invoke-static { p0, p1, v0, v1, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -250,7 +250,7 @@
     invoke-virtual { v9, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
   .line 44
     const-string v0, "Which list should it show?"
-    const v1, -985862
+    const v1, -0xb0906
     invoke-static { p0, v0, v10, v1, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 45
@@ -262,7 +262,7 @@
   .line 47
     const-string v0, "Task lists show what's due today or overdue. Checklists show what's left to get. Long-press the widget later to change this."
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     invoke-static { p0, v0, v1, v2, v4 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 49
@@ -292,7 +292,7 @@
   .line 53
     const-string v1, "Flagged"
     const-string v2, "*flagged"
-    const v3, -4205825
+    const v3, -0x3c2b01
     const-string v0, "*flagged"
     invoke-virtual { v0, v7 }, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
     move-result v4

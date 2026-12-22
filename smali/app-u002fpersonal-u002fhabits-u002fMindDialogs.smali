@@ -81,7 +81,7 @@
   .line 201
     const-string v2, "Small wins count. So do kind things people said."
     const/high16 v3, 16720
-    const v4, -4273445
+    const v4, -0x342c18
     invoke-static { p0, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
   .line 202
@@ -164,7 +164,7 @@
     add-int/lit8 v8, v5, -1
     aget-object v8, v3, v8
     if-eqz v0, :L6
-    const v3, -15260098
+    const v3, -0xf9f5ec
   :L2
     const/16 v9, 26
     invoke-static { p0, v8, v3, v9 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
@@ -240,7 +240,7 @@
     goto :L3
   :L8
   .line 48
-    const v4, -4273445
+    const v4, -0x342c18
     goto :L4
   :L9
   .line 56
@@ -307,7 +307,7 @@
   .line 327
     const-string v0, "Check in with a mood each day \u2014 one tap is enough. After a couple of weeks this shows how your mood moves and what tends to go with better days."
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 0
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -394,7 +394,7 @@
     invoke-virtual { v2 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
     move-result-object v2
     const/high16 v3, 16704
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     invoke-static { p0, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v2
@@ -448,7 +448,7 @@
   :L2
   .line 353
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 0
   .line 350
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
@@ -520,7 +520,7 @@
   .line 363
     iget-object v0, v0, Lapp/personal/habits/Mind$Insight;->text:Ljava/lang/String;
     const/high16 v1, 16744
-    const v2, -985862
+    const v2, -0xb0906
     const/4 v3, 0
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -564,7 +564,7 @@
   .line 368
     const-string v0, "Patterns, not proof \u2014 they're from your own check-ins, on a 1\u20135 scale."
     const/high16 v1, 16704
-    const v2, -4273445
+    const v2, -0x342c18
     const/4 v3, 0
     invoke-static { p0, v0, v1, v2, v3 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
@@ -585,7 +585,7 @@
   .registers 15
   .prologue
     const/4 v13, 0
-    const v12, -4205825
+    const v12, -0x3c2b01
     const/high16 v11, 16576
     const/high16 v10, 16784
     const/4 v9, 0
@@ -626,7 +626,7 @@
   .line 237
     const-string v0, "The jar is empty. Add small wins as they happen \u2014 finished something, someone said something kind, a good moment. On a rough day, come back and pull one out."
     const/high16 v1, 16736
-    const v2, -4273445
+    const v2, -0x342c18
     invoke-static { p0, v0, v1, v2, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 239
@@ -691,7 +691,7 @@
   .line 247
     const-string v0, ""
     const/high16 v2, 16800
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { p0, v0, v2, v5, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v5
   .line 248
@@ -793,7 +793,7 @@
     invoke-virtual { v3, v4 }, Ljava/time/LocalDate;->format(Ljava/time/format/DateTimeFormatter;)Ljava/lang/String;
     move-result-object v3
     const/high16 v4, 16704
-    const v5, -4273445
+    const v5, -0x342c18
     invoke-static { p0, v3, v4, v5, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v3
   .line 288
@@ -807,7 +807,7 @@
   .line 289
     iget-object v3, v0, Lapp/personal/habits/Mind$Win;->text:Ljava/lang/String;
     const/high16 v4, 16752
-    const v5, -985862
+    const v5, -0xb0906
     invoke-static { p0, v3, v4, v5, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v3
     const/high16 v4, 16256
@@ -1136,7 +1136,7 @@
 .method private static tile(Landroid/content/Context;Ljava/lang/String;D)Landroid/view/View;
   .registers 12
   .prologue
-    const v1, -4273445
+    const v1, -0x342c18
     const/high16 v4, 16704
     const/high16 v5, 16672
     const/4 v7, 0

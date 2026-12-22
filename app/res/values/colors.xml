@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="glass_accent">#a8e4f2</color>
-    <color name="glass_bg">#0f1626</color>
-    <color name="glass_card">#262e45</color>
-    <color name="glass_sub">#97a5bc</color>
-    <color name="glass_text">#f0f4fa</color>
+    <!-- Duskfall 2.1. The names are the ones the layouts and the older code use. -->
+    <color name="glass_accent">#d6f6f2</color>
+    <color name="glass_bg">#04091a</color>
+    <color name="glass_card">#0e1424</color>
+    <color name="glass_sub">#cbd3e8</color>
+    <color name="glass_text">#f4f6fa</color>
     <color name="ic_launcher_background">#172136</color>
-    <color name="you_accent">#a8e4f2</color>
+    <color name="you_accent">#d6f6f2</color>
 </resources>

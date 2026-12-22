@@ -1475,7 +1475,7 @@
   .registers 13
   .prologue
     const/4 v10, 1
-    const v4, -4205825
+    const v4, -0x3c2b01
     const-wide/16 v8, 1
     const/4 v0, 0
     const/4 v5, 0
@@ -1568,7 +1568,7 @@
     new-instance v0, Lapp/personal/habits/Mind$Memory;
     aget-object v1, v7, v1
     const-string v2, "Grateful for"
-    const v4, -5708558
+    const v4, -0x450710
     invoke-direct/range { v0 .. v5 }, Lapp/personal/habits/Mind$Memory;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/String;)V
   :L3
   .line 483

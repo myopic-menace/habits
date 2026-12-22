@@ -158,7 +158,7 @@
   .line 42
     const-string v2, ""
     const/high16 v3, 16704
-    const v4, -4273445
+    const v4, -0x342c18
     const/4 v5, 0
     move-object/from16 v0, p0
     invoke-static { v0, v2, v3, v4, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;

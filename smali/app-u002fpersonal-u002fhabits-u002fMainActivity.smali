@@ -62,19 +62,19 @@
 
 .field final static TAB_TODO:I = 2
 
-.field private actions:Landroid/widget/LinearLayout;
+.field actions:Landroid/widget/LinearLayout;
 
 .field private backCallback:Ljava/lang/Object;
 
 .field private backView:Landroid/widget/ImageView;
 
-.field private content:Landroid/widget/LinearLayout;
+.field content:Landroid/widget/LinearLayout;
 
 .field detailId:Ljava/lang/String;
 
 .field private detailPage:Lapp/personal/habits/HabitDetailPage;
 
-.field private eyebrow:Landroid/widget/TextView;
+.field eyebrow:Landroid/widget/TextView;
 
 .field focusQuickAdd:Z
 
@@ -90,7 +90,7 @@
 
 .field private mindPage:Lapp/personal/habits/MindPage;
 
-.field private pill:Landroid/view/View;
+.field pill:Landroid/view/View;
 
 .field private pillPlaced:Z
 
@@ -100,9 +100,9 @@
 
 .field private resumed:Z
 
-.field private root:Landroid/widget/FrameLayout;
+.field root:Landroid/widget/FrameLayout;
 
-.field private scroll:Lapp/personal/habits/PageScroll;
+.field scroll:Lapp/personal/habits/PageScroll;
 
 .field settings:Z
 
@@ -110,9 +110,9 @@
 
 .field tab:I
 
-.field private tabRow:Landroid/widget/LinearLayout;
+.field tabRow:Landroid/widget/LinearLayout;
 
-.field private final tabs:[Landroid/widget/LinearLayout;
+.field final tabs:[Landroid/widget/LinearLayout;
 
 .field th:Lapp/personal/habits/U$Theme;
 
@@ -129,7 +129,7 @@
   .end annotation
 .end field
 
-.field private titleView:Landroid/widget/TextView;
+.field titleView:Landroid/widget/TextView;
 
 .field private todayPage:Lapp/personal/habits/TodayPage;
 
@@ -418,7 +418,7 @@
     invoke-virtual { v0, v3, v4, v5, v6 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 346
     const-string v3, "chevron-left"
-    const v4, -985862
+    const v4, -0xb0906
     const/16 v5, 40
     invoke-static { p0, v3, v4, v5, v1 }, Lapp/personal/habits/U;->iconButton(Landroid/content/Context;Ljava/lang/String;IIZ)Landroid/widget/ImageView;
     move-result-object v3
@@ -469,7 +469,7 @@
   .line 358
     const-string v4, ""
     const/high16 v5, 16904
-    const v6, -985862
+    const v6, -0xb0906
     invoke-static { p0, v4, v5, v6, v1 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v4
     iput-object v4, p0, Lapp/personal/habits/MainActivity;->titleView:Landroid/widget/TextView;
@@ -664,7 +664,7 @@
   .line 411
     aget-object v6, v4, v0
     aget-object v6, v6, v9
-    const v7, -4273445
+    const v7, -0x342c18
     const/16 v8, 22
     invoke-static { p0, v6, v7, v8 }, Lapp/personal/habits/Ico;->view(Landroid/content/Context;Ljava/lang/String;II)Landroid/widget/ImageView;
     move-result-object v6
@@ -687,7 +687,7 @@
     aget-object v6, v4, v0
     aget-object v6, v6, v1
     const/high16 v7, 16696
-    const v8, -4273445
+    const v8, -0x342c18
     invoke-static { p0, v6, v7, v8, v9 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v6
   .line 415
@@ -1277,7 +1277,7 @@
 .method private renderPage()V
   .registers 13
   .prologue
-    const v5, -4273445
+    const v5, -0x342c18
     const/high16 v11, 16848
     const/4 v6, 0
     const/4 v3, 1
@@ -1334,7 +1334,7 @@
     move-result-object v10
   .line 525
     if-eqz v2, :L7
-    const v1, -985862
+    const v1, -0xb0906
   :L4
     invoke-static { p0, v10, v1 }, Lapp/personal/habits/Ico;->get(Landroid/content/Context;Ljava/lang/String;I)Landroid/graphics/drawable/Drawable;
     move-result-object v1
@@ -1344,7 +1344,7 @@
     move-result-object v0
     check-cast v0, Landroid/widget/TextView;
     if-eqz v2, :L8
-    const v1, -985862
+    const v1, -0xb0906
   :L5
     invoke-virtual { v0, v1 }, Landroid/widget/TextView;->setTextColor(I)V
   .line 520
@@ -1818,7 +1818,7 @@
     invoke-virtual { v0 }, Landroid/widget/LinearLayout;->removeAllViews()V
   .line 717
     const/high16 v0, 16736
-    const v1, -985862
+    const v1, -0xb0906
     invoke-static { p0, p1, v0, v1, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 718
@@ -2810,6 +2810,7 @@
     iput-object v2, p0, Lapp/personal/habits/MainActivity;->lastKey:Ljava/lang/String;
   .line 506
     invoke-direct { p0 }, Lapp/personal/habits/MainActivity;->renderPage()V
+    invoke-static { p0 }, Lapp/personal/habits/Dusk;->page(Lapp/personal/habits/MainActivity;)V
   .line 507
     iget-object v2, p0, Lapp/personal/habits/MainActivity;->scroll:Lapp/personal/habits/PageScroll;
     invoke-virtual { v2, v1, v0 }, Lapp/personal/habits/PageScroll;->scrollTo(II)V
