@@ -61,9 +61,9 @@
     const/4 v0, -2
     const/4 v2, 0
   .line 351
-    new-instance v7, Landroid/widget/HorizontalScrollView;
+    new-instance v7, Lapp/personal/habits/U$ChipRow;
     iget-object v1, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
-    invoke-direct { v7, v1 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    invoke-direct { v7, v1 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 352
     invoke-virtual { v7, v2 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V
   .line 353
@@ -540,9 +540,9 @@
     invoke-direct { p0, p1 }, Lapp/personal/habits/SettingsPage;->section(Landroid/widget/LinearLayout;)Landroid/widget/LinearLayout;
     move-result-object v7
   .line 29
-    new-instance v8, Landroid/widget/HorizontalScrollView;
+    new-instance v8, Lapp/personal/habits/U$ChipRow;
     iget-object v0, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
-    invoke-direct { v8, v0 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    invoke-direct { v8, v0 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 30
     const/4 v0, 0
     invoke-virtual { v8, v0 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V
@@ -1133,9 +1133,9 @@
     goto/16 :L10
   :L27
   .line 186
-    new-instance v0, Landroid/widget/HorizontalScrollView;
+    new-instance v0, Lapp/personal/habits/U$ChipRow;
     iget-object v1, p0, Lapp/personal/habits/SettingsPage;->a:Lapp/personal/habits/MainActivity;
-    invoke-direct { v0, v1 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    invoke-direct { v0, v1 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 187
     const/4 v1, 0
     invoke-virtual { v0, v1 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V

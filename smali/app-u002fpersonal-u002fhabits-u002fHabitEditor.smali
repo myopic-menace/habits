@@ -112,8 +112,8 @@
   .registers 4
   .prologue
   .line 45
-    new-instance v0, Landroid/widget/HorizontalScrollView;
-    invoke-direct { v0, p0 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    new-instance v0, Lapp/personal/habits/U$ChipRow;
+    invoke-direct { v0, p0 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 46
     const/4 v1, 0
     invoke-virtual { v0, v1 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V
@@ -409,7 +409,7 @@
     invoke-static/range { p0 .. p0 }, Lapp/personal/habits/U;->vbox(Landroid/content/Context;)Landroid/widget/LinearLayout;
     move-result-object v77
   .line 84
-    const/high16 v4, 16816
+    const/high16 v4, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v4
@@ -417,7 +417,7 @@
     move-object/from16 v0, p0
     invoke-static { v0, v8 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v8
-    const/high16 v9, 16816
+    const/high16 v9, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v9 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v9
@@ -455,7 +455,7 @@
     move-object/from16 v0, p0
     invoke-direct { v8, v0 }, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
   .line 92
-    const-string v10, "Name, e.g. Drink water"
+    const-string v10, "Name, like Read"
     invoke-virtual { v8, v10 }, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
   .line 93
     const/4 v10, 1

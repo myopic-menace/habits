@@ -11,6 +11,7 @@
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$(cd "$HERE/../.." && pwd)
+CHECKS=; if [ "${1:-}" = --checks ]; then CHECKS=1; shift; fi
 OUT=${1:-/tmp/habits-screen-shots/out}
 ONLY=${2:-}
 WORK=${WORK:-/tmp/habits-screen-shots}
@@ -57,6 +58,15 @@ sh "$D/d2j-dex2jar.sh" -f -o "$S/old.jar" "$S/classes.dex" >/dev/null 2>&1
 javac -nowarn -source 8 -target 8 -cp "$JAR:$S/old.jar" -d "$S/cls" $(find "$ROOT/java" -name '*.java') 2>&1 | q
 (cd "$S/cls" && python3 -I -m zipfile -e "$S/old.jar" "$S/all" && cp -r "$S/cls/." "$S/all/" && cd "$S/all" && jar cf "$S/app.jar" .)
 printf 'android_merged_manifest=%s\nandroid_resource_apk=%s\nandroid_custom_package=app.personal.habits\n' "$ROOT/app/AndroidManifest.xml" "$S/base.apk" > "$S/testres/com/android/tools/test_config.properties"
+
+if [ -n "$CHECKS" ]; then   # checks.sh: measure and try things instead of drawing them
+  LOG=$WORK/checks.log
+  ok=1; (cd "$HERE" && mvn -B -Dstage="$S" -Dtest="${RUN:-Checks,Rules}" -Dchecks.pics="${PICS:-}" -Dsurefire.failIfNoSpecifiedTests=false test) > "$LOG" 2>&1 || ok=
+  grep -E '^(LOOK|RULE) ' "$LOG" | sort -u || true
+  grep -E 'Tests run:|ERROR.*\.java|COMPILATION' "$LOG" | sort -u | head -40 || true
+  [ -n "$ok" ] || { echo "✗ the checks found something, full log: $LOG" >&2; exit 1; }
+  echo "✓ checks passed"; exit 0
+fi
 
 rm -f "$OUT"/*.png
 LOG=$WORK/maven.log

@@ -130,6 +130,7 @@
   .line 310
     const/16 v2, 17
     invoke-virtual { v1, v2 }, Landroid/widget/TextView;->setGravity(I)V
+    invoke-static { v1 }, Lapp/personal/habits/Glyph;->tight(Landroid/widget/TextView;)V
   .line 311
     new-instance v2, Lapp/personal/habits/Focus$6$1;
     invoke-direct { v2, p0, v5 }, Lapp/personal/habits/Focus$6$1;-><init>(Lapp/personal/habits/Focus$6;[I)V

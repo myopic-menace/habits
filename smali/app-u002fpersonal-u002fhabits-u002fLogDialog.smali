@@ -37,7 +37,7 @@
     invoke-static/range { p0 .. p0 }, Lapp/personal/habits/U;->vbox(Landroid/content/Context;)Landroid/widget/LinearLayout;
     move-result-object v14
   .line 23
-    const/high16 v4, 16816
+    const/high16 v4, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v4
@@ -45,7 +45,7 @@
     move-object/from16 v0, p0
     invoke-static { v0, v5 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v5
-    const/high16 v6, 16816
+    const/high16 v6, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v6 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v6
@@ -208,7 +208,7 @@
     move-object/from16 v0, p0
     invoke-static { v0, v8 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v8
-    const/4 v9, 0
+    move v9, v7
     invoke-static/range { v4 .. v9 }, Lapp/personal/habits/U;->margins(IIIIII)Landroid/widget/LinearLayout$LayoutParams;
     move-result-object v4
     move-object/from16 v0, v16

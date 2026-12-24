@@ -55,7 +55,7 @@
 .method static ask(Lapp/personal/habits/MainActivity;Ljava/lang/String;Ljava/lang/String;Lapp/personal/habits/JournalSheets$Str;)V
   .registers 10
   .prologue
-    const/high16 v4, 16816
+    const/high16 v4, 16832
   .line 362
     new-instance v0, Landroid/widget/EditText;
     invoke-direct { v0, p0 }, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
@@ -1905,10 +1905,10 @@
   .registers 4
   .prologue
   .line 856
-    new-instance v0, Landroid/widget/HorizontalScrollView;
+    new-instance v0, Lapp/personal/habits/U$ChipRow;
     invoke-virtual { p0 }, Landroid/widget/LinearLayout;->getContext()Landroid/content/Context;
     move-result-object v1
-    invoke-direct { v0, v1 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    invoke-direct { v0, v1 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 857
     const/4 v1, 0
     invoke-virtual { v0, v1 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V
@@ -2323,7 +2323,7 @@
     invoke-static { p0, p4, v3, v0, v5 }, Lapp/personal/habits/U;->text(Landroid/content/Context;Ljava/lang/CharSequence;FIZ)Landroid/widget/TextView;
     move-result-object v0
   .line 1006
-    invoke-virtual { v0, v7 }, Landroid/widget/TextView;->setSingleLine(Z)V
+    invoke-static { v0 }, Lapp/personal/habits/Glyph;->fit(Landroid/widget/TextView;)V
   .line 1007
     sget-object v3, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
     invoke-virtual { v0, v3 }, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V

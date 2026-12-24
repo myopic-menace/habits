@@ -108,13 +108,13 @@
     invoke-static { p0 }, Lapp/personal/habits/U;->vbox(Landroid/content/Context;)Landroid/widget/LinearLayout;
     move-result-object v1
   .line 37
-    const/high16 v0, 16784
+    const/high16 v0, 16832
     invoke-static { p0, v0 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v0
     const/high16 v2, 16512
     invoke-static { p0, v2 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v2
-    const/high16 v3, 16784
+    const/high16 v3, 16832
     invoke-static { p0, v3 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v3
     const/4 v4, 0
@@ -123,7 +123,7 @@
     new-instance v2, Landroid/widget/EditText;
     invoke-direct { v2, p0 }, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
   .line 40
-    const-string v0, "Search 5,000+ icons (water, cat, gym\u2026)"
+    const-string v0, "Search icons, like water"
     invoke-virtual { v2, v0 }, Landroid/widget/EditText;->setHint(Ljava/lang/CharSequence;)V
   .line 41
     const/4 v0, 1

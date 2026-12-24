@@ -97,7 +97,7 @@
     goto :L0
   :L7
   .line 46
-    invoke-static { p0, v0, v2 }, Lapp/personal/habits/Actions;->completeTodo(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;)Ljava/time/LocalDate;
+    invoke-static { p0, v0, v2, p1 }, Lapp/personal/habits/Care;->done(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;Landroid/content/Intent;)Ljava/time/LocalDate;
   .line 47
     invoke-static { p0 }, Lapp/personal/habits/Actions;->changed(Landroid/content/Context;)V
   .line 48

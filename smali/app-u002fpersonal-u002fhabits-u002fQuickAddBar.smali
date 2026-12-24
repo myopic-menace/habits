@@ -537,7 +537,7 @@
     goto/16 :L2
   :L8
   .line 41
-    const-string v1, "Add a task, e.g. \u201cwater plants every 2 days 8pm\u201d"
+    const-string v1, "Add \u201ccall Sam 8pm\u201d"
     goto/16 :L3
 .end method
 

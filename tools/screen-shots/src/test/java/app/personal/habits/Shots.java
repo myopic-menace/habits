@@ -167,7 +167,7 @@ public class Shots {
                 android.os.Bundle o = new android.os.Bundle();
                 o.putBoolean("duskfall_glass", true);
                 int made = Shadows.shadowOf(m).createWidget(TodayWidgetProvider.class, app.getResources().getIdentifier("widget_today", "layout", app.getPackageName()));
-                for (int id = 1; id <= 4; id++) m.updateAppWidgetOptions(id, o);
+                for (int id = 1; id <= 5; id++) m.updateAppWidgetOptions(id, o);
                 m.updateAppWidgetOptions(made, o);
                 System.out.println("SHOT flag on a placed widget: " + Dusk.glassFlag(app, made));
                 widget("widget-today-placed-glass", Widgets.buildToday(app, made), 340, 220);
@@ -177,7 +177,7 @@ public class Shots {
             widget("widget-habits" + tag, Widgets.buildHabits(app, 2, false), 340, 220);
             widget("widget-grid" + tag, Widgets.buildHabits(app, 3, true), 340, 220);
             widget("widget-todo" + tag, Widgets.buildTodo(app, 4), 340, 220);
-            widget("widget-journal" + tag, JournalWidgetProvider.build(app), 340, 150);
+            widget("widget-journal" + tag, JournalWidgetProvider.build(app, 5), 340, 150);
             if (pass == 0) {
                 Store.Data d = Store.view(app);
                 int n = 0;

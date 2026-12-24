@@ -64,7 +64,7 @@
   .line 29
     invoke-static { }, Lapp/personal/habits/Clock;->today()Ljava/time/LocalDate;
     move-result-object v1
-    invoke-static { p1, v0, v1 }, Lapp/personal/habits/Actions;->completeTodo(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;)Ljava/time/LocalDate;
+    invoke-static { p1, v0, v1, p2 }, Lapp/personal/habits/Care;->done(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;Landroid/content/Intent;)Ljava/time/LocalDate;
   .line 30
     invoke-static { p1 }, Lapp/personal/habits/Actions;->changed(Landroid/content/Context;)V
   .line 31

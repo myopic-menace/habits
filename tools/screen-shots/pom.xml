@@ -8,6 +8,7 @@
     <stage>/tmp/habits-screen-shots/stage</stage>
     <shots.out>/tmp/habits-screen-shots/out</shots.out>
     <shots.only></shots.only>
+    <checks.pics></checks.pics>
     <robo.sdk>16-robolectric-13921718</robo.sdk>
   </properties>
   <dependencies>
@@ -31,11 +32,11 @@
       <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.2.5</version>
         <configuration>
           <includes><include>**/Shots.java</include></includes><trimStackTrace>false</trimStackTrace>
-          <argLine>-XX:+UnlockDiagnosticVMOptions -XX:-BytecodeVerificationRemote</argLine>
+          <argLine>-XX:+UnlockDiagnosticVMOptions -XX:-BytecodeVerificationRemote -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8</argLine>
           <systemPropertyVariables>
             <robolectric.offline>true</robolectric.offline>
             <robolectric.dependency.dir>${settings.localRepository}/org/robolectric/android-all-instrumented/${robo.sdk}-i7</robolectric.dependency.dir>
-            <shots.out>${shots.out}</shots.out><shots.only>${shots.only}</shots.only>
+            <shots.out>${shots.out}</shots.out><shots.only>${shots.only}</shots.only><checks.pics>${checks.pics}</checks.pics>
           </systemPropertyVariables>
         </configuration></plugin>
     </plugins>

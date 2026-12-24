@@ -192,13 +192,13 @@
     iput-object v3, p0, Lapp/personal/habits/JournalSheets$Sheet;->body:Landroid/widget/LinearLayout;
   .line 89
     iget-object v3, p0, Lapp/personal/habits/JournalSheets$Sheet;->body:Landroid/widget/LinearLayout;
-    const/high16 v4, 16768
+    const/high16 v4, 16800
     invoke-static { p1, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v4
     const/high16 v5, 16576
     invoke-static { p1, v5 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v5
-    const/high16 v6, 16768
+    const/high16 v6, 16800
     invoke-static { p1, v6 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v6
     const/high16 v7, 16832

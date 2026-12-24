@@ -25,7 +25,7 @@
 .method public run()V
   .registers 7
   .prologue
-    const/high16 v5, 16816
+    const/high16 v5, 16832
   .line 114
     new-instance v0, Landroid/widget/EditText;
     iget-object v1, p0, Lapp/personal/habits/MindDialogs$2$3;->this$0:Lapp/personal/habits/MindDialogs$2;

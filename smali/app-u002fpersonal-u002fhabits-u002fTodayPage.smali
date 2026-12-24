@@ -577,7 +577,7 @@
     const/16 v3, 17
     invoke-virtual { v2, v3 }, Landroid/widget/TextView;->setGravity(I)V
   .line 208
-    invoke-virtual { v2, v7 }, Landroid/widget/TextView;->setSingleLine(Z)V
+    invoke-static { v2 }, Lapp/personal/habits/Glyph;->fit(Landroid/widget/TextView;)V
   .line 209
     const/4 v3, -1
     invoke-static { v3, v9 }, Lapp/personal/habits/U;->lp(II)Landroid/widget/LinearLayout$LayoutParams;

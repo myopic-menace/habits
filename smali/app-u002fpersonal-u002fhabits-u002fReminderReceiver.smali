@@ -240,7 +240,7 @@
   .line 70
     if-eqz v6, :L0
   .line 71
-    invoke-static { p1, v6, v7 }, Lapp/personal/habits/Actions;->completeTodo(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;)Ljava/time/LocalDate;
+    invoke-static { p1, v6, v7, p2 }, Lapp/personal/habits/Care;->done(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;Landroid/content/Intent;)Ljava/time/LocalDate;
   .line 72
     invoke-static { v6 }, Lapp/personal/habits/Scheduler;->todoNotifId(Ljava/lang/String;)I
     move-result v1

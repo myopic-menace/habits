@@ -14,7 +14,6 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowInsets;
-import android.widget.HorizontalScrollView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
@@ -171,6 +170,8 @@ final class Breathe {
         TextView eye = U.text(a, "BREATHE" + (logName != null ? " · " + logName.toUpperCase() : ""), 11.5f, Glass.ACCENT, true);
         eye.setLetterSpacing(0.1f);
         eye.setGravity(Gravity.CENTER);
+        eye.setPadding(U.dp(a, 40), 0, 0, 0);     // two buttons on the right, one on the left: this keeps it in the middle
+        Glyph.fit(eye);
         top.addView(eye, U.weight(1f));
         ImageView help = U.iconButton(a, "help", Glass.SUB, 40, false);
         help.setContentDescription("Which one should I use?");
@@ -193,7 +194,8 @@ final class Breathe {
         });
 
         final LinearLayout chips = U.hbox(a);
-        final HorizontalScrollView cs = new HorizontalScrollView(a);
+        chips.setGravity(Gravity.CENTER);
+        final U.ChipRow cs = new U.ChipRow(a);
         cs.setHorizontalScrollBarEnabled(false);
         cs.addView(chips);
         col.addView(cs, U.margins(U.WRAP, U.WRAP, 0, U.dp(a, 14), 0, 0));
@@ -337,7 +339,7 @@ final class Breathe {
         final int[] t = custom(a);
         final int[] m = {mins[0]};
         LinearLayout f = U.vbox(a);
-        f.setPadding(U.dp(a, 20), U.dp(a, 4), U.dp(a, 20), U.dp(a, 4));
+        f.setPadding(U.dp(a, 24), U.dp(a, 4), U.dp(a, 24), U.dp(a, 4));
         TextView n = U.text(a, NOTES[style], 13, Glass.SUB, false);
         n.setLineSpacing(0, 1.12f);
         f.addView(n);
@@ -433,7 +435,7 @@ final class Breathe {
     /** Which one to use when. Tap "Use this" to switch to it (not while a session runs: current = -1). */
     static void guide(final MainActivity a, final int current, final U.IntCb pick) {
         LinearLayout f = U.vbox(a);
-        f.setPadding(U.dp(a, 20), U.dp(a, 4), U.dp(a, 20), U.dp(a, 8));
+        f.setPadding(U.dp(a, 24), U.dp(a, 4), U.dp(a, 24), U.dp(a, 8));
         final AlertDialog[] dlg = new AlertDialog[1];
         String[] heads = {"Lower heart rate, higher HRV", "Focus and composure", "Falling asleep", "Quick stress reset", "Your own"};
         for (int i = 0; i < NAMES.length; i++) {
@@ -441,14 +443,13 @@ final class Breathe {
             LinearLayout card = U.vbox(a);
             boolean on = current == i;
             card.setBackground(on ? Glass.selected(a, Glass.ACCENT, 18) : Glass.card(a, 18));
-            card.setPadding(U.dp(a, 14), U.dp(a, 10), U.dp(a, 12), U.dp(a, 12));
+            card.setPadding(U.dp(a, 16), U.dp(a, 14), U.dp(a, 16), U.dp(a, 14));
             LinearLayout top = U.hbox(a);
             top.setGravity(Gravity.CENTER_VERTICAL);
             TextView name = U.text(a, NAMES[i], 15.5f, on ? U.lighten(Glass.ACCENT) : Pal.TEXT, true);
             top.addView(name);
             TextView head = U.text(a, "  ·  " + heads[i], 12.5f, Glass.SECOND, false);
-            head.setSingleLine(true);
-            head.setEllipsize(android.text.TextUtils.TruncateAt.END);
+            Glyph.fit(head);
             top.addView(head, U.weight(1f));
             card.addView(top);
             TextView body = U.text(a, BreathPlan.BEST_FOR[i], 13, Glass.SUB, false);
@@ -465,7 +466,7 @@ final class Breathe {
                 });
                 card.addView(use, U.margins(U.WRAP, U.WRAP, 0, U.dp(a, 8), 0, 0));
             }
-            f.addView(card, U.margins(U.MATCH, U.WRAP, 0, U.dp(a, 8), 0, 0));
+            f.addView(card, U.margins(U.MATCH, U.WRAP, 0, U.dp(a, 8), 0, on ? U.dp(a, 12) : 0));
         }
         TextView foot = U.text(a, "For all of them: breathe through your nose if you can, and keep it gentle, not forced. "
                 + "Stop if you feel dizzy.", 12.5f, Glass.SUB, false);
@@ -483,7 +484,7 @@ final class Breathe {
     static void vibrationPicker(final MainActivity a, final Runnable changed) {
         final int[] st = {Buzz.strength(a)}, sty = {Buzz.style(a)};
         final LinearLayout f = U.vbox(a);
-        f.setPadding(U.dp(a, 20), U.dp(a, 4), U.dp(a, 20), U.dp(a, 4));
+        f.setPadding(U.dp(a, 24), U.dp(a, 4), U.dp(a, 24), U.dp(a, 4));
         final Runnable[] draw = new Runnable[1];
         draw[0] = new Runnable() {
             @Override public void run() {
@@ -515,7 +516,7 @@ final class Breathe {
                     final boolean on = sty[0] == s;
                     LinearLayout card = U.vbox(a);
                     card.setBackground(on ? Glass.selected(a, Glass.ACCENT, 18) : Glass.card(a, 18));
-                    card.setPadding(U.dp(a, 14), U.dp(a, 10), U.dp(a, 10), U.dp(a, 10));
+                    card.setPadding(U.dp(a, 16), U.dp(a, 14), U.dp(a, 16), U.dp(a, 14));
                     card.addView(U.text(a, (on ? Glyph.CHECK + "  " : "") + BuzzPattern.NAMES[s], 15,
                             on ? U.lighten(Glass.ACCENT) : Pal.TEXT, true));
                     TextView n = U.text(a, BuzzPattern.NOTES[s], 12.5f, Glass.SUB, false);
@@ -529,6 +530,7 @@ final class Breathe {
                         final int kind = kinds[k];
                         TextView t = U.chip(a, a.th, "Feel " + lab[k], false, Glass.ACCENT);
                         t.setGravity(Gravity.CENTER);
+                        Glyph.tight(t);
                         U.tap(t, new Runnable() {
                             @Override public void run() {
                                 sty[0] = sv;
@@ -547,7 +549,7 @@ final class Breathe {
                             draw[0].run();
                         }
                     });
-                    f.addView(card, U.margins(U.MATCH, U.WRAP, 0, U.dp(a, 8), 0, 0));
+                    f.addView(card, U.margins(U.MATCH, U.WRAP, 0, U.dp(a, 8), 0, on ? U.dp(a, 12) : 0));
                 }
             }
         };

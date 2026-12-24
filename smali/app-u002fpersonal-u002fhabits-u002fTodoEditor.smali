@@ -129,8 +129,8 @@
   .registers 4
   .prologue
   .line 52
-    new-instance v0, Landroid/widget/HorizontalScrollView;
-    invoke-direct { v0, p0 }, Landroid/widget/HorizontalScrollView;-><init>(Landroid/content/Context;)V
+    new-instance v0, Lapp/personal/habits/U$ChipRow;
+    invoke-direct { v0, p0 }, Lapp/personal/habits/U$ChipRow;-><init>(Landroid/content/Context;)V
   .line 53
     const/4 v1, 0
     invoke-virtual { v0, v1 }, Landroid/widget/HorizontalScrollView;->setHorizontalScrollBarEnabled(Z)V
@@ -411,7 +411,7 @@
     invoke-static/range { p0 .. p0 }, Lapp/personal/habits/U;->vbox(Landroid/content/Context;)Landroid/widget/LinearLayout;
     move-result-object v55
   .line 94
-    const/high16 v4, 16816
+    const/high16 v4, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v4 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v4
@@ -419,7 +419,7 @@
     move-object/from16 v0, p0
     invoke-static { v0, v5 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v5
-    const/high16 v6, 16816
+    const/high16 v6, 16832
     move-object/from16 v0, p0
     invoke-static { v0, v6 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v6

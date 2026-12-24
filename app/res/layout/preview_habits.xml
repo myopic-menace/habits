@@ -28,7 +28,7 @@
         android:paddingBottom="9dp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="●  Stretch          �� 12"/>
+        android:text="●  Stretch          12 days"/>
     <TextView
         android:textSize="15sp"
         android:textColor="@color/glass_text"

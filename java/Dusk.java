@@ -77,6 +77,9 @@ final class Dusk {
         t.setLetterSpacing(.16f);
     }
 
+    /** Words that belong in the middle of what holds them, on one line. */
+    static void middle(TextView t) { t.setGravity(android.view.Gravity.CENTER_HORIZONTAL); Glyph.fit(t); }
+
     // ---------------------------------------------------------------- the picture
 
     private static Bitmap art, frost;
@@ -174,6 +177,7 @@ final class Dusk {
             edge.setStrokeWidth(Math.max(1f, dp * .5f));
             edge.setColor(OUTLINE);
             sh.setColor(0xFF000000);
+            super.setVisible(false, false);           // so the view tells the card when it is on the screen, before the first frame
         }
 
         @Override public boolean setVisible(boolean visible, boolean restart) {
@@ -212,6 +216,11 @@ final class Dusk {
             if (nested || inRow || v instanceof TextView || p instanceof Flow) {
                 kind = TILE;
                 r = dp * 12;
+                // Tiles side by side are the same height, also when the words of one take two lines.
+                if (inRow && !(v instanceof TextView) && v.getLayoutParams() != null && v.getLayoutParams().height == -2) {
+                    v.getLayoutParams().height = -1;
+                    v.setLayoutParams(v.getLayoutParams());
+                }
                 invalidateSelf();
                 return;
             }
@@ -246,7 +255,7 @@ final class Dusk {
                 boolean sheet = kind == SHEET;
                 sheen.setShader(new LinearGradient(b.left, b.top, b.left + lw * .7f, b.bottom,
                         sheet ? 0x12FFFFFF : 0x24D6E2FF, sheet ? 0x00FFFFFF : 0x0AA0AAE6, Shader.TileMode.CLAMP));
-                base.setColor(kind == SHEET ? 0xF5090D19 : kind == BAR ? 0xF5090D1B : 0x75090D1B);
+                base.setColor(kind == SHEET ? 0xFF0A0E1A : kind == BAR ? 0xFF090D1B : 0x75090D1B);
             }
             if (kind == FULL || kind == BAR) {
                 c.save();
@@ -306,6 +315,13 @@ final class Dusk {
             final RectF r = new RectF();
             final Path path = new Path();
             int w = -1;
+            { super.setVisible(false, false); }
+            @Override public boolean setVisible(boolean visible, boolean restart) {
+                // The glow falls outside the button, so what holds the button must not cut it off square.
+                if (visible && glow && getCallback() instanceof View && ((View) getCallback()).getParent() instanceof ViewGroup)
+                    unclip((ViewGroup) ((View) getCallback()).getParent());
+                return super.setVisible(visible, restart);
+            }
             @Override public void draw(Canvas cv) {
                 Rect b = getBounds();
                 r.set(b);
@@ -385,8 +401,7 @@ final class Dusk {
         a.eyebrow.setLetterSpacing(.16f);
         a.eyebrow.setTextColor(ON_ART);
         a.eyebrow.setShadowLayer(dpf(a, 6), 0, dpf(a, 1), 0xB3000103);
-        a.eyebrow.setSingleLine(true);
-        a.eyebrow.setEllipsize(TextUtils.TruncateAt.END);
+        Glyph.fit(a.eyebrow);
         if (t.getParent() instanceof View && ((View) t.getParent()).getParent() instanceof View) {
             View head = (View) ((View) t.getParent()).getParent();
             head.setPadding(dp(a, PAD), dp(a, 10), dp(a, PAD), dp(a, 8));
@@ -501,6 +516,7 @@ final class Dusk {
             content.removeViewAt(i);
             boolean list = !c.fit;                      // a joined list: rows carry the side padding
             int side = Math.max(0, d20 - box.getPaddingLeft());
+            if (!list) box.setPadding(box.getPaddingLeft(), d20, box.getPaddingRight(), box.getPaddingBottom());
             h.setPadding(side, list ? dp(a, 16) : 0, side, dp(a, list ? 4 : 12));
             box.addView(h, 0, new LinearLayout.LayoutParams(-1, -2));
         }
@@ -524,20 +540,6 @@ final class Dusk {
     /** Called at the start of each widget builder. */
     static void widgetId(Context c, int id) {
         launcherGlass = glassFlag(c, id);
-    }
-
-    /** The journal widget is built once for all of its copies: glass only if every copy has the flag. */
-    static void widgetJournal(Context c) {
-        boolean all = false;
-        try {
-            int[] ids = android.appwidget.AppWidgetManager.getInstance(c)
-                    .getAppWidgetIds(new android.content.ComponentName(c, JournalWidgetProvider.class));
-            all = ids != null && ids.length > 0;
-            if (all) for (int id : ids) if (!glassFlag(c, id)) { all = false; break; }
-        } catch (RuntimeException e) {
-            all = false;
-        }
-        launcherGlass = all;
     }
 
     /** Called right after a widget's RemoteViews is made. Ids a layout doesn't have are skipped by Android. */

@@ -693,7 +693,7 @@
     const/16 v2, 17
     invoke-virtual { v0, v2 }, Landroid/widget/TextView;->setGravity(I)V
   .line 93
-    invoke-virtual { v0, v8 }, Landroid/widget/TextView;->setSingleLine(Z)V
+    invoke-static { v0 }, Lapp/personal/habits/Glyph;->tight(Landroid/widget/TextView;)V
   .line 94
     sget-object v2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
     invoke-virtual { v0, v2 }, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V

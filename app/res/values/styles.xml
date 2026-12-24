@@ -41,6 +41,7 @@
         <item name="android:background">@drawable/btn_aurora</item>
         <item name="android:textColor">#060a14</item>
         <item name="android:fontFamily">@font/jost_semibold</item>
+        <item name="android:textSize">14dp</item> <!-- dp: larger text would stack the buttons and push them off a tall dialog -->
         <item name="android:letterSpacing">0.12</item>
         <item name="android:textAllCaps">true</item>
         <item name="android:paddingLeft">22dp</item>
@@ -50,6 +51,7 @@
     <style name="DuskTextButton" parent="@android:style/Widget.DeviceDefault.Button.Borderless.Colored">
         <item name="android:textColor">#cbd3e8</item>
         <item name="android:fontFamily">@font/jost_medium</item>
+        <item name="android:textSize">14dp</item>
         <item name="android:letterSpacing">0.12</item>
         <item name="android:textAllCaps">true</item>
     </style>

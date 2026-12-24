@@ -10,6 +10,9 @@ final class U {
     /** The faint fill of a chip, a field or a round button. */
     static final int CHIP = 0x14FFFFFF;
 
+    /** A space a line never breaks at, so "5:00 PM" and "Sat, Dec 26" stay in one piece. */
+    static final char NB = '\u00a0';
+
     interface IntCb {
         void set(int i);
     }
@@ -75,10 +78,111 @@ final class U {
     }
 
     static android.widget.LinearLayout hbox(android.content.Context context) {
-        android.widget.LinearLayout linearLayout = new android.widget.LinearLayout(context);
+        android.widget.LinearLayout linearLayout = new Row(context);
         linearLayout.setOrientation(0);
         linearLayout.setGravity(16);
         return linearLayout;
+    }
+
+    /**
+     * A row. A row of nothing but chips and words that is too wide for the screen goes on to a second line,
+     * so no choice is cut in half at the side or squeezed until its words stack.
+     */
+    static final class Row extends android.widget.LinearLayout {
+        private static final int GAP = 8;
+        private boolean wrapped;
+
+        Row(android.content.Context context) { super(context); }
+
+        private boolean chips() {
+            int n = 0;
+            boolean chip = false;
+            for (int i = 0; i < getChildCount(); i++) {
+                android.view.View v = getChildAt(i);
+                if (v.getVisibility() == GONE) continue;
+                if (!(v instanceof android.widget.TextView) || v instanceof android.widget.EditText || ((LayoutParams) v.getLayoutParams()).weight > 0) return false;
+                chip |= v.getBackground() instanceof Glass.Panel;
+                n++;
+            }
+            return chip && n > 1;
+        }
+
+        @Override protected void onMeasure(int ws, int hs) {
+            wrapped = false;
+            if (android.view.View.MeasureSpec.getMode(ws) != android.view.View.MeasureSpec.UNSPECIFIED && chips()) {
+                int room = android.view.View.MeasureSpec.getSize(ws) - getPaddingLeft() - getPaddingRight(), need = 0, last = 0;
+                for (int i = 0; i < getChildCount(); i++) {
+                    android.view.View v = getChildAt(i);
+                    if (v.getVisibility() == GONE) continue;
+                    LayoutParams lp = (LayoutParams) v.getLayoutParams();
+                    v.measure(android.view.View.MeasureSpec.makeMeasureSpec(room, android.view.View.MeasureSpec.AT_MOST), android.view.View.MeasureSpec.makeMeasureSpec(0, 0));
+                    need += lp.leftMargin + v.getMeasuredWidth() + (last = lp.rightMargin);
+                }
+                if (need - last > room) {
+                    wrapped = true;
+                    setMeasuredDimension(android.view.View.MeasureSpec.getSize(ws), resolveSize(place(room, false), hs));
+                    return;
+                }
+            }
+            super.onMeasure(ws, hs);
+        }
+
+        @Override protected void onLayout(boolean changed, int l, int t, int r, int b) {
+            if (wrapped) place(r - l - getPaddingLeft() - getPaddingRight(), true);
+            else super.onLayout(changed, l, t, r, b);
+        }
+
+        /** Puts the children line by line; returns the height they take, padding included. */
+        private int place(int room, boolean lay) {
+            int gap = dp(getContext(), GAP), y = getPaddingTop(), i = 0, n = getChildCount();
+            boolean centred = (getGravity() & 7) == 1, first = true;
+            while (i < n) {
+                int x = 0, h = 0, from = i;
+                for (; i < n; i++) {
+                    android.view.View v = getChildAt(i);
+                    if (v.getVisibility() == GONE) continue;
+                    int w = v.getMeasuredWidth();
+                    if (x > 0 && x + gap + w > room) break;
+                    x += (x > 0 ? gap : 0) + w;
+                    h = Math.max(h, v.getMeasuredHeight());
+                }
+                if (h == 0) break;
+                if (!first) y += gap;
+                else { LayoutParams lp = (LayoutParams) getChildAt(from).getLayoutParams(); y += lp.topMargin; }
+                first = false;
+                if (lay) {
+                    int at = getPaddingLeft() + (centred ? (room - x) / 2 : 0);
+                    for (int j = from; j < i; j++) {
+                        android.view.View v = getChildAt(j);
+                        if (v.getVisibility() == GONE) continue;
+                        int w = v.getMeasuredWidth(), vh = v.getMeasuredHeight(), top = y + (h - vh) / 2;
+                        v.layout(at, top, at + w, top + vh);
+                        at += w + gap;
+                    }
+                }
+                y += h;
+            }
+            return y + getPaddingBottom();
+        }
+    }
+
+    /** What used to be a sideways scroller for a row of chips. The row now wraps instead, so nothing hides past the edge. */
+    static final class ChipRow extends android.widget.HorizontalScrollView {
+        ChipRow(android.content.Context context) { super(context); }
+
+        private static int limit(int parentSpec, int padding, int size) {
+            return size >= 0 ? android.view.View.MeasureSpec.makeMeasureSpec(size, android.view.View.MeasureSpec.EXACTLY)
+                    : android.view.View.MeasureSpec.makeMeasureSpec(Math.max(0, android.view.View.MeasureSpec.getSize(parentSpec) - padding), android.view.View.MeasureSpec.AT_MOST);
+        }
+
+        @Override protected void measureChild(android.view.View child, int ws, int hs) {
+            child.measure(limit(ws, getPaddingLeft() + getPaddingRight(), child.getLayoutParams().width),
+                    getChildMeasureSpec(hs, getPaddingTop() + getPaddingBottom(), child.getLayoutParams().height));
+        }
+
+        @Override protected void measureChildWithMargins(android.view.View child, int ws, int wUsed, int hs, int hUsed) {
+            measureChild(child, ws, hs);
+        }
     }
 
     static android.widget.LinearLayout vbox(android.content.Context context) {
@@ -121,7 +225,7 @@ final class U {
     }
 
     static java.lang.String time(android.content.Context context, int i) {
-        return java.time.LocalTime.of((i / 60) % 24, i % 60).format(java.time.format.DateTimeFormatter.ofPattern(android.text.format.DateFormat.is24HourFormat(context) ? "H:mm" : "h:mm a"));
+        return java.time.LocalTime.of((i / 60) % 24, i % 60).format(java.time.format.DateTimeFormatter.ofPattern(android.text.format.DateFormat.is24HourFormat(context) ? "H:mm" : "h:mm a")).replace(' ', NB);
     }
 
     static java.lang.String date(java.time.LocalDate localDate, java.time.LocalDate localDate2) {
@@ -134,7 +238,7 @@ final class U {
         if (localDate.equals(localDate2.minusDays(1L))) {
             return "Yesterday";
         }
-        return localDate.format(java.time.format.DateTimeFormatter.ofPattern(localDate.getYear() == localDate2.getYear() ? "EEE, MMM d" : "EEE, MMM d, yyyy"));
+        return localDate.format(java.time.format.DateTimeFormatter.ofPattern(localDate.getYear() == localDate2.getYear() ? "EEE, MMM d" : "EEE, MMM d, yyyy")).replace(' ', NB);
     }
 
     static java.lang.String short2(java.lang.String str) {
@@ -293,13 +397,42 @@ final class U {
         return hbox;
     }
 
+    static boolean holds(android.view.View v, Class<?> kind) {
+        if (kind.isInstance(v)) return true;
+        if (!(v instanceof android.view.ViewGroup)) return false;
+        for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) if (holds(((android.view.ViewGroup) v).getChildAt(i), kind)) return true;
+        return false;
+    }
+
+    /** The dialog theme draws the panel with its margin at the sides, the same for every dialog. */
     static void glassDialog(android.content.Context context, android.app.AlertDialog alertDialog) {
-        if (alertDialog.getWindow() != null) {
-            alertDialog.getWindow().setBackgroundDrawable(Glass.panel(context, 22.0f));
-        }
     }
 
     static android.app.AlertDialog.Builder dialog(android.content.Context context) {
-        return new android.app.AlertDialog.Builder(context, Glass.dialogTheme());
+        return new android.app.AlertDialog.Builder(context, Glass.dialogTheme()) {
+            private boolean typing;
+
+            /** Everything in a dialog can be reached: with larger text or the keyboard up, what doesn't fit scrolls. */
+            @Override public android.app.AlertDialog.Builder setView(android.view.View v) {
+                typing = holds(v, android.widget.EditText.class);
+                if (v instanceof android.widget.ScrollView || holds(v, android.widget.AbsListView.class)) return super.setView(v);
+                android.widget.ScrollView s = new android.widget.ScrollView(getContext());
+                s.addView(v);
+                return super.setView(s);
+            }
+
+            @Override public android.app.AlertDialog create() {
+                android.app.AlertDialog d = super.create();
+                if (typing) d.setCanceledOnTouchOutside(false);      // a stray tap beside it must not throw away what was typed
+                final android.app.AlertDialog shown = d;
+                d.setOnShowListener(new android.content.DialogInterface.OnShowListener() {
+                    @Override public void onShow(android.content.DialogInterface di) {
+                        android.view.View m = shown.findViewById(android.R.id.message);     // Android gives it its own letters
+                        if (m instanceof android.widget.TextView) ((android.widget.TextView) m).setTypeface(Dusk.jost(400));
+                    }
+                });
+                return d;
+            }
+        };
     }
 }

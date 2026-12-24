@@ -55,7 +55,7 @@
   .registers 8
   .prologue
     const/4 v6, 0
-    const/high16 v4, 16816
+    const/high16 v4, 16832
     const/4 v5, 0
   .line 196
     new-instance v0, Landroid/widget/EditText;
@@ -203,6 +203,7 @@
     invoke-static { p0, v3 }, Lapp/personal/habits/U;->dp(Landroid/content/Context;F)I
     move-result v3
     invoke-virtual { v0, v2, v3, v2, v2 }, Landroid/widget/TextView;->setPadding(IIII)V
+    invoke-static { v0 }, Lapp/personal/habits/Dusk;->middle(Landroid/widget/TextView;)V
   .line 50
     invoke-virtual { v7, v0 }, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
   .line 51
@@ -543,7 +544,7 @@
     const/4 v13, 0
     const v12, -0x3c2b01
     const/high16 v11, 16576
-    const/high16 v10, 16784
+    const/high16 v10, 16832
     const/4 v9, 0
   .line 229
     invoke-static { p0 }, Lapp/personal/habits/Store;->view(Landroid/content/Context;)Lapp/personal/habits/Store$Data;
@@ -743,7 +744,7 @@
     invoke-virtual { v2, v9, v3, v9, v4 }, Landroid/widget/LinearLayout;->setPadding(IIII)V
   .line 287
     iget-object v3, v0, Lapp/personal/habits/Mind$Win;->date:Ljava/time/LocalDate;
-    const-string v4, "MMM d"
+    const-string v4, "MMM\u00a0d"
     invoke-static { v4 }, Ljava/time/format/DateTimeFormatter;->ofPattern(Ljava/lang/String;)Ljava/time/format/DateTimeFormatter;
     move-result-object v4
     invoke-virtual { v3, v4 }, Ljava/time/LocalDate;->format(Ljava/time/format/DateTimeFormatter;)Ljava/lang/String;
@@ -783,7 +784,7 @@
   .registers 16
   .prologue
     const/4 v12, 0
-    const/high16 v11, 16784
+    const/high16 v11, 16832
     const/high16 v10, 16640
     const/4 v8, 0
   .line 62

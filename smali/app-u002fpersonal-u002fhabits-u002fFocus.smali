@@ -34,7 +34,7 @@
     aput-object v1, v0, v4
     const-string v1, "Deep work"
     aput-object v1, v0, v2
-    const-string v1, "Just nudge me"
+    const-string v1, "Nudges"
     aput-object v1, v0, v5
     sput-object v0, Lapp/personal/habits/Focus;->PRESET_NAMES:[Ljava/lang/String;
   .line 34
@@ -851,7 +851,7 @@
     const/high16 v6, 16720
     const/high16 v5, 16512
     const/4 v9, 1
-    const/high16 v4, 16800
+    const/high16 v4, 16832
     const/4 v8, 0
   .line 243
     invoke-static { p0 }, Lapp/personal/habits/Focus;->plan(Landroid/content/Context;)Lapp/personal/habits/FocusPlan;
