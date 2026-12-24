@@ -50,7 +50,7 @@ public class Shots {
         sb.append("],\"lists\":[{\"id\":\"l1\",\"name\":\"Home\",\"color\":").append(0xFFA8E4F2).append("},{\"id\":\"l2\",\"name\":\"Errands\",\"color\":").append(0xFFB3A4E8).append("}],\"todos\":[")
           .append("{\"id\":\"t1\",\"listId\":\"l1\",\"title\":\"Call the vet\",\"due\":\"").append(t).append("\"},")
           .append("{\"id\":\"t2\",\"listId\":\"l2\",\"title\":\"Pick up parcel\",\"due\":\"").append(t).append("\",\"time\":1020},")
-          .append("{\"id\":\"t3\",\"listId\":\"l1\",\"title\":\"Water the plants\",\"due\":\"").append(t).append("\",\"repeat\":\"DAILY\",\"every\":2,\"flagged\":true},")
+          .append("{\"id\":\"t3\",\"listId\":\"l1\",\"title\":\"Water the plants\",\"due\":\"").append(t).append("\",\"repeat\":\"DAYS\",\"every\":2,\"flagged\":true},")
           .append("{\"id\":\"t4\",\"listId\":\"l2\",\"title\":\"Renew passport\",\"due\":\"").append(t.plusDays(2)).append("\"},")
           .append("{\"id\":\"t5\",\"listId\":\"l1\",\"title\":\"Book the dentist\",\"due\":\"").append(t.plusDays(3)).append("\",\"notes\":\"Ask about Friday mornings\"},")
           .append("{\"id\":\"t6\",\"listId\":\"l1\",\"title\":\"Sort the bookshelf\",\"quest\":true}],\"moods\":{");

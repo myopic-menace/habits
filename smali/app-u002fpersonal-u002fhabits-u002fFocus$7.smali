@@ -35,6 +35,8 @@
   .prologue
     const/4 v6, 1
     const/4 v5, 0
+    iget-object v0, p0, Lapp/personal/habits/Focus$7;->val$a:Lapp/personal/habits/MainActivity;
+    invoke-virtual { v0 }, Lapp/personal/habits/MainActivity;->askNotificationPermission()V
   .line 341
     iget-object v0, p0, Lapp/personal/habits/Focus$7;->val$a:Lapp/personal/habits/MainActivity;
     iget-object v1, p0, Lapp/personal/habits/Focus$7;->val$v:[I

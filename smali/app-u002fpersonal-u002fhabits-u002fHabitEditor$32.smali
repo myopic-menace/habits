@@ -252,6 +252,13 @@
     const-string v0, "Set a goal amount"
     goto :L12
   :L15
+    iget-object v1, p0, Lapp/personal/habits/HabitEditor$32;->val$a:Lapp/personal/habits/MainActivity;
+    iget-object v3, p0, Lapp/personal/habits/HabitEditor$32;->val$src:Lapp/personal/habits/Habit;
+    invoke-static { v1, v3, v9, p1 }, Lapp/personal/habits/Care;->mayTurn(Lapp/personal/habits/MainActivity;Lapp/personal/habits/Habit;ZLandroid/view/View;)Z
+    move-result v1
+    if-nez v1, :LG
+    return-void
+  :LG
   .line 588
     iget-object v1, p0, Lapp/personal/habits/HabitEditor$32;->val$a:Lapp/personal/habits/MainActivity;
     invoke-static { v1 }, Lapp/personal/habits/Store;->load(Landroid/content/Context;)Lapp/personal/habits/Store$Data;

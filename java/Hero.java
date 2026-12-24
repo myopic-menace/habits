@@ -37,12 +37,8 @@ final class Hero {
     /** Adds the progress card: title, "3 of 5 complete", one plain line, and an aurora bar. */
     static void progress(MainActivity a, LinearLayout parent, Store.Data data) {
         LocalDate day = Clock.today();
-        int due = 0, done = 0;
-        for (Habit h : data.habits) {
-            if (!h.scheduled(day)) continue;
-            due++;
-            if (h.complete(day)) done++;
-        }
+        Tally n = Tally.of(data.habits, day, data.env());
+        int due = n.due, done = n.done;
         if (due == 0) return;
 
         LinearLayout card = new LinearLayout(a);

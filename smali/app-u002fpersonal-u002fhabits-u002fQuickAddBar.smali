@@ -501,6 +501,9 @@
     move-object v4, p1
     invoke-direct/range { v0 .. v5 }, Lapp/personal/habits/QuickAddBar$1;-><init>(Landroid/widget/ImageView;ZLapp/personal/habits/MainActivity;Ljava/lang/String;Landroid/widget/TextView;)V
     invoke-virtual { v8, v0 }, Landroid/widget/EditText;->addTextChangedListener(Landroid/text/TextWatcher;)V
+    invoke-static { p1 }, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    move-result-object v0
+    invoke-static { v8, v0 }, Lapp/personal/habits/Care;->draft(Landroid/widget/EditText;Ljava/lang/String;)V
   .line 68
     new-instance v0, Lapp/personal/habits/QuickAddBar$2;
     invoke-direct { v0, v8, p0, p1, p2 }, Lapp/personal/habits/QuickAddBar$2;-><init>(Landroid/widget/EditText;Lapp/personal/habits/MainActivity;Ljava/lang/String;Z)V

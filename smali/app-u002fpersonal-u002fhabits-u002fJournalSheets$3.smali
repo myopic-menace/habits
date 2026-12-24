@@ -48,17 +48,6 @@
     const/4 v1, 0
     const/4 v3, 0
   .line 428
-    iget-object v0, p0, Lapp/personal/habits/JournalSheets$3;->val$saved:[Z
-    aget-boolean v0, v0, v3
-    if-eqz v0, :L1
-  :L0
-  .line 436
-    return-void
-  :L1
-  .line 429
-    iget-object v0, p0, Lapp/personal/habits/JournalSheets$3;->val$saved:[Z
-    const/4 v2, 1
-    aput-boolean v2, v0, v3
   .line 430
     new-instance v2, Lapp/personal/habits/Mind$Entry;
     invoke-direct { v2 }, Lapp/personal/habits/Mind$Entry;-><init>()V
@@ -103,7 +92,7 @@
   .line 435
     iget-object v0, p0, Lapp/personal/habits/JournalSheets$3;->val$a:Lapp/personal/habits/MainActivity;
     invoke-virtual { v0 }, Lapp/personal/habits/MainActivity;->changed()V
-    goto :L0
+    return-void
   :L5
     move-object v0, v2
   .line 433

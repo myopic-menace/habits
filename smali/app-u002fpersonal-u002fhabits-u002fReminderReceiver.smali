@@ -253,7 +253,7 @@
     invoke-static { }, Ljava/lang/System;->currentTimeMillis()J
     move-result-wide v2
     add-long/2addr v2, v10
-    invoke-static { p1, v6, v2, v3 }, Lapp/personal/habits/Actions;->snoozeTodo(Landroid/content/Context;Ljava/lang/String;J)V
+    invoke-static { p1, v6, v2, v3, p2 }, Lapp/personal/habits/Care;->snooze(Landroid/content/Context;Ljava/lang/String;JLandroid/content/Intent;)V
   .line 77
     invoke-static { v6 }, Lapp/personal/habits/Scheduler;->todoNotifId(Ljava/lang/String;)I
     move-result v1
@@ -266,7 +266,7 @@
     const-wide/16 v2, 1
     invoke-virtual { v7, v2, v3 }, Ljava/time/LocalDate;->plusDays(J)Ljava/time/LocalDate;
     move-result-object v1
-    invoke-static { p1, v6, v1 }, Lapp/personal/habits/Actions;->moveTodo(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;)V
+    invoke-static { p1, v6, v1, p2 }, Lapp/personal/habits/Care;->move(Landroid/content/Context;Ljava/lang/String;Ljava/time/LocalDate;Landroid/content/Intent;)V
   .line 82
     invoke-static { v6 }, Lapp/personal/habits/Scheduler;->todoNotifId(Ljava/lang/String;)I
     move-result v1
@@ -275,6 +275,7 @@
   :L28
   .line 88
     invoke-static { p1 }, Lapp/personal/habits/Focus;->restore(Landroid/content/Context;)V
+    invoke-static { p1 }, Lapp/personal/habits/Scheduler;->onAlarm(Landroid/content/Context;)V
     goto :L20
   .line 25
   :L29

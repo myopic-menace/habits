@@ -12,14 +12,9 @@ import android.widget.HorizontalScrollView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 
-import org.junit.Test;
-import org.junit.runner.RunWith;
 import org.robolectric.Robolectric;
-import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
-import org.robolectric.annotation.Config;
-import org.robolectric.annotation.GraphicsMode;
 import org.robolectric.shadows.ShadowDialog;
 
 import java.time.LocalDate;
@@ -33,20 +28,18 @@ import static org.junit.Assert.assertTrue;
  * The looks check that runs before every release: opens every screen, sheet and dialog at a normal and a narrow
  * phone, with normal and larger text, over data with long names, and measures it. It fails on text that is cut off,
  * text or buttons that run outside what holds them, things that overlap, and text closer than 6dp to a card's edge.
+ * Each size is a class of its own (LooksPhone and so on), so they run side by side.
  */
-@RunWith(RobolectricTestRunner.class)
-@Config(sdk = 36, qualifiers = "w392dp-h850dp-xhdpi")
-@GraphicsMode(GraphicsMode.Mode.NATIVE)
-public class Checks {
+abstract class Checks {
     interface Scene { void open(MainActivity a) throws Exception; }
 
     static final TreeSet<String> found = new TreeSet<>();
     static float d;
-    /** Names the person typed may end in dots where there is one line for them. The app's own words may not. */
     /** The two rows that are meant to be swiped: the lists on To-do and the emoji in the icon picker. */
     private static final java.util.Set<String> SWIPE = new java.util.HashSet<>(java.util.Arrays.asList("To-do", "Icons"));
     /** An app somebody just installed. */
     static final String NEW = "{\"app\":\"habits\",\"habits\":[],\"todos\":[],\"lists\":[]}";
+    /** Names the person typed may end in dots where there is one line for them. The app's own words may not. */
     static final java.util.Set<String> LONG = new java.util.HashSet<>(java.util.Arrays.asList("Read twenty pages before bed", "No sugar or late night snacking",
             "Errands and shopping around town", "Call the veterinarian about the follow-up appointment and refill"));
 
@@ -306,14 +299,11 @@ public class Checks {
         try (java.io.FileOutputStream o = new java.io.FileOutputStream(System.getProperty("checks.pics") + "/" + name + ".png")) { b.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, o); }
     }
 
+    /** The whole check at one screen size and text size. */
+    static void looks(String size, float font) throws Exception { found.clear(); sweep(size, font); report(); }
+
     static void report() {
         for (String s : found) System.out.println("LOOK " + s);
         assertTrue(found.size() + " things look wrong, listed above as LOOK", found.isEmpty());
     }
-
-    @Test public void widgets() throws Exception { found.clear(); widgets(1f); widgets(1.3f); widgets(1.6f); report(); }
-    @Test public void phone() throws Exception { found.clear(); sweep("", 1f); report(); }
-    @Test public void phoneLargerText() throws Exception { found.clear(); sweep("", 1.3f); report(); }
-    @Test public void narrowPhone() throws Exception { found.clear(); sweep("w340dp-h700dp-xhdpi", 1f); report(); }
-    @Test public void largestText() throws Exception { found.clear(); sweep("", 1.6f); report(); }
 }

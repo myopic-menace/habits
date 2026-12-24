@@ -2539,14 +2539,8 @@
 .end method
 
 .method static prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
-  .registers 4
-  .prologue
-  .line 209
-    invoke-virtual { p0 }, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-    move-result-object v0
-    const-string v1, "habit_store"
-    const/4 v2, 0
-    invoke-virtual { v0, v1, v2 }, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+  .registers 2
+    invoke-static { p0 }, Lapp/personal/habits/Care;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;
     move-result-object v0
     return-object v0
 .end method
@@ -2564,7 +2558,7 @@
     if-eqz v1, :L2
   :L0
   .line 254
-    invoke-static { v1 }, Lapp/personal/habits/Store;->fromJson(Ljava/lang/String;)Lapp/personal/habits/Store$Data;
+    invoke-static { p0, v1 }, Lapp/personal/habits/Care;->read(Landroid/content/SharedPreferences;Ljava/lang/String;)Lapp/personal/habits/Store$Data;
   :L1
     move-result-object v0
   :L2
@@ -3539,7 +3533,6 @@
 
 .method private static write(Landroid/content/SharedPreferences;I)V
   .catchall { :L0 .. :L3 } :L6
-  .catch Lorg/json/JSONException; { :L3 .. :L4 } :L5
   .catchall { :L7 .. :L8 } :L6
   .registers 5
   .prologue
@@ -3561,21 +3554,8 @@
     monitor-exit v1
   :L3
   .line 284
-    invoke-interface { p0 }, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-    move-result-object v1
-    const-string v2, "data"
-    invoke-static { v0 }, Lapp/personal/habits/Store;->toJson(Lapp/personal/habits/Store$Data;)Lorg/json/JSONObject;
-    move-result-object v0
-    invoke-virtual { v0 }, Lorg/json/JSONObject;->toString()Ljava/lang/String;
-    move-result-object v0
-    invoke-interface { v1, v2, v0 }, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-    move-result-object v0
-    invoke-interface { v0 }, Landroid/content/SharedPreferences$Editor;->commit()Z
+    invoke-static { p0, v0 }, Lapp/personal/habits/Care;->write(Landroid/content/SharedPreferences;Lapp/personal/habits/Store$Data;)V
   :L4
-    goto :L1
-  :L5
-  .line 285
-    move-exception v0
     goto :L1
   :L6
   .line 282

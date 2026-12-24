@@ -180,6 +180,7 @@
     invoke-static { p0 }, Lapp/personal/habits/Widgets;->refreshAll(Landroid/content/Context;)V
   .line 354
     invoke-static { p0 }, Lapp/personal/habits/Scheduler;->reschedule(Landroid/content/Context;)V
+    invoke-static { p0 }, Lapp/personal/habits/Nudge;->tidy(Landroid/content/Context;)V
   .line 355
     return-void
 .end method

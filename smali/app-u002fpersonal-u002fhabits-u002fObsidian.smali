@@ -86,7 +86,7 @@
     move-result-object v0
   .line 110
     sget-boolean v1, Lapp/personal/habits/Obsidian;->running:Z
-    if-nez v1, :L0
+    if-nez v1, :LL
     invoke-static { v0 }, Lapp/personal/habits/Obsidian;->folder(Landroid/content/Context;)Landroid/net/Uri;
     move-result-object v1
     if-nez v1, :L2
@@ -97,6 +97,10 @@
   :L1
   .line 125
     return-void
+  :LL
+    const/4 v1, 1
+    invoke-static { v0, p1, v1 }, Lapp/personal/habits/Picks;->later(Landroid/content/Context;Ljava/lang/Runnable;Z)V
+    goto :L1
   :L2
   .line 114
     const/4 v1, 1
@@ -469,6 +473,7 @@
     move-result-object v0
     const/4 v1, 3
     invoke-virtual { v0, p1, v1 }, Landroid/content/ContentResolver;->takePersistableUriPermission(Landroid/net/Uri;I)V
+    invoke-static { p0, p1 }, Lapp/personal/habits/Picks;->leaveObsidian(Landroid/content/Context;Landroid/net/Uri;)V
   :L1
   .line 67
     invoke-static { p0 }, Lapp/personal/habits/Store;->prefs(Landroid/content/Context;)Landroid/content/SharedPreferences;

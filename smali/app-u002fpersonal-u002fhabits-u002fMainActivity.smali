@@ -834,6 +834,7 @@
 .method private goBack()V
   .registers 3
   .prologue
+    invoke-static { }, Lapp/personal/habits/Care;->goingBack()V
     const/4 v1, 0
   .line 290
     iget-object v0, p0, Lapp/personal/habits/MainActivity;->detailId:Ljava/lang/String;
@@ -2029,27 +2030,8 @@
 .end method
 
 .method askNotificationPermission()V
-  .registers 4
-  .prologue
-  .line 690
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-    const/16 v1, 33
-    if-lt v0, v1, :L0
-    const-string v0, "android.permission.POST_NOTIFICATIONS"
-  .line 691
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->checkSelfPermission(Ljava/lang/String;)I
-    move-result v0
-    if-eqz v0, :L0
-  .line 692
-    const/4 v0, 1
-    new-array v0, v0, [Ljava/lang/String;
-    const/4 v1, 0
-    const-string v2, "android.permission.POST_NOTIFICATIONS"
-    aput-object v2, v0, v1
-    const/4 v1, 5
-    invoke-virtual { p0, v0, v1 }, Lapp/personal/habits/MainActivity;->requestPermissions([Ljava/lang/String;I)V
-  :L0
-  .line 694
+  .registers 1
+    invoke-static { p0 }, Lapp/personal/habits/Nudge;->allow(Lapp/personal/habits/MainActivity;)V
     return-void
 .end method
 
@@ -2106,203 +2088,10 @@
 .end method
 
 .method protected onActivityResult(IILandroid/content/Intent;)V
-  .catch Ljava/lang/Exception; { :L8 .. :L9 } :L10
-  .catch Ljava/lang/Exception; { :L12 .. :L14 } :L15
-  .catch Ljava/lang/Exception; { :L16 .. :L17 } :L15
-  .registers 9
-  .prologue
-  .line 895
+  .registers 4
     invoke-super { p0, p1, p2, p3 }, Landroid/app/Activity;->onActivityResult(IILandroid/content/Intent;)V
-  .line 896
-    const/4 v0, -1
-    if-ne p2, v0, :L0
-    if-eqz p3, :L0
-    invoke-virtual { p3 }, Landroid/content/Intent;->getData()Landroid/net/Uri;
-    move-result-object v0
-    if-nez v0, :L1
-  :L0
-  .line 959
+    invoke-static { p0, p1, p2, p3 }, Lapp/personal/habits/Picks;->result(Lapp/personal/habits/MainActivity;IILandroid/content/Intent;)V
     return-void
-  :L1
-  .line 897
-    invoke-virtual { p3 }, Landroid/content/Intent;->getData()Landroid/net/Uri;
-    move-result-object v0
-  .line 898
-    const/16 v1, 14
-    if-ne p1, v1, :L4
-  .line 899
-    invoke-static { p0, v0 }, Lapp/personal/habits/Obsidian;->setFolder(Landroid/content/Context;Landroid/net/Uri;)Z
-    move-result v0
-    if-eqz v0, :L3
-  .line 900
-    const-string v0, "Writing Habits Journal.md\u2026"
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-  .line 901
-    new-instance v0, Lapp/personal/habits/MainActivity$29;
-    invoke-direct { v0, p0 }, Lapp/personal/habits/MainActivity$29;-><init>(Lapp/personal/habits/MainActivity;)V
-    invoke-static { p0, v0 }, Lapp/personal/habits/Obsidian;->exportNow(Landroid/content/Context;Ljava/lang/Runnable;)V
-  :L2
-  .line 910
-    invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->render()V
-    goto :L0
-  :L3
-  .line 908
-    const-string v0, "Couldn't use that folder. Try another one."
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-    goto :L2
-  :L4
-  .line 913
-    const/16 v1, 13
-    if-ne p1, v1, :L7
-  .line 914
-    invoke-static { p0, v0 }, Lapp/personal/habits/AutoBackup;->setFolder(Landroid/content/Context;Landroid/net/Uri;)Z
-    move-result v0
-    if-eqz v0, :L6
-  .line 915
-    const-string v0, "Auto-backup is on. Backing up now\u2026"
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-  .line 916
-    new-instance v0, Lapp/personal/habits/MainActivity$30;
-    invoke-direct { v0, p0 }, Lapp/personal/habits/MainActivity$30;-><init>(Lapp/personal/habits/MainActivity;)V
-    invoke-static { p0, v0 }, Lapp/personal/habits/AutoBackup;->runNow(Landroid/content/Context;Ljava/lang/Runnable;)V
-  :L5
-  .line 922
-    invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->render()V
-    goto :L0
-  :L6
-  .line 920
-    const-string v0, "Couldn't use that folder. Try another one."
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-    goto :L5
-  :L7
-  .line 925
-    const/16 v1, 11
-    if-ne p1, v1, :L11
-  :L8
-  .line 927
-    invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->getContentResolver()Landroid/content/ContentResolver;
-    move-result-object v1
-    const-string v2, "wt"
-    invoke-virtual { v1, v0, v2 }, Landroid/content/ContentResolver;->openOutputStream(Landroid/net/Uri;Ljava/lang/String;)Ljava/io/OutputStream;
-    move-result-object v0
-  .line 928
-    invoke-static { p0 }, Lapp/personal/habits/Store;->view(Landroid/content/Context;)Lapp/personal/habits/Store$Data;
-    move-result-object v1
-    invoke-static { v1 }, Lapp/personal/habits/Store;->toJson(Lapp/personal/habits/Store$Data;)Lorg/json/JSONObject;
-    move-result-object v1
-    const/4 v2, 2
-    invoke-virtual { v1, v2 }, Lorg/json/JSONObject;->toString(I)Ljava/lang/String;
-    move-result-object v1
-    const-string v2, "UTF-8"
-    invoke-virtual { v1, v2 }, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
-    move-result-object v1
-    invoke-virtual { v0, v1 }, Ljava/io/OutputStream;->write([B)V
-  .line 929
-    invoke-virtual { v0 }, Ljava/io/OutputStream;->close()V
-  .line 930
-    const-string v0, "Backup saved"
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-  :L9
-    goto :L0
-  :L10
-  .line 931
-    move-exception v0
-  .line 932
-    new-instance v1, Ljava/lang/StringBuilder;
-    invoke-direct { v1 }, Ljava/lang/StringBuilder;-><init>()V
-    const-string v2, "Couldn't save backup: "
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    invoke-virtual { v0 }, Ljava/lang/Exception;->getMessage()Ljava/lang/String;
-    move-result-object v0
-    invoke-virtual { v1, v0 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v0
-    invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-    move-result-object v0
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-    goto/16 :L0
-  :L11
-  .line 934
-    const/16 v1, 12
-    if-ne p1, v1, :L0
-  :L12
-  .line 936
-    invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->getContentResolver()Landroid/content/ContentResolver;
-    move-result-object v1
-    invoke-virtual { v1, v0 }, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
-    move-result-object v0
-  .line 937
-    new-instance v1, Ljava/io/ByteArrayOutputStream;
-    invoke-direct { v1 }, Ljava/io/ByteArrayOutputStream;-><init>()V
-  .line 938
-    const/16 v2, 8192
-    new-array v2, v2, [B
-  :L13
-  .line 940
-    invoke-virtual { v0, v2 }, Ljava/io/InputStream;->read([B)I
-    move-result v3
-    if-lez v3, :L16
-    const/4 v4, 0
-    invoke-virtual { v1, v2, v4, v3 }, Ljava/io/ByteArrayOutputStream;->write([BII)V
-  :L14
-    goto :L13
-  :L15
-  .line 955
-    move-exception v0
-  .line 956
-    const-string v0, "That file isn't a Habits backup"
-    invoke-virtual { p0, v0 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
-    goto/16 :L0
-  :L16
-  .line 941
-    invoke-virtual { v0 }, Ljava/io/InputStream;->close()V
-  .line 942
-    const-string v0, "UTF-8"
-    invoke-virtual { v1, v0 }, Ljava/io/ByteArrayOutputStream;->toString(Ljava/lang/String;)Ljava/lang/String;
-    move-result-object v0
-    invoke-static { v0 }, Lapp/personal/habits/Store;->fromJson(Ljava/lang/String;)Lapp/personal/habits/Store$Data;
-    move-result-object v0
-  .line 943
-    const-string v1, "Restore this backup?"
-    new-instance v2, Ljava/lang/StringBuilder;
-    invoke-direct { v2 }, Ljava/lang/StringBuilder;-><init>()V
-    iget-object v3, v0, Lapp/personal/habits/Store$Data;->habits:Ljava/util/ArrayList;
-  .line 944
-    invoke-virtual { v3 }, Ljava/util/ArrayList;->size()I
-    move-result v3
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v2
-    const-string v3, " habits, "
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v2
-    iget-object v3, v0, Lapp/personal/habits/Store$Data;->todos:Ljava/util/ArrayList;
-    invoke-virtual { v3 }, Ljava/util/ArrayList;->size()I
-    move-result v3
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v2
-    const-string v3, " tasks in "
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v2
-    const/4 v3, 1
-    iget-object v4, v0, Lapp/personal/habits/Store$Data;->lists:Ljava/util/ArrayList;
-    invoke-virtual { v4 }, Ljava/util/ArrayList;->size()I
-    move-result v4
-    invoke-static { v3, v4 }, Ljava/lang/Math;->max(II)I
-    move-result v3
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v2
-    const-string v3, " lists.\n\nThis replaces everything currently in the app."
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v2
-    invoke-virtual { v2 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-    move-result-object v2
-    const-string v3, "Restore"
-    new-instance v4, Lapp/personal/habits/MainActivity$31;
-    invoke-direct { v4, p0, v0 }, Lapp/personal/habits/MainActivity$31;-><init>(Lapp/personal/habits/MainActivity;Lapp/personal/habits/Store$Data;)V
-  .line 943
-    invoke-virtual { p0, v1, v2, v3, v4 }, Lapp/personal/habits/MainActivity;->confirm(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Runnable;)V
-  :L17
-    goto/16 :L0
 .end method
 
 .method public onBackPressed()V
@@ -2451,8 +2240,11 @@
     invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->render()V
   .line 157
     invoke-static { p0 }, Lapp/personal/habits/CrashLog;->showIfAny(Landroid/app/Activity;)V
+    invoke-static { p0 }, Lapp/personal/habits/Care;->tellUnread(Lapp/personal/habits/MainActivity;)V
   .line 158
     invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->getIntent()Landroid/content/Intent;
+    move-result-object v0
+    invoke-static { p1, v0 }, Lapp/personal/habits/Care;->fresh(Landroid/os/Bundle;Landroid/content/Intent;)Landroid/content/Intent;
     move-result-object v0
     invoke-direct { p0, v0 }, Lapp/personal/habits/MainActivity;->handleIntent(Landroid/content/Intent;)V
   .line 159
@@ -2501,7 +2293,7 @@
     invoke-virtual { v0, v2 }, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
   .line 810
     const/16 v1, 13
-    invoke-virtual { p0, v0, v1 }, Lapp/personal/habits/MainActivity;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-static { p0, v0, v1 }, Lapp/personal/habits/Picks;->open(Lapp/personal/habits/MainActivity;Landroid/content/Intent;I)V
     goto :L0
   :L5
   .line 814
@@ -2512,7 +2304,7 @@
     invoke-virtual { v0, v2 }, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
   .line 817
     const/16 v1, 14
-    invoke-virtual { p0, v0, v1 }, Lapp/personal/habits/MainActivity;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-static { p0, v0, v1 }, Lapp/personal/habits/Picks;->open(Lapp/personal/habits/MainActivity;Landroid/content/Intent;I)V
     goto :L0
   :L6
   .line 821
@@ -2596,7 +2388,7 @@
     move-result-object v0
   .line 852
     const/16 v1, 11
-    invoke-virtual { p0, v0, v1 }, Lapp/personal/habits/MainActivity;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-static { p0, v0, v1 }, Lapp/personal/habits/Picks;->open(Lapp/personal/habits/MainActivity;Landroid/content/Intent;I)V
     goto/16 :L0
   :L12
   .line 856
@@ -2611,7 +2403,7 @@
     move-result-object v0
   .line 857
     const/16 v1, 12
-    invoke-virtual { p0, v0, v1 }, Lapp/personal/habits/MainActivity;->startActivityForResult(Landroid/content/Intent;I)V
+    invoke-static { p0, v0, v1 }, Lapp/personal/habits/Picks;->open(Lapp/personal/habits/MainActivity;Landroid/content/Intent;I)V
     goto/16 :L0
   :L13
   .line 861
@@ -2694,11 +2486,19 @@
     return-void
 .end method
 
+.method public onConfigurationChanged(Landroid/content/res/Configuration;)V
+  .registers 2
+    invoke-super { p0, p1 }, Landroid/app/Activity;->onConfigurationChanged(Landroid/content/res/Configuration;)V
+    invoke-virtual { p0 }, Lapp/personal/habits/MainActivity;->render()V
+    return-void
+.end method
+
 .method protected onPause()V
   .registers 3
   .prologue
   .line 272
     invoke-super { p0 }, Landroid/app/Activity;->onPause()V
+    invoke-static { }, Lapp/personal/habits/Care;->leaving()V
   .line 273
     const/4 v0, 0
     iput-boolean v0, p0, Lapp/personal/habits/MainActivity;->resumed:Z
@@ -2791,7 +2591,7 @@
 .end method
 
 .method render()V
-  .registers 4
+  .registers 5
   .prologue
     const/4 v1, 0
   .line 503
@@ -2799,13 +2599,11 @@
     move-result-object v2
   .line 504
     iget-object v0, p0, Lapp/personal/habits/MainActivity;->lastKey:Ljava/lang/String;
-    invoke-virtual { v2, v0 }, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v3, p0, Lapp/personal/habits/MainActivity;->scroll:Lapp/personal/habits/PageScroll;
+    invoke-virtual { v3 }, Lapp/personal/habits/PageScroll;->getScrollY()I
+    move-result v3
+    invoke-static { v0, v2, v3 }, Lapp/personal/habits/Care;->place(Ljava/lang/String;Ljava/lang/String;I)I
     move-result v0
-    if-eqz v0, :L1
-    iget-object v0, p0, Lapp/personal/habits/MainActivity;->scroll:Lapp/personal/habits/PageScroll;
-    invoke-virtual { v0 }, Lapp/personal/habits/PageScroll;->getScrollY()I
-    move-result v0
-  :L0
   .line 505
     iput-object v2, p0, Lapp/personal/habits/MainActivity;->lastKey:Ljava/lang/String;
   .line 506
@@ -2819,12 +2617,9 @@
     new-instance v2, Lapp/personal/habits/MainActivity$11;
     invoke-direct { v2, p0, v0 }, Lapp/personal/habits/MainActivity$11;-><init>(Lapp/personal/habits/MainActivity;I)V
     invoke-virtual { v1, v2 }, Lapp/personal/habits/PageScroll;->post(Ljava/lang/Runnable;)Z
+    invoke-static { v1, v0 }, Lapp/personal/habits/Care;->settle(Landroid/widget/ScrollView;I)V
   .line 511
     return-void
-  :L1
-    move v0, v1
-  .line 504
-    goto :L0
 .end method
 
 .method retitleUndo(Ljava/lang/String;)V

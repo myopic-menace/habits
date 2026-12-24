@@ -451,22 +451,9 @@
 .end method
 
 .method private static release(Landroid/content/Context;Landroid/net/Uri;)V
-  .catch Ljava/lang/Exception; { :L0 .. :L1 } :L2
-  .registers 4
-  :L0
-  .prologue
-  .line 79
-    invoke-virtual { p0 }, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
-    move-result-object v0
-    const/4 v1, 3
-    invoke-virtual { v0, p1, v1 }, Landroid/content/ContentResolver;->releasePersistableUriPermission(Landroid/net/Uri;I)V
-  :L1
-  .line 84
+  .registers 2
+    invoke-static { p0, p1 }, Lapp/personal/habits/Picks;->release(Landroid/content/Context;Landroid/net/Uri;)V
     return-void
-  :L2
-  .line 81
-    move-exception v0
-    goto :L1
 .end method
 
 .method static runIfDue(Landroid/content/Context;)V
@@ -492,6 +479,9 @@
   .line 100
     sget-boolean v1, Lapp/personal/habits/AutoBackup;->running:Z
     if-eqz v1, :L1
+    if-eqz p1, :L0
+    const/4 v1, 0
+    invoke-static { v0, p1, v1 }, Lapp/personal/habits/Picks;->later(Landroid/content/Context;Ljava/lang/Runnable;Z)V
   :L0
   .line 112
     return-void

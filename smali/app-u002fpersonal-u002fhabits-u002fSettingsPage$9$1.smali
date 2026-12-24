@@ -31,7 +31,7 @@
     invoke-static { v0 }, Lapp/personal/habits/SettingsPage;->access$000(Lapp/personal/habits/SettingsPage;)Lapp/personal/habits/MainActivity;
     move-result-object v0
     const-string v1, "Rebuilt from everything in the app"
-    invoke-virtual { v0, v1 }, Lapp/personal/habits/MainActivity;->toast(Ljava/lang/String;)V
+    invoke-static { v0, v1 }, Lapp/personal/habits/Picks;->wrote(Lapp/personal/habits/MainActivity;Ljava/lang/String;)V
   .line 152
     iget-object v0, p0, Lapp/personal/habits/SettingsPage$9$1;->this$1:Lapp/personal/habits/SettingsPage$9;
     iget-object v0, v0, Lapp/personal/habits/SettingsPage$9;->this$0:Lapp/personal/habits/SettingsPage;

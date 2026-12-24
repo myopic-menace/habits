@@ -60,8 +60,11 @@ javac -nowarn -source 8 -target 8 -cp "$JAR:$S/old.jar" -d "$S/cls" $(find "$ROO
 printf 'android_merged_manifest=%s\nandroid_resource_apk=%s\nandroid_custom_package=app.personal.habits\n' "$ROOT/app/AndroidManifest.xml" "$S/base.apk" > "$S/testres/com/android/tools/test_config.properties"
 
 if [ -n "$CHECKS" ]; then   # checks.sh: measure and try things instead of drawing them
+  # The phone checks each class before running it and stops at the first bad one. The test runner doesn't, so do it here.
+  mkdir -p "$S/verify"; javac -nowarn -d "$S/verify" "$HERE/Verify.java" 2>&1 | q
+  java -XX:+UnlockDiagnosticVMOptions -XX:+BytecodeVerificationRemote -cp "$S/verify" Verify "$S/app.jar" "$AA" 2> >(q >&2)
   LOG=$WORK/checks.log
-  ok=1; (cd "$HERE" && mvn -B -Dstage="$S" -Dtest="${RUN:-Checks,Rules}" -Dchecks.pics="${PICS:-}" -Dsurefire.failIfNoSpecifiedTests=false test) > "$LOG" 2>&1 || ok=
+  ok=1; (cd "$HERE" && mvn -B -Dstage="$S" -Dforks="${FORKS:-$(nproc)}" -Dtest="${RUN:-Looks*,Rules}" -Dchecks.pics="${PICS:-}" -Dsurefire.failIfNoSpecifiedTests=false test) > "$LOG" 2>&1 || ok=
   grep -E '^(LOOK|RULE) ' "$LOG" | sort -u || true
   grep -E 'Tests run:|ERROR.*\.java|COMPILATION' "$LOG" | sort -u | head -40 || true
   [ -n "$ok" ] || { echo "✗ the checks found something, full log: $LOG" >&2; exit 1; }

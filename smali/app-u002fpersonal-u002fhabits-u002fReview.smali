@@ -269,7 +269,7 @@
     invoke-virtual { v2, v3 }, Lapp/personal/habits/Habit;->scheduled(Ljava/time/LocalDate;)Z
     move-result v18
     if-eqz v18, :L5
-    invoke-virtual { v2, v3, v15 }, Lapp/personal/habits/Habit;->excused(Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Z
+    invoke-static { v2, v3, v15 }, Lapp/personal/habits/Care;->excused(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Z
     move-result v18
     if-nez v18, :L5
     invoke-virtual { v2 }, Lapp/personal/habits/Habit;->weekly()Z
@@ -289,7 +289,9 @@
     move-result v3
     if-eqz v3, :L56
   .line 66
-    const/4 v4, 1
+    move-object/from16 v0, p1
+    invoke-static { v2, v0, v15 }, Lapp/personal/habits/Care;->weeks(Lapp/personal/habits/Habit;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)I
+    move-result v4
   .line 67
     move-object/from16 v0, p1
     invoke-virtual { v2, v0, v15 }, Lapp/personal/habits/Habit;->weekProgress(Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)D

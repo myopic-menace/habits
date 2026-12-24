@@ -14,7 +14,7 @@
   .line 20
     invoke-direct { p0 }, Ljava/lang/Object;-><init>()V
   .line 18
-    invoke-static { }, Ljava/time/YearMonth;->now()Ljava/time/YearMonth;
+    invoke-static { }, Lapp/personal/habits/Clock;->month()Ljava/time/YearMonth;
     move-result-object v0
     iput-object v0, p0, Lapp/personal/habits/HabitDetailPage;->month:Ljava/time/YearMonth;
   .line 21
@@ -597,7 +597,7 @@
     iget-object v0, p3, Lapp/personal/habits/Habit;->id:Ljava/lang/String;
     iput-object v0, p0, Lapp/personal/habits/HabitDetailPage;->shownFor:Ljava/lang/String;
   .line 33
-    invoke-static { }, Ljava/time/YearMonth;->now()Ljava/time/YearMonth;
+    invoke-static { }, Lapp/personal/habits/Clock;->month()Ljava/time/YearMonth;
     move-result-object v0
     iput-object v0, p0, Lapp/personal/habits/HabitDetailPage;->month:Ljava/time/YearMonth;
   :L0
@@ -942,7 +942,7 @@
     move-result-object v1
   .line 94
     iget-object v0, p0, Lapp/personal/habits/HabitDetailPage;->month:Ljava/time/YearMonth;
-    invoke-static { }, Ljava/time/YearMonth;->now()Ljava/time/YearMonth;
+    invoke-static { }, Lapp/personal/habits/Clock;->month()Ljava/time/YearMonth;
     move-result-object v2
     invoke-virtual { v0, v2 }, Ljava/time/YearMonth;->isBefore(Ljava/time/YearMonth;)Z
     move-result v2

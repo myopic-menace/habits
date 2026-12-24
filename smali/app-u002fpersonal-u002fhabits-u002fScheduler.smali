@@ -67,19 +67,8 @@
 .end method
 
 .method private static atRaw(Ljava/time/LocalDate;I)J
-  .registers 6
-  .prologue
-  .line 44
-    invoke-static { }, Ljava/time/ZoneId;->systemDefault()Ljava/time/ZoneId;
-    move-result-object v0
-    invoke-virtual { p0, v0 }, Ljava/time/LocalDate;->atStartOfDay(Ljava/time/ZoneId;)Ljava/time/ZonedDateTime;
-    move-result-object v0
-    int-to-long v2, p1
-    invoke-virtual { v0, v2, v3 }, Ljava/time/ZonedDateTime;->plusMinutes(J)Ljava/time/ZonedDateTime;
-    move-result-object v0
-    invoke-virtual { v0 }, Ljava/time/ZonedDateTime;->toInstant()Ljava/time/Instant;
-    move-result-object v0
-    invoke-virtual { v0 }, Ljava/time/Instant;->toEpochMilli()J
+  .registers 4
+    invoke-static { p0, p1 }, Lapp/personal/habits/Nudge;->at(Ljava/time/LocalDate;I)J
     move-result-wide v0
     return-wide v0
 .end method
@@ -314,6 +303,8 @@
   .line 179
     const-string v4, "lastCheck"
     invoke-interface { v8, v4, v2, v3 }, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+    move-result-wide v4
+    invoke-static { v4, v5 }, Lapp/personal/habits/Nudge;->last(J)J
     move-result-wide v4
   .line 180
     const-wide/32 v6, 21600000
@@ -1180,9 +1171,8 @@
     move-result-object v0
     const-string v1, "Done"
     const-string v2, "app.personal.habits.N_TODO_DONE"
-    iget-object v3, p3, Lapp/personal/habits/Todo;->id:Ljava/lang/String;
   .line 331
-    invoke-static { p0, v2, v3 }, Lapp/personal/habits/Scheduler;->action(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Landroid/app/PendingIntent;
+    invoke-static { p0, v2, p3 }, Lapp/personal/habits/Nudge;->act(Landroid/content/Context;Ljava/lang/String;Lapp/personal/habits/Todo;)Landroid/app/PendingIntent;
     move-result-object v2
     invoke-static { p0, v1, v2 }, Lapp/personal/habits/Scheduler;->button(Landroid/content/Context;Ljava/lang/String;Landroid/app/PendingIntent;)Landroid/app/Notification$Action;
     move-result-object v1
@@ -1190,9 +1180,8 @@
     move-result-object v0
     const-string v1, "Snooze 1 hr"
     const-string v2, "app.personal.habits.N_TODO_SNOOZE"
-    iget-object v3, p3, Lapp/personal/habits/Todo;->id:Ljava/lang/String;
   .line 332
-    invoke-static { p0, v2, v3 }, Lapp/personal/habits/Scheduler;->action(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Landroid/app/PendingIntent;
+    invoke-static { p0, v2, p3 }, Lapp/personal/habits/Nudge;->act(Landroid/content/Context;Ljava/lang/String;Lapp/personal/habits/Todo;)Landroid/app/PendingIntent;
     move-result-object v2
     invoke-static { p0, v1, v2 }, Lapp/personal/habits/Scheduler;->button(Landroid/content/Context;Ljava/lang/String;Landroid/app/PendingIntent;)Landroid/app/Notification$Action;
     move-result-object v1
@@ -1200,9 +1189,8 @@
     move-result-object v0
     const-string v1, "Tomorrow"
     const-string v2, "app.personal.habits.N_TODO_TOMORROW"
-    iget-object v3, p3, Lapp/personal/habits/Todo;->id:Ljava/lang/String;
   .line 333
-    invoke-static { p0, v2, v3 }, Lapp/personal/habits/Scheduler;->action(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Landroid/app/PendingIntent;
+    invoke-static { p0, v2, p3 }, Lapp/personal/habits/Nudge;->act(Landroid/content/Context;Ljava/lang/String;Lapp/personal/habits/Todo;)Landroid/app/PendingIntent;
     move-result-object v2
     invoke-static { p0, v1, v2 }, Lapp/personal/habits/Scheduler;->button(Landroid/content/Context;Ljava/lang/String;Landroid/app/PendingIntent;)Landroid/app/Notification$Action;
     move-result-object v1
@@ -1238,6 +1226,8 @@
     const-string v0, "lastCheck"
     const-wide/16 v6, 0
     invoke-interface { v4, v0, v6, v7 }, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
+    move-result-wide v0
+    invoke-static { v0, v1 }, Lapp/personal/habits/Nudge;->last(J)J
     move-result-wide v0
   .line 133
     const-wide/16 v6, 0

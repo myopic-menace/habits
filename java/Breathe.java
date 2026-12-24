@@ -304,7 +304,7 @@ final class Breathe {
                     if (logTo != null && m >= 0.5f) {
                         Actions.addHabitValue(a, logTo, Clock.today(), Math.round(m * 2) / 2f);
                         a.changed();
-                        left.setText("Logged " + Habit.minutes(m) + " to " + logName);
+                        left.setText("Logged " + Habit.minutes(Math.round(m * 2) / 2f) + " to " + logName);
                     }
                     return;
                 }
@@ -314,20 +314,19 @@ final class Breathe {
             }
         });
         U.tap(close, new Runnable() {
-            @Override public void run() {
-                if (orb.running) {
-                    float m = orb.stop();
-                    if (logTo != null && m >= 0.5f) {
-                        Actions.addHabitValue(a, logTo, Clock.today(), Math.round(m * 2) / 2f);
-                        a.changed();
-                    }
-                }
-                dialog.dismiss();
-            }
+            @Override public void run() { dialog.dismiss(); }
         });
         dialog.setContentView(col);
         dialog.setOnDismissListener(new DialogInterface.OnDismissListener() {
-            @Override public void onDismiss(DialogInterface di) { orb.running = false; }
+            // the close button and going back both end here, so the minutes so far count either way
+            @Override public void onDismiss(DialogInterface di) {
+                if (!orb.running) return;
+                float m = orb.stop();
+                if (logTo == null || m < 0.5f) return;
+                Actions.addHabitValue(a, logTo, Clock.today(), Math.round(m * 2) / 2f);
+                a.changed();
+                a.toast("Logged " + Habit.minutes(Math.round(m * 2) / 2f) + " to " + logName);
+            }
         });
         dialog.show();
     }

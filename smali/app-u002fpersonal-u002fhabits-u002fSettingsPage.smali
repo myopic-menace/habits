@@ -1313,33 +1313,7 @@
     invoke-direct { p0, p1 }, Lapp/personal/habits/SettingsPage;->section(Landroid/widget/LinearLayout;)Landroid/widget/LinearLayout;
     move-result-object v0
   .line 229
-    new-instance v1, Ljava/lang/StringBuilder;
-    invoke-direct { v1 }, Ljava/lang/StringBuilder;-><init>()V
-    iget-object v2, p2, Lapp/personal/habits/Store$Data;->habits:Ljava/util/ArrayList;
-    invoke-virtual { v2 }, Ljava/util/ArrayList;->size()I
-    move-result v2
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v1
-    const-string v2, " habits \u00b7 "
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    iget-object v2, p2, Lapp/personal/habits/Store$Data;->todos:Ljava/util/ArrayList;
-    invoke-virtual { v2 }, Ljava/util/ArrayList;->size()I
-    move-result v2
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v1
-    const-string v2, " tasks \u00b7 "
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    iget-object v2, p2, Lapp/personal/habits/Store$Data;->lists:Ljava/util/ArrayList;
-    invoke-virtual { v2 }, Ljava/util/ArrayList;->size()I
-    move-result v2
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v1
-    const-string v2, " lists"
-    invoke-virtual { v1, v2 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v1
-    invoke-virtual { v1 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static { p2 }, Lapp/personal/habits/Care;->sizes(Lapp/personal/habits/Store$Data;)Ljava/lang/String;
     move-result-object v1
     invoke-direct { p0, v1 }, Lapp/personal/habits/SettingsPage;->note(Ljava/lang/String;)Landroid/widget/TextView;
     move-result-object v1

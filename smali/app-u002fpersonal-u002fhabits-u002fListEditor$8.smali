@@ -69,6 +69,13 @@
   .line 162
     return-void
   :L1
+    iget-object v1, p0, Lapp/personal/habits/ListEditor$8;->val$a:Lapp/personal/habits/MainActivity;
+    iget-object v2, p0, Lapp/personal/habits/ListEditor$8;->val$src:Lapp/personal/habits/TodoList;
+    iget-object v3, p0, Lapp/personal/habits/ListEditor$8;->val$type:[I
+    aget v3, v3, v6
+    invoke-static { v1, v2, v3, p1 }, Lapp/personal/habits/Care;->mayTurn(Lapp/personal/habits/MainActivity;Lapp/personal/habits/TodoList;ILandroid/view/View;)Z
+    move-result v1
+    if-eqz v1, :L0
   .line 133
     iget-object v1, p0, Lapp/personal/habits/ListEditor$8;->val$a:Lapp/personal/habits/MainActivity;
     invoke-static { v1 }, Lapp/personal/habits/Store;->load(Landroid/content/Context;)Lapp/personal/habits/Store$Data;

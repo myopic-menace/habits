@@ -1554,18 +1554,7 @@
     aget-object v13, v13, v12
     invoke-static { v12 }, Lapp/personal/habits/Habit;->todName(I)Ljava/lang/String;
     move-result-object v12
-    new-instance v14, Ljava/lang/StringBuilder;
-    invoke-direct { v14 }, Ljava/lang/StringBuilder;-><init>()V
-    invoke-virtual { v14, v4 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v4
-    const-string v14, "/"
-    invoke-virtual { v4, v14 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v4
-    invoke-interface { v1 }, Ljava/util/List;->size()I
-    move-result v14
-    invoke-virtual { v4, v14 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v4
-    invoke-virtual { v4 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static { v1, v7, v8 }, Lapp/personal/habits/Tally;->text(Ljava/util/List;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v4
     sget v14, Lapp/personal/habits/Glass;->ACCENT:I
     invoke-static { v2, v13, v12, v4, v14 }, Lapp/personal/habits/U;->header(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Landroid/view/View;

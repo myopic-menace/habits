@@ -1695,7 +1695,7 @@
     move-object/from16 v9, p1
     move-object v10, v15
     invoke-direct/range { v3 .. v11 }, Lapp/personal/habits/JournalSheets$31;-><init>(Ljava/util/List;[ZLapp/personal/habits/Mind$Day;ILapp/personal/habits/MainActivity;Ljava/time/LocalDate;Ljava/util/Map;[Z)V
-    invoke-virtual { v14, v3 }, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+    invoke-static { v14, v3 }, Lapp/personal/habits/Care;->keep(Landroid/app/Dialog;Landroid/content/DialogInterface$OnDismissListener;)V
   .line 765
     invoke-virtual { v2 }, Lapp/personal/habits/JournalSheets$Sheet;->show()V
   .line 766
@@ -2221,7 +2221,7 @@
     iget-object v1, v9, Lapp/personal/habits/JournalSheets$Sheet;->dlg:Landroid/app/Dialog;
     new-instance v2, Lapp/personal/habits/JournalSheets$5;
     invoke-direct { v2, v0, p0, p1 }, Lapp/personal/habits/JournalSheets$5;-><init>(Ljava/lang/Runnable;Lapp/personal/habits/MainActivity;Ljava/time/LocalDate;)V
-    invoke-virtual { v1, v2 }, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+    invoke-static { v1, v0, v2 }, Lapp/personal/habits/Care;->keep(Landroid/app/Dialog;Ljava/lang/Runnable;Landroid/content/DialogInterface$OnDismissListener;)V
   .line 451
     invoke-virtual { v9 }, Lapp/personal/habits/JournalSheets$Sheet;->show()V
   .line 452

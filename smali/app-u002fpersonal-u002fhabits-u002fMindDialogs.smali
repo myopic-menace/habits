@@ -336,16 +336,22 @@
     move-result-object v2
     invoke-static { v1, v0 }, Lapp/personal/habits/Mind;->moodStreak(Ljava/util/TreeMap;Ljava/time/LocalDate;)I
     move-result v3
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v4, "day"
+    invoke-static { v3, v4 }, Lapp/personal/habits/Care;->many(ILjava/lang/String;)Ljava/lang/String;
+    move-result-object v3
+    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v2
-    const-string v3, " days \u00b7 "
+    const-string v3, " \u00b7 "
     invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v2
     invoke-virtual { v1 }, Ljava/util/TreeMap;->size()I
     move-result v3
-    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v4, "check-in"
+    invoke-static { v3, v4 }, Lapp/personal/habits/Care;->many(ILjava/lang/String;)Ljava/lang/String;
+    move-result-object v3
+    invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v2
-    const-string v3, " check-ins total"
+    const-string v3, " total"
     invoke-virtual { v2, v3 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v2
     invoke-virtual { v2 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;

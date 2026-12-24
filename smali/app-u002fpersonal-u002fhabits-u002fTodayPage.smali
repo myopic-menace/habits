@@ -101,7 +101,7 @@
     invoke-direct { v4 }, Ljava/lang/StringBuilder;-><init>()V
     invoke-virtual { v4, v0 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v0
-    const-string v4, "  Tap to set it up."
+    const-string v4, " Tap to open the backup settings."
     invoke-virtual { v0, v4 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
     move-result-object v0
     invoke-virtual { v0 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -1065,18 +1065,9 @@
     iget-object v2, v0, Lapp/personal/habits/TodayPage;->a:Lapp/personal/habits/MainActivity;
     const-string v6, "flame"
     const-string v7, "Habits"
-    new-instance v9, Ljava/lang/StringBuilder;
-    invoke-direct { v9 }, Ljava/lang/StringBuilder;-><init>()V
-    invoke-virtual { v9, v5 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v5
-    const-string v9, "/"
-    invoke-virtual { v5, v9 }, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-    move-result-object v5
-    invoke-interface { v12 }, Ljava/util/List;->size()I
-    move-result v9
-    invoke-virtual { v5, v9 }, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-    move-result-object v5
-    invoke-virtual { v5 }, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-object/from16 v0, p2
+    iget-object v5, v0, Lapp/personal/habits/Store$Data;->habits:Ljava/util/ArrayList;
+    invoke-static { v5, v10, v8 }, Lapp/personal/habits/Tally;->text(Ljava/util/List;Ljava/time/LocalDate;Lapp/personal/habits/Habit$Env;)Ljava/lang/String;
     move-result-object v5
     sget v9, Lapp/personal/habits/Glass;->ACCENT:I
     invoke-static { v2, v6, v7, v5, v9 }, Lapp/personal/habits/U;->header(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Landroid/view/View;

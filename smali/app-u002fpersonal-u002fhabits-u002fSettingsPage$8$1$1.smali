@@ -23,7 +23,7 @@
 .end method
 
 .method public run()V
-  .registers 2
+  .registers 3
   .prologue
   .line 141
     iget-object v0, p0, Lapp/personal/habits/SettingsPage$8$1$1;->this$2:Lapp/personal/habits/SettingsPage$8$1;
@@ -31,6 +31,8 @@
     iget-object v0, v0, Lapp/personal/habits/SettingsPage$8;->this$0:Lapp/personal/habits/SettingsPage;
     invoke-static { v0 }, Lapp/personal/habits/SettingsPage;->access$000(Lapp/personal/habits/SettingsPage;)Lapp/personal/habits/MainActivity;
     move-result-object v0
+    const-string v1, "Started over from today"
+    invoke-static { v0, v1 }, Lapp/personal/habits/Picks;->wrote(Lapp/personal/habits/MainActivity;Ljava/lang/String;)V
     invoke-virtual { v0 }, Lapp/personal/habits/MainActivity;->render()V
     return-void
 .end method
